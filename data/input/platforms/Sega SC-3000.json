@@ -1,0 +1,327 @@
+[
+  {
+    "DatabaseID": 127443,
+    "Name": "007 James Bond",
+    "AlternateName": [
+      "James Bond 007"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166054,
+    "Name": "Bank Panic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166040,
+    "Name": "Black Onyx",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127337,
+    "Name": "Bomb Jack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166065,
+    "Name": "Borderline",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127510,
+    "Name": "Chack'n Pop",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166067,
+    "Name": "Champion Baseball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127511,
+    "Name": "Champion Billiards",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166068,
+    "Name": "Champion Boxing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166097,
+    "Name": "Champion Kendo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166055,
+    "Name": "Championship Lode Runner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127512,
+    "Name": "Choplifter",
+    "AlternateName": [
+      "Choplifter!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184042,
+    "Name": "Chuugaku Hisshuu Eibunpou (Chuugaku 2-Nen)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184043,
+    "Name": "Chuugaku Hisshuu Eisakubun (Chuugaku 1-Nen)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184047,
+    "Name": "Chuugaku Hisshuu Eitango (Chuugaku 1-Nen)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165983,
+    "Name": "Congo Bongo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127514,
+    "Name": "Drol",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127694,
+    "Name": "Exerion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166098,
+    "Name": "Girl's Garden",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166099,
+    "Name": "Golgo 13",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127695,
+    "Name": "Guzzler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127696,
+    "Name": "H.E.R.O.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179797,
+    "Name": "Hustle Chumy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127698,
+    "Name": "Hyper Sports",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184048,
+    "Name": "Kagaku",
+    "AlternateName": [
+      "Kagaku (Gensokigou Master)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166100,
+    "Name": "Mikie",
+    "AlternateName": [
+      "Shinnyushain Tooru Kun"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166039,
+    "Name": "Monaco GP",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189712,
+    "Name": "Music",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127717,
+    "Name": "N-Sub",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184049,
+    "Name": "Nihonshi Nenpyou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166103,
+    "Name": "Ninja Princess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127718,
+    "Name": "Orguss",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127719,
+    "Name": "Pacar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127720,
+    "Name": "Penguin Land",
+    "AlternateName": [
+      "Doki Doki Penguin Land"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166038,
+    "Name": "Pitfall II",
+    "AlternateName": [
+      "Pitfall II: The Lost Caverns"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127721,
+    "Name": "Pop Flamer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127722,
+    "Name": "Q*Bert",
+    "AlternateName": [
+      "Q-Bert"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127723,
+    "Name": "Safari Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129536,
+    "Name": "Sega Ninja",
+    "AlternateName": [
+      "Ninja Princess"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184044,
+    "Name": "Sekaishi Nenpyou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179798,
+    "Name": "Sindbad Mystery",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127724,
+    "Name": "Soko-Ban",
+    "AlternateName": [
+      "I.Q.",
+      "Soukoban"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127725,
+    "Name": "Space Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127726,
+    "Name": "Star Jacker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127738,
+    "Name": "Supertank",
+    "AlternateName": [
+      "Super Tank"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184045,
+    "Name": "Tanoshii Sansuu (Elementary School 4th, vol.1)",
+    "AlternateName": [
+      "楽しい算数(小学4年生上)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166052,
+    "Name": "The Castle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127727,
+    "Name": "Yamato",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127728,
+    "Name": "Zaxxon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127447,
+    "Name": "Zippy Race",
+    "AlternateName": [
+      "MotoRace USA"
+    ],
+    "ReleaseType": "Released"
+  }
+]

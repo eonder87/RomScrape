@@ -1,0 +1,52 @@
+[
+  {
+    "DatabaseID": 425197,
+    "Name": "Challenge Derby",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425235,
+    "Name": "Guzzler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218223,
+    "Name": "James Bond 007",
+    "AlternateName": [
+      "007 James Bond"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425187,
+    "Name": "Okamoto Ayako no Match Play Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425189,
+    "Name": "Q*bert",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425188,
+    "Name": "Sannin Mahjong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425190,
+    "Name": "Space Armor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425191,
+    "Name": "Space Mountain",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "DatabaseID": 200954,
+    "Name": "2021 Snooky",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190263,
+    "Name": "Blur Promo",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 208431,
+    "Name": "Die Frage II",
+    "AlternateName": [
+      "でゃふりゃぁげ'"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201215,
+    "Name": "Earth Attack",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 33803,
+    "Name": "F-1 Spirit 3D Special",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201212,
+    "Name": "F-Nano 2",
+    "AlternateName": [
+      "F-Nano 2 : 3D Car Action"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201216,
+    "Name": "Fishing",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 425595,
+    "Name": "Ghostly Manor",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 150162,
+    "Name": "Gladius",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150164,
+    "Name": "Gradius III Legends",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 460474,
+    "Name": "Greatest Fighter Yajiuman",
+    "AlternateName": [
+      "Invincible Warrior Yajiuman",
+      "Muteki Senshi Yajiuman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201213,
+    "Name": "Gunshot vs Festa Again",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 456078,
+    "Name": "Himitsu no Hanazono",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 33659,
+    "Name": "Illusion City",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 26996,
+    "Name": "Laydock 2: Last Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150182,
+    "Name": "Lubeck",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150165,
+    "Name": "Megadoom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150166,
+    "Name": "Mid-Garts Dual Side",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201210,
+    "Name": "Moon light Saga ~Chapter Horus~ ",
+    "AlternateName": [
+      "ムーンライト・サガ－ホルスの章－"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201222,
+    "Name": "PaRaDream",
+    "AlternateName": [
+      "Parallel Dream"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150207,
+    "Name": "Playboy Strippoker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201225,
+    "Name": "Ranma Nibunnoichi",
+    "AlternateName": [
+      "Ranma ½"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201223,
+    "Name": "S.T.G.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 204777,
+    "Name": "Save Your Mother Planet: The Earth",
+    "AlternateName": [
+      "Saishuu Boueisen: Save Your Mother Planet: The Earth"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150171,
+    "Name": "Sea Sardine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 424973,
+    "Name": "Sector 88",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 464692,
+    "Name": "Seed of Dragon",
+    "AlternateName": [
+      "Seed of Dragon - the Descendant of the Dragon",
+      "シードオブドラゴン"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150174,
+    "Name": "Sonyc",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470339,
+    "Name": "South Town's Hero II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470340,
+    "Name": "South Town's Hero Turbo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466721,
+    "Name": "Super Cooks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466722,
+    "Name": "The Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150185,
+    "Name": "The Wig",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150186,
+    "Name": "The Witch Iz",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150183,
+    "Name": "Turtle Mania",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150184,
+    "Name": "Twinkle Star",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150195,
+    "Name": "Twinkle Star II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150173,
+    "Name": "XV Story Disk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150188,
+    "Name": "Yoshida Kensetsu",
+    "AlternateName": [
+      "Yoshida Kensetsu. Super Zelixer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470337,
+    "Name": "Zone Terra",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

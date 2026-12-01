@@ -1,0 +1,356 @@
+[
+  {
+    "DatabaseID": 146199,
+    "Name": "Air/Sea Battle",
+    "AlternateName": [
+      "Air-Sea Battle",
+      "Cassette 7: Air-Sea Battle"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146254,
+    "Name": "Backgammon",
+    "AlternateName": [
+      "Cassette 36: Backgammon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146261,
+    "Name": "Basketball",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 146193,
+    "Name": "Blackjack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146244,
+    "Name": "Bowling / Ninepins",
+    "AlternateName": [
+      "Bowling & Ninepins",
+      "Bowling + Ninepins"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146236,
+    "Name": "Boxing Match",
+    "AlternateName": [
+      "Cassette 18: Boxing Match",
+      "Cassette 18: Boxkamp",
+      "Cassette 18: Match de Boxe"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440639,
+    "Name": "Canabalt",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 146192,
+    "Name": "Car Races",
+    "AlternateName": [
+      "Road Race"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146250,
+    "Name": "Casino",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146227,
+    "Name": "Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146241,
+    "Name": "Chess II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146235,
+    "Name": "Circus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146247,
+    "Name": "Cockpit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472411,
+    "Name": "Come-Frutas",
+    "AlternateName": [
+      "Come come"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 424294,
+    "Name": "Crazy Crab",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146245,
+    "Name": "Draughts",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440640,
+    "Name": "Flappy Bird",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 146246,
+    "Name": "Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465916,
+    "Name": "Head On",
+    "AlternateName": [
+      "Head-On"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146203,
+    "Name": "Hippodrome",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146204,
+    "Name": "Hunting",
+    "AlternateName": [
+      "Shooting Gallery"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146256,
+    "Name": "Hyperspace",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146201,
+    "Name": "Intelligence I",
+    "AlternateName": [
+      "Labyrinth",
+      "Super Maze"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146232,
+    "Name": "Intelligence II",
+    "AlternateName": [
+      "Computer Challenge",
+      "Four in a Row"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146233,
+    "Name": "Intelligence III",
+    "AlternateName": [
+      "Mastermind"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146240,
+    "Name": "Intelligence IV: Attack",
+    "AlternateName": [
+      "Reversi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146251,
+    "Name": "Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 424362,
+    "Name": "Laser Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 424363,
+    "Name": "Leapfrog",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146196,
+    "Name": "Mathematics I",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146198,
+    "Name": "Mathematics II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146239,
+    "Name": "Melody Simon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146200,
+    "Name": "Memory / Flag Capture",
+    "AlternateName": [
+      "Memory + Flag Capture",
+      "Memory I: Flag Capture"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146248,
+    "Name": "Metropolis / Hangman",
+    "AlternateName": [
+      "Metropolis - Hangman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 424454,
+    "Name": "Monster Munchers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146255,
+    "Name": "Monster-Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146229,
+    "Name": "Motocross",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 424461,
+    "Name": "Munch & Crunch",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146237,
+    "Name": "Outer Space Combat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146194,
+    "Name": "Paddle Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146242,
+    "Name": "Pinball",
+    "AlternateName": [
+      "Cassette 23: Flipper",
+      "Cassette 23: Pinball",
+      "Electronic Pinball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 424610,
+    "Name": "Planet Defender",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146253,
+    "Name": "Rodeo",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 146243,
+    "Name": "Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146249,
+    "Name": "Solitaire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146260,
+    "Name": "Space Laser",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 146252,
+    "Name": "Super Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440638,
+    "Name": "Super Knockout",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146257,
+    "Name": "Super-Space",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146195,
+    "Name": "Tank Battle / Air Battle",
+    "AlternateName": [
+      "Tank Battle + Air Battle",
+      "Tank/Plane Battle"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440641,
+    "Name": "Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 146202,
+    "Name": "Winter Sports",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

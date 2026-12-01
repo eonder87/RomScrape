@@ -1,0 +1,5 @@
+#games .stat{width:66px}
+#games .superstat{width:96px}
+#games [data-value="green"]{background:#1b7f43;color:#fff}
+#games [data-value="red"]{background:#c0322b;color:#fff}
+#games [data-value="blue"]{background:#1f63c4;color:#fff}

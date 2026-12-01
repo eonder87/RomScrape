@@ -1,0 +1,2495 @@
+[
+  {
+    "DatabaseID": 467022,
+    "Name": "007 GoldenEye",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464680,
+    "Name": "2 Player Baseball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423404,
+    "Name": "3 in 1 Sports Arena",
+    "AlternateName": [
+      "Tandy 3-in-1 Hand Held Game"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 484660,
+    "Name": "Action Man - Vol. 10: The Hereafter Factor (VideoNow Color)",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 205376,
+    "Name": "Air Port Panic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 480475,
+    "Name": "Alien Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 467024,
+    "Name": "Altered Beast",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 480477,
+    "Name": "Amaze-a-Tron",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458215,
+    "Name": "Apollo 13",
+    "AlternateName": [
+      "tapollo13"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 220176,
+    "Name": "Armor Battle",
+    "AlternateName": [
+      "Mattel's Armor Battle"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422026,
+    "Name": "Asterix: Hunt for the Boars",
+    "AlternateName": [
+      "Asterix: Chasse aux Sangliers"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482393,
+    "Name": "Ataka Asteroidov",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456031,
+    "Name": "Autoslalom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440664,
+    "Name": "Back to the Future",
+    "AlternateName": [
+      "tbttf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129201,
+    "Name": "Ball",
+    "AlternateName": [
+      "Game & Watch: Ball",
+      "Toss-Up"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169595,
+    "Name": "Ball (Re-Issue)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169684,
+    "Name": "Balloon Fight (Crystal Screen)",
+    "AlternateName": [
+      "Game & Watch: Balloon Fight (Crystal Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142006,
+    "Name": "Balloon Fight (New Wide Screen)",
+    "AlternateName": [
+      "Game & Watch: Balloon Fight (New Wide Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219960,
+    "Name": "Banana",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419684,
+    "Name": "Baseball (Vtech, Explorer Time & Fun)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457610,
+    "Name": "Batman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458216,
+    "Name": "Batman Forever: Double Dose of Doom",
+    "AlternateName": [
+      "tbatfor"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 467007,
+    "Name": "Batman: The Animated Series",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458217,
+    "Name": "Battletoads",
+    "AlternateName": [
+      "tbtoads"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482394,
+    "Name": "Biathlon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218307,
+    "Name": "Bill Elliott's NASCAR Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144228,
+    "Name": "Black Jack",
+    "AlternateName": [
+      "Game & Watch: Black Jack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217676,
+    "Name": "Blades of Steel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219958,
+    "Name": "Bomb Fight",
+    "AlternateName": [
+      "L'Elefante Bombardato"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142008,
+    "Name": "Bomb Sweeper",
+    "AlternateName": [
+      "Game & Watch: Bomb Sweeper"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217578,
+    "Name": "Bottom of the Ninth",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142012,
+    "Name": "Boxing",
+    "AlternateName": [
+      "Micro Vs. System: Boxing",
+      "Punch-Out!!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189538,
+    "Name": "Bucky O'Hare",
+    "AlternateName": [
+      "Kbucky"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190438,
+    "Name": "BurgerTime (VFD)",
+    "AlternateName": [
+      "bbtime",
+      "Burger Time"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477500,
+    "Name": "Casper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217574,
+    "Name": "Castlevania II: Simon's Quest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190467,
+    "Name": "Caveman",
+    "AlternateName": [
+      "tcaveman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 480916,
+    "Name": "Championship Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162004,
+    "Name": "Chef",
+    "AlternateName": [
+      "Game & Watch: Chef"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 172902,
+    "Name": "Chess Partner 2000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147715,
+    "Name": "Chicky Woggy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127693,
+    "Name": "Chicky Woggy (Tini Arcade)",
+    "AlternateName": [
+      "ChickyWT"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482395,
+    "Name": "Circus (Elektronika)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169686,
+    "Name": "Climber (Crystal Screen)",
+    "AlternateName": [
+      "Game & Watch: Climber (Crystal Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162005,
+    "Name": "Climber (New Wide Screen)",
+    "AlternateName": [
+      "Game & Watch: Climber (New Wide Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447211,
+    "Name": "Code Name: Sector",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126228,
+    "Name": "Condor",
+    "AlternateName": [
+      "El Condor Pasa"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189539,
+    "Name": "Contra",
+    "AlternateName": [
+      "Kcontra"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190468,
+    "Name": "Cosmic Combat",
+    "AlternateName": [
+      "Cosmic Combat",
+      "tccombat",
+      "UFO Attack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169590,
+    "Name": "Crab Grab",
+    "AlternateName": [
+      "Game & Watch: Crab Grab",
+      "Game & Watch Super Color: Crab Grab"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126231,
+    "Name": "Crazy Chewy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190439,
+    "Name": "Crazy Climber",
+    "AlternateName": [
+      "bcclimbr",
+      "Crazy Climbing"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154329,
+    "Name": "Crazy Kong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 481617,
+    "Name": "Days of Thunder",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126232,
+    "Name": "Defendo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419638,
+    "Name": "Deluxe Football with Instant Replay",
+    "AlternateName": [
+      "Deluxe Football"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154212,
+    "Name": "Demon Driver",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190398,
+    "Name": "Dennis the Menace",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190480,
+    "Name": "Dig Dug",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476604,
+    "Name": "Disney's 101 Dalmatians",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477408,
+    "Name": "Disney's Aladdin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477137,
+    "Name": "Disney's Aladdin The Series",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476446,
+    "Name": "Disney's Beauty and the Beast",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 478237,
+    "Name": "Disney's Darkwing Duck",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477258,
+    "Name": "Disney's Goof Troop",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 478154,
+    "Name": "Disney's Hercules",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477041,
+    "Name": "Disney's The Lion King",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476150,
+    "Name": "Disney's The Little Mermaid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482396,
+    "Name": "Diver's Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190440,
+    "Name": "Dokodemo Dorayaki Doraemon",
+    "AlternateName": [
+      "bdoramon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149339,
+    "Name": "Donkey Angler ",
+    "AlternateName": [
+      "Fishing Boy"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126207,
+    "Name": "Donkey Kong",
+    "AlternateName": [
+      "Game & Watch: Donkey Kong"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135735,
+    "Name": "Donkey Kong (Coleco)",
+    "AlternateName": [
+      "DKongC"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 173941,
+    "Name": "Donkey Kong 3",
+    "AlternateName": [
+      "Micro Vs. System: Donkey Kong 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126202,
+    "Name": "Donkey Kong Circus",
+    "AlternateName": [
+      "Donkey Kong Circus (Panorama Screen)",
+      "Game & Watch: Donkey Kong Circus"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169589,
+    "Name": "Donkey Kong Hockey",
+    "AlternateName": [
+      "Micro Vs. System: Donkey Kong Hockey"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126204,
+    "Name": "Donkey Kong II",
+    "AlternateName": [
+      "DKong2",
+      "Game & Watch: Donkey Kong II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135220,
+    "Name": "Donkey Kong Jr. (Coleco)",
+    "AlternateName": [
+      "DKongJrC"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126205,
+    "Name": "Donkey Kong Jr. (New Wide Screen)",
+    "AlternateName": [
+      "Game & Watch: Donkey Kong Jr. (New Wide Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142003,
+    "Name": "Donkey Kong Jr. (Panorama Screen)",
+    "AlternateName": [
+      "Game & Watch: Donkey Kong Jr. (Panorama Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135255,
+    "Name": "Donkey Kong Jr. (Tabletop)",
+    "AlternateName": [
+      "DkongJrT"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459222,
+    "Name": "Dora the Explorer: Dora's World Adventure!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190399,
+    "Name": "Double Dragon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190400,
+    "Name": "Double Dragon 3: The Rosetta Stone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455679,
+    "Name": "Double Dragon II: The Revenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189540,
+    "Name": "Double Dribble",
+    "AlternateName": [
+      "Kdribble"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190478,
+    "Name": "Dracula",
+    "AlternateName": [
+      "Dracula House",
+      "edracula"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147974,
+    "Name": "Dungeons & Dragons Computer Fantasy Game",
+    "AlternateName": [
+      "Dungeons & Dragons"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126250,
+    "Name": "Egg",
+    "AlternateName": [
+      "Game & Watch: Egg"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477452,
+    "Name": "Electronic Bowling",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190482,
+    "Name": "Electronic Football (Epoch)",
+    "AlternateName": [
+      "American Football",
+      "efball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190483,
+    "Name": "Electronic Quarterback",
+    "AlternateName": [
+      "cqback"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 207150,
+    "Name": "Elite Champion Challenger",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126255,
+    "Name": "Engine Room",
+    "AlternateName": [
+      "Engineroom"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126256,
+    "Name": "Escape",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126257,
+    "Name": "Explorers of Space",
+    "AlternateName": [
+      "Egg-MG13"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 40488,
+    "Name": "Fidelity Voice Excellence",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 169450,
+    "Name": "Fire (Silver)",
+    "AlternateName": [
+      "Fireman Fireman",
+      "Game & Watch: Fire (Silver)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130121,
+    "Name": "Fire (Wide Screen)",
+    "AlternateName": [
+      "Game & Watch: Fire (Wide Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162006,
+    "Name": "Fire Attack",
+    "AlternateName": [
+      "Game & Watch: Fire Attack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164264,
+    "Name": "Firefox F-7",
+    "AlternateName": [
+      "Astro Thunder 7"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135117,
+    "Name": "Flagman",
+    "AlternateName": [
+      "Flag Man",
+      "Game & Watch: Flagman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126272,
+    "Name": "Fowling",
+    "AlternateName": [
+      "Egg-MG18"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190441,
+    "Name": "Frisky Tom",
+    "AlternateName": [
+      "bfriskyt"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126273,
+    "Name": "Frog Boaster",
+    "AlternateName": [
+      "Egg-MG33"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190484,
+    "Name": "Frogger (Coleco)",
+    "AlternateName": [
+      "cfrogger"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 478606,
+    "Name": "Frogger (Gakken Compact Vision TV Boy)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476272,
+    "Name": "Frogger (Parker Brothers)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476768,
+    "Name": "G.I. Joe: Star Brigade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422775,
+    "Name": "Galaxian (Bandai)",
+    "AlternateName": [
+      "Beam Galaxian",
+      "Moon Alien"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447626,
+    "Name": "Galaxian (Coleco)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175571,
+    "Name": "Galaxian 2",
+    "AlternateName": [
+      "Astro Galaxy",
+      "Astro Invader",
+      "Galaxian II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147975,
+    "Name": "Galaxy II",
+    "AlternateName": [
+      "Astro Wars",
+      "Galaxy 2",
+      "GalaxyII"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154330,
+    "Name": "Galaxy Invader 1000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171925,
+    "Name": "Game & Watch: Super Mario Bros. (Crystal Screen)",
+    "AlternateName": [
+      "Game & Watch: Super Mario Bros. (Crystal Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189541,
+    "Name": "Garfield",
+    "AlternateName": [
+      "kgarfld"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217577,
+    "Name": "Gargoyles: Night Flight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190402,
+    "Name": "Gauntlet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 484634,
+    "Name": "Ghost Hunters: Vol. 2 (VideoNow Color)",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 478778,
+    "Name": "Godzilla",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164258,
+    "Name": "Gold Cliff",
+    "AlternateName": [
+      "Game & Watch: Gold Cliff"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190403,
+    "Name": "Golden Axe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477270,
+    "Name": "Goofy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149337,
+    "Name": "Grab Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189542,
+    "Name": "Gradius",
+    "AlternateName": [
+      "Kgradius"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162007,
+    "Name": "Green House",
+    "AlternateName": [
+      "Game & Watch: Green House"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422780,
+    "Name": "Gunfighter",
+    "AlternateName": [
+      "FL Gun Professional"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476296,
+    "Name": "Hang-On",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190485,
+    "Name": "Head to Head: Electronic Baseball",
+    "AlternateName": [
+      "h2hbaseb"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162008,
+    "Name": "Helmet",
+    "AlternateName": [
+      "Game & Watch: Helmet (CN-17 version)",
+      "Headache "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 484646,
+    "Name": "Hey Arnold!: The Journal: Special 2 Pack (VideoNow)",
+    "AlternateName": [
+      "Hey Arnold!: The Journal - Disc 1 (VideoNow)",
+      "Hey Arnold!: The Journal - Disc 2 (VideoNow)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155822,
+    "Name": "Hippo Teeth (Vtech, Mini)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156500,
+    "Name": "Hippo Teeth (VTech, Sporty Time & Fun)",
+    "AlternateName": [
+      "HippoTS",
+      "La Linea Rossa (Polistil)"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 482392,
+    "Name": "Hockey (Elektronika)",
+    "AlternateName": [
+      "Hockey"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190404,
+    "Name": "Home Alone",
+    "AlternateName": [
+      "thalone"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190405,
+    "Name": "Home Alone 2: Lost in New York",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190406,
+    "Name": "Hook",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147976,
+    "Name": "Hot Line",
+    "AlternateName": [
+      "Hot Line (VTech, Mini Time & Fun)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147977,
+    "Name": "Hot Line: Sporty Time Edition",
+    "AlternateName": [
+      "Hot Line (VTech, Sporty Time & Fun)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190408,
+    "Name": "Independence Day",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479671,
+    "Name": "Inspector Gadget",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462397,
+    "Name": "Invader",
+    "AlternateName": [
+      "LSI Game Invader"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190486,
+    "Name": "Invader 2000",
+    "AlternateName": [
+      "Cosmic 3000 Fire Away",
+      "ginv2000"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190487,
+    "Name": "Invader from Space",
+    "AlternateName": [
+      "invspace"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156497,
+    "Name": "Isidoro & Sonja: Caccia al Ladro",
+    "AlternateName": [
+      "CacciaL"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 149312,
+    "Name": "Isidoro & Sonja: Cessate il Fuoco",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477319,
+    "Name": "Jim Henson's Muppets: Street Surfin'",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134977,
+    "Name": "Judge",
+    "AlternateName": [
+      "Game & Watch: Judge (green version)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190409,
+    "Name": "Judge Dredd",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190488,
+    "Name": "Jungler",
+    "AlternateName": [
+      "gjungler"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190410,
+    "Name": "Jurassic Park",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 481822,
+    "Name": "Karate King",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190411,
+    "Name": "Karnov",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216275,
+    "Name": "Kasparov Corona",
+    "AlternateName": [
+      "Corona"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190412,
+    "Name": "Kazaam",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476168,
+    "Name": "King Kong Jungle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190489,
+    "Name": "Kingman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482398,
+    "Name": "Kosmicheskiy Most",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482399,
+    "Name": "Kosmicheskiy Polyot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482400,
+    "Name": "Kot-rybolov (Elektronika)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479724,
+    "Name": "Land of the Lost",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147978,
+    "Name": "Las Vegas",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476302,
+    "Name": "Lee Trevino's Fighting Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134866,
+    "Name": "Lifeboat",
+    "AlternateName": [
+      "Game & Watch: Life Boat",
+      "Life Boat"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162009,
+    "Name": "Lion",
+    "AlternateName": [
+      "Game & Watch: Lion"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210822,
+    "Name": "Live Action Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189543,
+    "Name": "Lone Ranger",
+    "AlternateName": [
+      "Kloneran"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 208612,
+    "Name": "Look Alive! Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190442,
+    "Name": "Machine Man",
+    "AlternateName": [
+      "Denshi Sentai Denziman: Dengeki Convert",
+      "machiman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 481027,
+    "Name": "Madden '95",
+    "AlternateName": [
+      "Madden NFL '95"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162010,
+    "Name": "Manhole (Gold)",
+    "AlternateName": [
+      "Game & Watch: Manhole (Gold)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162011,
+    "Name": "Manhole (New Wide Screen)",
+    "AlternateName": [
+      "Game & Watch: Manhole (New Wide Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134772,
+    "Name": "Mario Bros.",
+    "AlternateName": [
+      "Game & Watch: Mario Bros."
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142014,
+    "Name": "Mario the Juggler",
+    "AlternateName": [
+      "Game & Watch: Mario The Juggler"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134638,
+    "Name": "Mario's Bombs Away (Panorama Screen)",
+    "AlternateName": [
+      "Game & Watch: Mario's Bombs Away",
+      "Game & Watch: Mario's Bombs Away (Panorama Screen)",
+      "Mario's Bombs Away"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164115,
+    "Name": "Mario's Cement Factory (New Wide Screen)",
+    "AlternateName": [
+      "Game & Watch: Mario's Cement Factory (New Wide Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169593,
+    "Name": "Mario's Cement Factory (Tabletop)",
+    "AlternateName": [
+      "Game & Watch: Mario's Cement Factory (Table Top)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422776,
+    "Name": "Master Merlin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190490,
+    "Name": "Match Number",
+    "AlternateName": [
+      "matchnum"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210825,
+    "Name": "Mattel Electronics: Auto Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210826,
+    "Name": "Mattel Electronics: Baseball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462399,
+    "Name": "Mattel Electronics: Basketball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 480573,
+    "Name": "Mattel Electronics: Basketball 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210828,
+    "Name": "Mattel Electronics: Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 200757,
+    "Name": "Mattel Electronics: Football 2",
+    "AlternateName": [
+      "Football 2",
+      "Football II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 200085,
+    "Name": "Mattel Electronics: Hockey",
+    "AlternateName": [
+      "Hockey"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210829,
+    "Name": "Mattel Electronics: Missile Attack",
+    "AlternateName": [
+      "Battlestar Galactica: Space Alert",
+      "Space Alert"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 200086,
+    "Name": "Mattel Electronics: Soccer",
+    "AlternateName": [
+      "Soccer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190413,
+    "Name": "MC Hammer: U Can't Touch This",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217576,
+    "Name": "Mega Man 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422760,
+    "Name": "Merlin",
+    "AlternateName": [
+      "Merlin The Electronic Wizard"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169660,
+    "Name": "Merry Cook",
+    "AlternateName": [
+      "ВЕСЕЛЫЙ ПОВАР"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164116,
+    "Name": "Mickey & Donald",
+    "AlternateName": [
+      "Game & Watch: Mickey & Donald"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477197,
+    "Name": "Mickey & Friends",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134637,
+    "Name": "Mickey Mouse (Panorama Screen) ",
+    "AlternateName": [
+      "Game & Watch: Mickey Mouse (Panorama Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134636,
+    "Name": "Mickey Mouse (Wide Screen) ",
+    "AlternateName": [
+      "Game & Watch: Mickey Mouse (Wide Screen)",
+      "Mickey Mouse (Widescreen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423442,
+    "Name": "Micro-Game Centre",
+    "AlternateName": [
+      "4 in 1 Electronic Games"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 441315,
+    "Name": "Mighty Max",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476265,
+    "Name": "Mighty Morphin Power Rangers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154318,
+    "Name": "Mini Munchman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147979,
+    "Name": "Monkey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155821,
+    "Name": "Monkey Jump",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482401,
+    "Name": "Morskaja Ataka",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190414,
+    "Name": "Mortal Kombat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128569,
+    "Name": "Motor Cross",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 38218,
+    "Name": "Mr. Challenger",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 479294,
+    "Name": "Mrs. Potato Head / Mr. Potato Head",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190491,
+    "Name": "Ms. Pac-Man",
+    "AlternateName": [
+      "cmspacmn"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189544,
+    "Name": "NFL Football",
+    "AlternateName": [
+      "Knfl"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485478,
+    "Name": "Nick Mix: Volume 12 (VideoNow Color)",
+    "AlternateName": [
+      "My Life as a Teenage Robot: Ear No Evil and Unlicensed Flying Object (VideoNow Color)",
+      "Rugrats: Grandpa's Teeth and Momma Trauma (VideoNow Color)",
+      "The Fairly OddParents: Boy Toy and Inspection Detection (VideoNow Color)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476183,
+    "Name": "Nicktoons Plug and Play",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164557,
+    "Name": "Nightmare Before Christmas",
+    "AlternateName": [
+      "Tim Burton's Nightmare Before Christmas"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190415,
+    "Name": "Ninja Gaiden",
+    "AlternateName": [
+      "tgaiden"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217575,
+    "Name": "Ninja Gaiden III: The Ancient Ship of Doom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482402,
+    "Name": "Nochnye Vorishki",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482403,
+    "Name": "Nu, Pogodi!",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 161933,
+    "Name": "Octopus ",
+    "AlternateName": [
+      "Game & Watch: Octopus",
+      "Mysteries of the Deep",
+      "Mysteries of the Sea"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162012,
+    "Name": "Oil Panic",
+    "AlternateName": [
+      "Game & Watch: Oil Panic"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190416,
+    "Name": "Operation: Aliens",
+    "AlternateName": [
+      "topaliens"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147980,
+    "Name": "Pac Man",
+    "AlternateName": [
+      "munchman",
+      "PacManT",
+      "Pac Man (Tomytronic)",
+      "puckman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 194732,
+    "Name": "Pac-Man",
+    "AlternateName": [
+      "Super Puck Monster"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459663,
+    "Name": "Pac-Man Arcade in a Tin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482186,
+    "Name": "Pac-Man Connect and Play",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190445,
+    "Name": "Packri Monster",
+    "AlternateName": [
+      "packmon",
+      "Pack Monster"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190448,
+    "Name": "Pair Match",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147981,
+    "Name": "Pancake",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476343,
+    "Name": "Paperboy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476341,
+    "Name": "Paperboy 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132244,
+    "Name": "Parachute",
+    "AlternateName": [
+      "Game & Watch: Parachute"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190449,
+    "Name": "Pengo",
+    "AlternateName": [
+      "bpengo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149338,
+    "Name": "Penguin Land",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164260,
+    "Name": "Pinball",
+    "AlternateName": [
+      "Game & Watch: Pinball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147982,
+    "Name": "Pirate",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440142,
+    "Name": "Pit-Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164218,
+    "Name": "Popeye (Panorama Screen)",
+    "AlternateName": [
+      "Game & Watch: Popeye (Panorama Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169592,
+    "Name": "Popeye (Tabletop)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164119,
+    "Name": "Popeye (Wide Screen)",
+    "AlternateName": [
+      "Game & Watch: Popeye (Wide Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 38718,
+    "Name": "Power House Pinball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 194497,
+    "Name": "R-Zone: Batman Forever",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 194496,
+    "Name": "R-Zone: Battle Arena Toshinden",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 194498,
+    "Name": "R-Zone: Indy 500",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162016,
+    "Name": "Rain Shower",
+    "AlternateName": [
+      "Game & Watch: Rain Shower"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 478647,
+    "Name": "Road Runner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190417,
+    "Name": "Robin Hood",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190418,
+    "Name": "Robocop 2",
+    "AlternateName": [
+      "trobocop2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190419,
+    "Name": "Robocop 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 484473,
+    "Name": "Rocket Power: Otto 3000 and Night Prowler (VideoNow)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147983,
+    "Name": "Roller Coaster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479773,
+    "Name": "Rugrats",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 484499,
+    "Name": "Rugrats: All Growed Up: Special 2 Pack (VideoNow)",
+    "AlternateName": [
+      "Rugrats: All Growed Up - Disc 1 (VideoNow)",
+      "Rugrats: All Growed Up - Disc 2 (VideoNow)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147984,
+    "Name": "Safari",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162015,
+    "Name": "Safebuster",
+    "AlternateName": [
+      "Game & Watch: Safe Buster",
+      "Safe Buster"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154257,
+    "Name": "Scramble",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477395,
+    "Name": "Shaq Attaq: Monster Jam",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476798,
+    "Name": "Shinobi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169659,
+    "Name": "Shuttle Voyage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190495,
+    "Name": "Simon",
+    "AlternateName": [
+      "Senso"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218306,
+    "Name": "Skate or Die",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190422,
+    "Name": "Skeleton Warriors: The Dark Crusade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153041,
+    "Name": "Sleepwalker",
+    "AlternateName": [
+      "Sleep Walker",
+      "SleepWlK"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132348,
+    "Name": "Snoopy (Panorama Screen) ",
+    "AlternateName": [
+      "Game & Watch: Snoopy (Panorama Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132347,
+    "Name": "Snoopy (Tabletop)",
+    "AlternateName": [
+      "SnoopyT"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128741,
+    "Name": "Snoopy Tennis",
+    "AlternateName": [
+      "Game & Watch: Snoopy Tennis",
+      "SnoopyP",
+      "SnoopyTn"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209356,
+    "Name": "Soccer 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134994,
+    "Name": "Soldier Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190423,
+    "Name": "Sonic the Hedgehog",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190424,
+    "Name": "Sonic the Hedgehog 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476125,
+    "Name": "Sonic The Hedgehog 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477454,
+    "Name": "Sonic the Hedgehog: Spinball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479804,
+    "Name": "Sonic X (Leapfrog Leapster)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482404,
+    "Name": "Space Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190425,
+    "Name": "Space Harrier II",
+    "AlternateName": [
+      "tsharr2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190426,
+    "Name": "Space Jam",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202750,
+    "Name": "Space Mission",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169644,
+    "Name": "Space Rescue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 39541,
+    "Name": "Spelling B",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 190427,
+    "Name": "Spider-Man",
+    "AlternateName": [
+      "tspidman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162014,
+    "Name": "Spitball Sparky",
+    "AlternateName": [
+      "Game & Watch: Spitball Sparky"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 484041,
+    "Name": "SpongeBob SquarePants: Bubblestand and Ripped Pants (VideoNow)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 484435,
+    "Name": "SpongeBob SquarePants: Hooky and Mermaid Man and Barnacle Boy II (VideoNow)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 484040,
+    "Name": "SpongeBob SquarePants: Nasty Patty and Idiot Box (VideoNow)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479803,
+    "Name": "SpongeBob SquarePants: Saves the Day (Leapfrog Leapster)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485576,
+    "Name": "SpongeBob SquarePants: Volume 1 - Krab Borg and Rock-A-Bye Bivalve (VideoNow Color)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164118,
+    "Name": "Squish",
+    "AlternateName": [
+      "Game & Watch: Squish"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210830,
+    "Name": "Star Fox Game Watch",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422778,
+    "Name": "Star Trek: 25th Anniversary",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476705,
+    "Name": "Star Trek: The Next Generation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190496,
+    "Name": "Star Wars: Electronic Battle Command",
+    "AlternateName": [
+      "starwbc"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422795,
+    "Name": "Star Wars: Electronic Laser Battle Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190428,
+    "Name": "Street Fighter 2010: The Final Fight",
+    "AlternateName": [
+      "tsf2010"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190429,
+    "Name": "Street Fighter II",
+    "AlternateName": [
+      "tsfight2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164558,
+    "Name": "Strider",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128570,
+    "Name": "Sub Chase",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 204360,
+    "Name": "Super Cobra (Gakken)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190430,
+    "Name": "Super Double Dragon",
+    "AlternateName": [
+      "tsddragon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482405,
+    "Name": "Super Goal Keeper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159971,
+    "Name": "Super Mario Bros. (New Wide Screen)",
+    "AlternateName": [
+      "Game & Watch: Super Mario Bros. (New Wide Screen)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458869,
+    "Name": "Super Mario Bros. 3 Game Watch",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458871,
+    "Name": "Super Mario World Game Watch",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190431,
+    "Name": "Swamp Thing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 478695,
+    "Name": "Talking MTV's Beavis and Butt-Head: This Game Rules!!!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190451,
+    "Name": "Tamagotchi",
+    "AlternateName": [
+      "tama"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 467071,
+    "Name": "Tandy Stack Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482406,
+    "Name": "Tayny Okeana",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 478875,
+    "Name": "Taz-Mania",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210821,
+    "Name": "TC7: Air Traffic Control",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 478747,
+    "Name": "Tecmo Bowl",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189545,
+    "Name": "Teenage Mutant Ninja Turtles",
+    "AlternateName": [
+      "Ktmnt"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422763,
+    "Name": "Teenage Mutant Ninja Turtles 3: Shredder's Last Stand",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422761,
+    "Name": "Teenage Mutant Ninja Turtles II: Splinter Speaks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422779,
+    "Name": "Teenage Mutant Ninja Turtles: Basketball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477663,
+    "Name": "Teenage Mutant Ninja Turtles: Dimension X Assault",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 206754,
+    "Name": "Tennis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128568,
+    "Name": "Tennis Menace",
+    "AlternateName": [
+      "TennisMS"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458514,
+    "Name": "The Addams Family",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425404,
+    "Name": "The Adventures of Bayou Billy",
+    "AlternateName": [
+      "kbilly"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190401,
+    "Name": "The Flash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477854,
+    "Name": "The Flintstones",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190407,
+    "Name": "The Incredible Crash Dummies",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479021,
+    "Name": "The Pagemaster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190420,
+    "Name": "The Rocketeer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190421,
+    "Name": "The Shadow",
+    "AlternateName": [
+      "tshadow"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479141,
+    "Name": "The Simpsons",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479360,
+    "Name": "The Simpsons: Bart vs Homersaurus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485249,
+    "Name": "The Wild Thornberrys: Sir Nigel - Special 2 Pack (VideoNow)",
+    "AlternateName": [
+      "The Wild Thornberrys: Sir Nigel - Disc 1 (VideoNow)",
+      "The Wild Thornberrys: Sir Nigel - Disc 2 (VideoNow)"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 206476,
+    "Name": "Thunder Ball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149248,
+    "Name": "Tom & Jerry Popper",
+    "AlternateName": [
+      "TJPopper"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147987,
+    "Name": "Tom & Jerry Prank ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476921,
+    "Name": "Tom and Jerry: The Movie",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189546,
+    "Name": "Top Gun",
+    "AlternateName": [
+      "Ktopgun"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422771,
+    "Name": "Top Gun: The Second Mission",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190497,
+    "Name": "Touch Me",
+    "AlternateName": [
+      "touchme"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147989,
+    "Name": "Towering Rescue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190432,
+    "Name": "Transformers: Generation 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128571,
+    "Name": "Tron",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162013,
+    "Name": "Tropical Fish",
+    "AlternateName": [
+      "Game & Watch: Tropical Fish"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129203,
+    "Name": "Turtle Bridge",
+    "AlternateName": [
+      "Game & Watch: Turtle Bridge"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462406,
+    "Name": "Turtles",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422765,
+    "Name": "U-Boat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190452,
+    "Name": "Ultraman Monster Battle",
+    "AlternateName": [
+      "bultrman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129202,
+    "Name": "Vermin",
+    "AlternateName": [
+      "Game & Watch: Vermin",
+      "The Exterminator"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482397,
+    "Name": "Vesyolye Futbolisty",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 483809,
+    "Name": "VideoNow Demo Disc",
+    "AlternateName": [
+      "SpongeBob SquarePants: Band Geeks - Version 2 (VideoNow)",
+      "SpongeBob SquarePants: Band Geeks (VideoNow)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190433,
+    "Name": "Vindicators",
+    "AlternateName": [
+      "tvindictr"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482407,
+    "Name": "Vinni-Pukh (Panorama Screen)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 40487,
+    "Name": "Voice Chess Challenger",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 477157,
+    "Name": "Walt Disney's Snow White and the Seven Dwarfs",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479215,
+    "Name": "Walt Disney's The Jungle Book",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190434,
+    "Name": "Wayne's World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128045,
+    "Name": "Wild Man Jump",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190435,
+    "Name": "X-Men",
+    "AlternateName": [
+      "txmen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190436,
+    "Name": "X-Men: Project X",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 478525,
+    "Name": "Yo, Yogi!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190453,
+    "Name": "Zackman: The Pit",
+    "AlternateName": [
+      "Zackman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190454,
+    "Name": "Zaxxon",
+    "AlternateName": [
+      "bzaxxon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164290,
+    "Name": "Zelda",
+    "AlternateName": [
+      "Game & Watch: Zelda"
+    ],
+    "ReleaseType": "Released"
+  }
+]

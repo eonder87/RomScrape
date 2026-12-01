@@ -1,0 +1,4 @@
+.romstat{display:flex;gap:6px;margin-left:auto}
+#games .romstat button{height:24px;padding:0;font-size:12px;line-height:1}
+#games .romstat .stat{width:50px}
+#games .romstat .superstat{width:74px}

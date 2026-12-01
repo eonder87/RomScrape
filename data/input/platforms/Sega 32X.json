@@ -1,0 +1,502 @@
+[
+  {
+    "DatabaseID": 4912,
+    "Name": "After Burner",
+    "AlternateName": [
+      "After Burner Complete",
+      "After Burner II Complete",
+      "アフターバーナー・コンプリート"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472082,
+    "Name": "Anarch",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 4913,
+    "Name": "BC Racers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 9074,
+    "Name": "Blackthorne",
+    "AlternateName": [
+      "ブラックソーン"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5295,
+    "Name": "Brutal: Above the Claw",
+    "AlternateName": [
+      "Brutal Unleashed: Above the Claw"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 180823,
+    "Name": "ClayFighter 2",
+    "AlternateName": [
+      "ClayFighter 2: Judgment Clay"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 4914,
+    "Name": "Cosmic Carnage",
+    "AlternateName": [
+      "Cyber Brawl",
+      "サイバーブロール"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 9075,
+    "Name": "DarXide",
+    "AlternateName": [
+      "3D战机"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4917,
+    "Name": "DOOM",
+    "AlternateName": [
+      "DOOM 32X",
+      "DOOM RR",
+      "ドゥーム",
+      "毁灭战士"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 206219,
+    "Name": "DOOM 32X Resurrection",
+    "AlternateName": [
+      "DOOM: Resurrection"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 169530,
+    "Name": "DOOM 64 32X",
+    "AlternateName": [
+      "Doom 64"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 169529,
+    "Name": "DOOM: Jaguar Levels",
+    "AlternateName": [
+      "JagDoom"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 458768,
+    "Name": "Double Symbol",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 156153,
+    "Name": "ECCO the Dolphin: CinePak Demo",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 20522,
+    "Name": "FIFA Soccer 96",
+    "AlternateName": [
+      "ＦＩＦＡサッカー９６"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458769,
+    "Name": "GameTap, Cup Noodles, and Bitter Tears",
+    "AlternateName": [
+      "Knuckles' Chaotix: GameTap, Cup Noodles, and Bitter Tears"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 425937,
+    "Name": "Golden Axe 32x Edition",
+    "AlternateName": [
+      "Golden Axe: 32X Edition"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 4911,
+    "Name": "Golf Magazine presents 36 Great Holes starring Fred Couples",
+    "AlternateName": [
+      "Golf Magazine: 36 Great Holes Starring Fred Couples",
+      "Golf Magazine Presents: 36 Great Holes Starring Fred Couples",
+      "ゴルフマ ガジン プレゼンツ ３６グレート ホールス スターリング フレッド・カプルス"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 483093,
+    "Name": "Homestar Runner: The Missing Awesome",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 164513,
+    "Name": "Judge Dredd",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 2290,
+    "Name": "Knuckles' Chaotix",
+    "AlternateName": [
+      "Chaotix",
+      "Chaotix: Featuring Knuckles the Echidna",
+      "カオティクス",
+      "カオティクス　～ＦＥＡＴＵＲＩＮＧ　ナックルズ　ザ　エキドゥナ～"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2609,
+    "Name": "Kolibri",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4918,
+    "Name": "Metal Head",
+    "AlternateName": [
+      "メタルヘッド"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4919,
+    "Name": "Mortal Kombat II",
+    "AlternateName": [
+      "Mortal Kombat II Kyūkyoku Shinken",
+      "Mortal Kombat II: Kyuukyoku Shinken",
+      "モータルコンバットＩＩ ～究極神拳～",
+      "真人快打2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458770,
+    "Name": "Mortal Kombat II: Arcade Edition",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 9076,
+    "Name": "Motocross Championship",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 9077,
+    "Name": "NBA Jam Tournament Edition",
+    "AlternateName": [
+      "ＮＢＡ ＪＡＭ トーナメントエディション",
+      "ＮＢＡジャム・トーナメントエディション"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14262,
+    "Name": "NFL Quarterback Club",
+    "AlternateName": [
+      "ＮＦＬクォーターバッククラブ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162492,
+    "Name": "Pinocchio",
+    "AlternateName": [
+      "Disney’s Pinocchio"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 9079,
+    "Name": "Pitfall: The Mayan Adventure",
+    "AlternateName": [
+      "ピットフォール",
+      "ピットフォール マヤの大冒険"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4922,
+    "Name": "Primal Rage",
+    "AlternateName": [
+      "プライマルレイジ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462975,
+    "Name": "Prime Time NFL Starring Deion Sanders",
+    "AlternateName": [
+      "NFL Prime Time",
+      "Prime Time NFL",
+      "Prime Time NFL Football"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 453692,
+    "Name": "Rayman",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 9080,
+    "Name": "RBI Baseball '95",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 30674,
+    "Name": "Sangokushi IV",
+    "AlternateName": [
+      "Romance of the Three Kingdoms IV: Wall of Fire",
+      "三國志ＩＶ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4923,
+    "Name": "Shadow Squadron",
+    "AlternateName": [
+      "Stellar Assault",
+      "ステラアサルト"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465704,
+    "Name": "Sigil",
+    "AlternateName": [
+      "DOOM: Sigil",
+      "SI6IL"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 454914,
+    "Name": "Sonic Robo Blast 32X",
+    "AlternateName": [
+      "Sonic Robo Blast 2 32X"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 183533,
+    "Name": "Sonic the Hedgehog 32X",
+    "AlternateName": [
+      "Sonic 32X"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 95752,
+    "Name": "SoulStar X",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 117,
+    "Name": "Space Harrier",
+    "AlternateName": [
+      "스페이스 해리어",
+      "スペースハリアー"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 208034,
+    "Name": "Spot Goes to Hollywood",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 5970,
+    "Name": "Star Trek: Starfleet Academy: Starship Bridge Simulator",
+    "AlternateName": [
+      "Star Trek: Starfleet Academy Starship Bridge Simulator"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4926,
+    "Name": "Star Wars Arcade",
+    "AlternateName": [
+      "スターウォーズ アーケード"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 9081,
+    "Name": "T-MEK",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4927,
+    "Name": "Tempo",
+    "AlternateName": [
+      "テンポ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4925,
+    "Name": "The Amazing Spider-Man: Web of Fire",
+    "AlternateName": [
+      "Spider-Man: Web of Fire"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155502,
+    "Name": "The Question",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 9082,
+    "Name": "Toughman Contest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 183741,
+    "Name": "Ultimate Doom",
+    "AlternateName": [
+      "32X Ultimate Doom",
+      "Ultimate Doom 32X"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 183788,
+    "Name": "Ultimate Doom 3 & 4",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 4928,
+    "Name": "Virtua Fighter",
+    "AlternateName": [
+      "VR战士",
+      "バーチャファイター"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20518,
+    "Name": "Virtua Hamster",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 4929,
+    "Name": "Virtua Racing Deluxe",
+    "AlternateName": [
+      "V.R. Virtua Racing Deluxe",
+      "Ｖ．Ｒ．バーチャレーシング デラックス",
+      "バーチャレーシング デラックス"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4230,
+    "Name": "Wolfenstein 3D",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 169531,
+    "Name": "Wolfenstein 3D: Spear of Destiny",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 476565,
+    "Name": "Wonder boy",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 20521,
+    "Name": "World Series Baseball starring Deion Sanders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5971,
+    "Name": "WWF Raw",
+    "AlternateName": [
+      "WWF Rō",
+      "WWF Rou",
+      "ＷＷＦ・ロウ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14263,
+    "Name": "WWF WrestleMania: The Arcade Game",
+    "AlternateName": [
+      "ＷＷＦレッスルマニア・ジ・アーケードゲーム",
+      "レッスルマニア・ジ・アーケードゲーム"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20520,
+    "Name": "X-Men: Mind Games",
+    "AlternateName": [
+      "X-Men"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 183911,
+    "Name": "xRick",
+    "AlternateName": [
+      "Rick Dangerous 32X"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 183778,
+    "Name": "Yeti 3D",
+    "AlternateName": [
+      "Yeti3D"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 9083,
+    "Name": "Zaxxon's Motherbase 2000",
+    "AlternateName": [
+      "Motherbase",
+      "Parasquad",
+      "~Zaxxon's Motherbase",
+      "パラスコード"
+    ],
+    "ReleaseType": "Released"
+  }
+]

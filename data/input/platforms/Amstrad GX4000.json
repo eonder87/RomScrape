@@ -1,0 +1,200 @@
+[
+  {
+    "DatabaseID": 121705,
+    "Name": "Barbarian II: The Dungeon of Drax",
+    "AlternateName": [
+      "Barbarian II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 448777,
+    "Name": "Batman",
+    "AlternateName": [
+      "Batman: The Movie"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 215639,
+    "Name": "BEARS!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 461708,
+    "Name": "Blinky's Scary School",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 218092,
+    "Name": "Blue Angel 69",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 126355,
+    "Name": "Burnin' Rubber",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130519,
+    "Name": "Chase HQ II: Special Criminal Investigation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126349,
+    "Name": "Copter 271",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126328,
+    "Name": "Crazy Cars II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126350,
+    "Name": "Dick Tracy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126329,
+    "Name": "Fire & Forget II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 158942,
+    "Name": "Fluff",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126356,
+    "Name": "Klax",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126351,
+    "Name": "Mystical",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126316,
+    "Name": "Navy Seals",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126352,
+    "Name": "No Exit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126353,
+    "Name": "Operation Thunderbolt",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126357,
+    "Name": "Pang",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126340,
+    "Name": "Panza Kick Boxing",
+    "AlternateName": [
+      "Best of the Best: Championship Karate"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126362,
+    "Name": "Plotting",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126363,
+    "Name": "Pro Tennis Tour",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126364,
+    "Name": "Robocop 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129360,
+    "Name": "Skeet Shoot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218093,
+    "Name": "Stryker in the Crypts of Trogan",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 126361,
+    "Name": "Super Pinball Magic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126330,
+    "Name": "Switch Blade",
+    "AlternateName": [
+      "Switchblade"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126365,
+    "Name": "Tennis Cup 2",
+    "AlternateName": [
+      "Tennis Cup II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127432,
+    "Name": "The Enforcer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126358,
+    "Name": "Tintin on the Moon",
+    "AlternateName": [
+      "Tintin sur la Lune"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126354,
+    "Name": "Wild Streets",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126366,
+    "Name": "World of Sports",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

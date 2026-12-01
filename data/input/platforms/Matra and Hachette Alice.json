@@ -1,0 +1,421 @@
+[
+  {
+    "DatabaseID": 148527,
+    "Name": "Al * Berthe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447050,
+    "Name": "Alphabet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446659,
+    "Name": "Annexion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148574,
+    "Name": "Breakout",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148529,
+    "Name": "Casse-Tete dans le Metro",
+    "AlternateName": [
+      "Casse-tete dans le Metro",
+      "Puzzle in the Metro"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148531,
+    "Name": "Color-Mind",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148530,
+    "Name": "Coloric / La Marelle",
+    "AlternateName": [
+      "Coloric",
+      "La Marelle"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148532,
+    "Name": "Crocky",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148591,
+    "Name": "Decouvrez Alice",
+    "AlternateName": [
+      "Decouvrez"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148595,
+    "Name": "Dessine-Moi",
+    "AlternateName": [
+      "Dessine Moi",
+      "Draw Me"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148596,
+    "Name": "Dialogue avec une Sauterelle",
+    "AlternateName": [
+      "Dialogue Avec Une Sauterelle",
+      "Dialogue with a Grasshopper"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148575,
+    "Name": "Eggs",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148594,
+    "Name": "Exercices De Calcul",
+    "AlternateName": [
+      "Calcuation Exercises",
+      "Exercices De Calcul"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148597,
+    "Name": "Faire Le Point Bac Maths 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148598,
+    "Name": "Faire Le Point Bac Maths 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446822,
+    "Name": "faire le Point-Bac: Français 1",
+    "AlternateName": [
+      "Faire le Point-Bac: Francais 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148533,
+    "Name": "Fringale",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148534,
+    "Name": "Galaxion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148535,
+    "Name": "Galixian",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148537,
+    "Name": "Géographie Française",
+    "AlternateName": [
+      "French Geography",
+      "Geographie Francaise"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148538,
+    "Name": "Géographie mondiale",
+    "AlternateName": [
+      "Geographie Mondiale",
+      "World Geopgraphy"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148576,
+    "Name": "Horse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148601,
+    "Name": "IVA: Incrustation Video",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148539,
+    "Name": "Jeu de Dames",
+    "AlternateName": [
+      "Checkers"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148540,
+    "Name": "Jeu des 6 Lys",
+    "AlternateName": [
+      "Game of 6 Lilies",
+      "Jeu des 6 Lys"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446594,
+    "Name": "Jouez avec Alice",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148541,
+    "Name": "Jouez avec Alice 2: Le Mans/Squash",
+    "AlternateName": [
+      "Jouez avec Alice 2",
+      "Play with Alice #2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148542,
+    "Name": "Kangourou",
+    "AlternateName": [
+      "Kangaroo",
+      "Kangourou"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148577,
+    "Name": "La Caverne Des Morlocks",
+    "AlternateName": [
+      "The Cave of Morlocks"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148544,
+    "Name": "La Chenille Infernale",
+    "AlternateName": [
+      "La Chenille Infernale",
+      "The Infernal Caterpillar"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148599,
+    "Name": "La Clé des Sons",
+    "AlternateName": [
+      "The Century of Sound"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148546,
+    "Name": "La Grenouille a m'Alice",
+    "AlternateName": [
+      "La Grenouille a m'Alice",
+      "The Frog at Alice"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148547,
+    "Name": "La Marelle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148578,
+    "Name": "Lander",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148549,
+    "Name": "Le moteur à explosion",
+    "AlternateName": [
+      "Le Moteur a Explosion",
+      "The Explosion Engine"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148551,
+    "Name": "Le Sphinx d'Or",
+    "AlternateName": [
+      "Le Sphinx d'Or",
+      "The Golden Sphinx"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446672,
+    "Name": "Lettres en Desordre",
+    "AlternateName": [
+      "Lettres en Désordre"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446603,
+    "Name": "Lire vite et bien",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148579,
+    "Name": "Loto",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148552,
+    "Name": "Monopolic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446888,
+    "Name": "Multiplications casse-tête",
+    "AlternateName": [
+      "Multiplications casse-tete"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148553,
+    "Name": "Mur de Briques",
+    "AlternateName": [
+      "Brick Wa;;",
+      "Mur de Briques"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148580,
+    "Name": "Penud",
+    "AlternateName": [
+      "Hanged",
+      "Pendu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148555,
+    "Name": "Pillage Cosmique",
+    "AlternateName": [
+      "Cosmic Looting"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148556,
+    "Name": "Plan de Vol",
+    "AlternateName": [
+      "Flight Plan",
+      "Plan de Vol"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148581,
+    "Name": "Pong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148582,
+    "Name": "Road Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148583,
+    "Name": "Slalom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148584,
+    "Name": "Sorcellerie",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148557,
+    "Name": "Sous-Marin",
+    "AlternateName": [
+      "Sous-Marin",
+      "Submarine"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148558,
+    "Name": "Tank",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148585,
+    "Name": "Télérama N°1",
+    "AlternateName": [
+      "Telerama N1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148586,
+    "Name": "Télérama N°2",
+    "AlternateName": [
+      "Telerama N2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148559,
+    "Name": "Une Affaire en Or",
+    "AlternateName": [
+      "A Golden Case",
+      "Une Affaire en Or"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148560,
+    "Name": "World War 3 / Tank",
+    "AlternateName": [
+      "Tank",
+      "World War 3",
+      "World War III"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446600,
+    "Name": "Écologie, cycle de vie",
+    "AlternateName": [
+      "Ecologie, Cycle de vie"
+    ],
+    "ReleaseType": "Released"
+  }
+]

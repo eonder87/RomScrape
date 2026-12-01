@@ -1,0 +1,487 @@
+[
+  {
+    "DatabaseID": 140489,
+    "Name": "2 in 1: Block Buster and Cross High",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133922,
+    "Name": "2 in 1: Hash Block / Eagle Plan",
+    "AlternateName": [
+      "2 in 1: Hash Blocks + Eagle Plan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219049,
+    "Name": "4 in 1: Hash Block / Challenger Tank / Brain Power / Jacky Lucky",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133975,
+    "Name": "Alien",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465627,
+    "Name": "AntiAir Mini",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 456241,
+    "Name": "Assembloids",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 133976,
+    "Name": "Balloon Fight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133924,
+    "Name": "Block Buster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133981,
+    "Name": "Brain Power",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133978,
+    "Name": "Bubble World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133923,
+    "Name": "Carrier",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134003,
+    "Name": "Cave Wonders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134015,
+    "Name": "Challenger Tank",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133979,
+    "Name": "Chimera",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133980,
+    "Name": "Chinese Checkers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140485,
+    "Name": "Classic Casino",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134016,
+    "Name": "Climber",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466506,
+    "Name": "Cross Bomber",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466507,
+    "Name": "Cross Chase",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210883,
+    "Name": "Cross High",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466508,
+    "Name": "Cross Horde",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466509,
+    "Name": "Cross Shoot",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466505,
+    "Name": "Cross Shuriken",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466516,
+    "Name": "Cross Snake",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466514,
+    "Name": "Cross Stinger",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466513,
+    "Name": "Cross Verbix",
+    "AlternateName": [
+      "Verbix"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 134017,
+    "Name": "Crystball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133925,
+    "Name": "Dancing Block",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133926,
+    "Name": "Delta Hero",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140480,
+    "Name": "Dream World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133927,
+    "Name": "Eagle Plan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140478,
+    "Name": "Earth Defender",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140481,
+    "Name": "Fatal Craft",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133928,
+    "Name": "Final Combat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133982,
+    "Name": "Galactic Crusader",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140482,
+    "Name": "Galaxy Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133983,
+    "Name": "Grand Prix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133984,
+    "Name": "Happy Pairs",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133985,
+    "Name": "Happy Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133977,
+    "Name": "Hash Blocks",
+    "AlternateName": [
+      "Hash Block"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133993,
+    "Name": "Hero Hawk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133994,
+    "Name": "Hero Kid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129952,
+    "Name": "Honey Bee",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133986,
+    "Name": "Jacky Lucky",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133987,
+    "Name": "Jaguar Bomber",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133988,
+    "Name": "John Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177634,
+    "Name": "Journey to the West",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133995,
+    "Name": "Juggler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129927,
+    "Name": "Kabi Island: Gold in Island",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134010,
+    "Name": "Kitchen War",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133989,
+    "Name": "Kung-Fu Street",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133990,
+    "Name": "Linear Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133991,
+    "Name": "Magincross",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203366,
+    "Name": "Majong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133992,
+    "Name": "Matta Blatta",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456240,
+    "Name": "Mazy Mini",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 133996,
+    "Name": "Olympic Trials",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133997,
+    "Name": "P52 Sea Battle",
+    "AlternateName": [
+      "P-52 Sea Battle",
+      "P.52 Sea Battle"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133998,
+    "Name": "Pacboy & Mouse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140483,
+    "Name": "Pacific Battle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133999,
+    "Name": "Penguin Hideout",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134000,
+    "Name": "Police Bust",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133972,
+    "Name": "Popo Team",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134001,
+    "Name": "Pyramid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140484,
+    "Name": "Recycle Design",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133973,
+    "Name": "Scaffolder",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134002,
+    "Name": "Soccer Champion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133974,
+    "Name": "Sonny Xpress",
+    "AlternateName": [
+      "Sonny X'Press"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134004,
+    "Name": "Space Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134005,
+    "Name": "SSSnake",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134006,
+    "Name": "Super Block",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134007,
+    "Name": "Super Kong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134008,
+    "Name": "Super Pang",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134009,
+    "Name": "Tasac 2010",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134011,
+    "Name": "Tennis Pro' 92",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134012,
+    "Name": "Thunder Shooting",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134013,
+    "Name": "Treasure Hunter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134030,
+    "Name": "Untouchable",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134014,
+    "Name": "Witty Cat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

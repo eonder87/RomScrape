@@ -1,0 +1,661 @@
+[
+  {
+    "DatabaseID": 474472,
+    "Name": "101 Starships",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465075,
+    "Name": "1944: Return to Midway",
+    "AlternateName": [
+      "1944"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 462810,
+    "Name": "1nvader",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470289,
+    "Name": "2048",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 462849,
+    "Name": "Ard-Drivin",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465076,
+    "Name": "Ardu Turf Masters",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465067,
+    "Name": "Ardu-EZ Button",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465068,
+    "Name": "Ardu-Man",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 458407,
+    "Name": "Ardu-Racer",
+    "AlternateName": [
+      "ArduRacer"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465069,
+    "Name": "Arduboy Says",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470913,
+    "Name": "ARDUBULLETs",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465071,
+    "Name": "ArduGods",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465618,
+    "Name": "Ardugolf",
+    "AlternateName": [
+      "ArduGolf: 18-Hole Mini Golf"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 485567,
+    "Name": "ArduLO",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 485568,
+    "Name": "Arduminer",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470281,
+    "Name": "ArduRogue",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465621,
+    "Name": "Ardusweeper",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465617,
+    "Name": "Arduventure: Trail of the Blade",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 461025,
+    "Name": "Ardynia",
+    "AlternateName": [
+      "Ardynia: An Elvish Adventure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465623,
+    "Name": "ARtillery",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465901,
+    "Name": "BiriBiriBeat",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 485569,
+    "Name": "BitWars",
+    "AlternateName": [
+      "Bit Wars"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470973,
+    "Name": "Blackjack",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470994,
+    "Name": "Blade Runner",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 465340,
+    "Name": "Blob Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471106,
+    "Name": "Blocks",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471383,
+    "Name": "Bone Shakers",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 474542,
+    "Name": "CandyWar",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 468576,
+    "Name": "CastleBoy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471004,
+    "Name": "Cat Mines",
+    "AlternateName": [
+      "CatMines"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471006,
+    "Name": "Catacombs of the Damned",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470995,
+    "Name": "Cattle Quest",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 469739,
+    "Name": "Chri-Bocchi Cat",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470996,
+    "Name": "Circuit Dude",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 485570,
+    "Name": "Cooties Attack",
+    "AlternateName": [
+      "Cooties Attack!"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470979,
+    "Name": "Crates 3D",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470972,
+    "Name": "Crazy Kart",
+    "AlternateName": [
+      "Krazy Kart!"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 460563,
+    "Name": "Dark and Under",
+    "AlternateName": [
+      "Dark & Under"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 469779,
+    "Name": "Dice of Fate",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470976,
+    "Name": "Dinosaur",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470982,
+    "Name": "Electrocardioground FX",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470992,
+    "Name": "Fill the Cup",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 468546,
+    "Name": "Fire Panic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470974,
+    "Name": "Flappy Ball",
+    "AlternateName": [
+      "Floaty Ball"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471110,
+    "Name": "Flappy Birdie",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470980,
+    "Name": "Floor Fall",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 469901,
+    "Name": "Fluffles Rainy Day",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471109,
+    "Name": "Galactea",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 469924,
+    "Name": "Hangman",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 469968,
+    "Name": "Holidate",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 468541,
+    "Name": "Kemono Patrol",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 479220,
+    "Name": "Knight Move",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471108,
+    "Name": "Kong II",
+    "AlternateName": [
+      "Arcade Kong II"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471112,
+    "Name": "Lagunita",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 468189,
+    "Name": "LongCat",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471115,
+    "Name": "MallARD Hunt",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471148,
+    "Name": "Micro Tank",
+    "AlternateName": [
+      "MicroTank"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471149,
+    "Name": "Micro TD",
+    "AlternateName": [
+      "MicroTD"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471144,
+    "Name": "MicroCity",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471113,
+    "Name": "Midnight Wild",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471151,
+    "Name": "Mini Rogue",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 468549,
+    "Name": "Monpals",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 474540,
+    "Name": "Montana",
+    "AlternateName": [
+      "Montana Solitaire"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471157,
+    "Name": "Mystic Balloon",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471153,
+    "Name": "Ninja Fuzzgrawth",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471150,
+    "Name": "Not Just a Hat Rack",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 472307,
+    "Name": "Oh Hell!",
+    "AlternateName": [
+      "Oh Hell FX"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471158,
+    "Name": "Oil Panic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 485571,
+    "Name": "Omega Horizon",
+    "AlternateName": [
+      "Omega Horizon: Mission 1"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471159,
+    "Name": "Paqman",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471160,
+    "Name": "PiCross",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471155,
+    "Name": "Pipes",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471221,
+    "Name": "Quarto!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471220,
+    "Name": "Rayne the Rogue",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 472376,
+    "Name": "Rhythum",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471223,
+    "Name": "Rick & Morty",
+    "AlternateName": [
+      "Rick and Morty",
+      "Rick and Morty Game"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471222,
+    "Name": "Rick Ardurous",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471224,
+    "Name": "Road Trip",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471210,
+    "Name": "Santa's Factory",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 481554,
+    "Name": "sdf",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 458465,
+    "Name": "Shattered Lands: Towers of Perdition",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471213,
+    "Name": "Single Ennead",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471219,
+    "Name": "Sirene",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471204,
+    "Name": "Sliding Tiles",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471206,
+    "Name": "SpaceCab",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471205,
+    "Name": "Star Honor",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471198,
+    "Name": "Starduino Classic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471200,
+    "Name": "Stonk Simulator",
+    "AlternateName": [
+      "$tonk Simulator"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471199,
+    "Name": "Sudoku-NBP",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471207,
+    "Name": "Tackle Box",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470912,
+    "Name": "The Bounce",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470922,
+    "Name": "The Crawl",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 485575,
+    "Name": "The Curse of Astarok",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471214,
+    "Name": "The Social Distance Game",
+    "AlternateName": [
+      "Social Distance"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471209,
+    "Name": "Tiny 2048",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 471215,
+    "Name": "Tiny Sokoban",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471216,
+    "Name": "Tiny-DDug",
+    "AlternateName": [
+      "Tiny DDug"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471203,
+    "Name": "Tower of Pain",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 485572,
+    "Name": "Turtle Bridge",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471201,
+    "Name": "Under the Tower",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471202,
+    "Name": "Virus LQP-79",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 485573,
+    "Name": "Yatzy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 464994,
+    "Name": "Zoo at Midnight",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  }
+]

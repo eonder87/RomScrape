@@ -1,0 +1,787 @@
+[
+  {
+    "DatabaseID": 27587,
+    "Name": "Anchorz Field",
+    "AlternateName": [
+      "Anchor Field Z"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27588,
+    "Name": "Armored Unit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27589,
+    "Name": "Bakusou Dekotora Densetsu",
+    "AlternateName": [
+      "Bakusō Dekotora Densetsu for WonderSwan",
+      "Bakusou Dekotora Densetsu for WonderSwan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19545,
+    "Name": "beatmania for WonderSwan",
+    "AlternateName": [
+      "Beatmania",
+      "beat mania for WonderSwan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19613,
+    "Name": "Buffers Evolution",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27590,
+    "Name": "Cardcaptor Sakura: Sakura to Fushigi na Clow Card",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19546,
+    "Name": "Chaos Gear: Michibi Kareshi Mono",
+    "AlternateName": [
+      "Chaos Gear: Michibikareshi Mono"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27592,
+    "Name": "Cho Aniki: Otoko no Tamafuda",
+    "AlternateName": [
+      "Chō Aniki: Otoko no Tamafuda",
+      "Chou Aniki: Otoko no Tamafuda"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27591,
+    "Name": "Chocobo no Fushigi na Dungeon for WonderSwan",
+    "AlternateName": [
+      "Chocobo no Fushigi na Dungeon",
+      "Chocobo's Dungeon For WonderSwan",
+      "Chocobo's Mysterious Dungeon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27593,
+    "Name": "Chou-Denki Card Battle: Youfu Makai - Kikuchi Shuugyou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27594,
+    "Name": "Clock Tower for WonderSwan",
+    "AlternateName": [
+      "Clock Tower"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465619,
+    "Name": "Cracky Mini",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 19547,
+    "Name": "Crazy Climber",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27596,
+    "Name": "Densha de Go!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27597,
+    "Name": "Densha de Go! 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27599,
+    "Name": "Digimon Adventure 02: Tag Tamers",
+    "AlternateName": [
+      "Digimon 02: Tag Tamers"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27600,
+    "Name": "Digimon Adventure: Anode Tamer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472205,
+    "Name": "Digimon Adventure: Campaign Limited Version",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27601,
+    "Name": "Digimon Adventure: Cathode Tamer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27598,
+    "Name": "Digital Monster Ver. WonderSwan",
+    "AlternateName": [
+      "Digimon: Ver. WonderSwan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27602,
+    "Name": "Digital Partner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27603,
+    "Name": "Dokodemo Hamster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27604,
+    "Name": "Engacho! for WonderSwan",
+    "AlternateName": [
+      "Engacho!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135014,
+    "Name": "Fever: Sankyo Koushiki Pachinko Simulation for WonderSwan",
+    "AlternateName": [
+      "Fever: Sankyo Koushiki Pachinko Simulation"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27605,
+    "Name": "Final Lap 2000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27606,
+    "Name": "Fire Pro Wrestling for WonderSwan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27607,
+    "Name": "Fishing Freaks: BassRise for WonderSwan",
+    "AlternateName": [
+      "Fishing Freaks: Bass Rise for WonderSwan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27608,
+    "Name": "From TV Animation One Piece: Mezase Kaizoku Ou!",
+    "AlternateName": [
+      "One Piece: Become the Pirate King!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27609,
+    "Name": "Ganso JaJaMaru-kun",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19614,
+    "Name": "Glocal Hexcite",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27610,
+    "Name": "Gomoku Narabe & Reversi: Touryuumon",
+    "AlternateName": [
+      "Gomoku Narabe & Reversi Tōryūmon",
+      "Toryu Gate: Go Meiheibe and Level Nobori Ryuumon",
+      "五目並べ&リバーシ: 登龍門"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27611,
+    "Name": "Goraku Ou Tango!",
+    "AlternateName": [
+      "Goraku Ō Tango! "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27612,
+    "Name": "Gunpey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27613,
+    "Name": "Hanafuda Shiyouyo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27614,
+    "Name": "Harobots",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27624,
+    "Name": "Hunter X Hunter: Ishi o Tsugu Mono",
+    "AlternateName": [
+      "Hunter × Hunter: Those Who Inherit Will",
+      "Hunter X Hunter: Ishi o Tsugomono"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27627,
+    "Name": "Kakutou Ryouri Densetsu Bistro Recipe: Wonder Battle Hen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27628,
+    "Name": "Kaze no Klonoa: Moonlight Museum",
+    "AlternateName": [
+      "Kaze no Klonoa: Moonlight Museum",
+      "Klonoa: Moonlight Museum",
+      "风之克罗诺亚 月光博物馆"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155265,
+    "Name": "Keiba Yosou Shien Soft: Yosou Shin Karon",
+    "AlternateName": [
+      "Keiba Yosou Shien Soft: Yosou Shinkaron"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27629,
+    "Name": "KISS Yori... Seaside Serenade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27630,
+    "Name": "Kosodate Quiz: Dokodemo My Angel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27631,
+    "Name": "Kyousouba Ikusei Simulation: Keiba",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27632,
+    "Name": "Langrisser Millennium WS: The Last Century",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27633,
+    "Name": "Last Stand",
+    "AlternateName": [
+      "LastStand"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27634,
+    "Name": "Lode Runner for WonderSwan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27635,
+    "Name": "Macross: True Love Song",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27636,
+    "Name": "Magical Drop for WonderSwan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137281,
+    "Name": "Mahjong Touryuumon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19548,
+    "Name": "Makaimura for WonderSwan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27639,
+    "Name": "Medarot Perfect Edition: Kabuto Version",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27640,
+    "Name": "Medarot Perfect Edition: Kuwagata Version",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27641,
+    "Name": "Meitantei Conan: Majutsushi no Chousenjou!",
+    "AlternateName": [
+      "Detective Conan: Majyutsyushi no Chousenjyou",
+      "Meitantei Conan: Majutsushi no Chōsenjō!",
+      "名侦探柯南 魔术师的挑战书"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27642,
+    "Name": "Meitantei Conan: Nishi no Meitantei Saidai no Kiki!?",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27638,
+    "Name": "Meta Communication Therapy: Nee Kiite!",
+    "AlternateName": [
+      "Metakomi Theraphy: Nee Kiite!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27643,
+    "Name": "Mingle Magnet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19549,
+    "Name": "Mobile Suit Gundam MSVS",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137303,
+    "Name": "MobileWonderGate",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 27644,
+    "Name": "Moero!! Pro Yakyuu Rookies",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137287,
+    "Name": "Morita Shougi for WonderSwan",
+    "AlternateName": [
+      "Morita Shogi for WonderSwan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27645,
+    "Name": "Nazo Ou Pocket",
+    "AlternateName": [
+      "Nazo-Oh Pocket"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27646,
+    "Name": "Neon Genesis Evangelion: Angel Raising Project",
+    "AlternateName": [
+      "Neon Genesis Evangelion: Shito Ikusei"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27647,
+    "Name": "Nice On",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155268,
+    "Name": "Nihon Pro Mahjong Renmei Kounin: Tetsuman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27648,
+    "Name": "Nobunaga no Yabou for Wonderswan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27649,
+    "Name": "Ou-chan no Oekaki Logic",
+    "AlternateName": [
+      "Oh-chan no Oekaki Logic"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19615,
+    "Name": "Pocket Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140322,
+    "Name": "Pro Mahjong Kiwame for WonderSwan",
+    "AlternateName": [
+      "Pro Mahjong Kiwame"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27650,
+    "Name": "Puyo Puyo Tsuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27651,
+    "Name": "Puzzle Bobble",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27652,
+    "Name": "Rainbow Islands: Putty's Party",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27653,
+    "Name": "Ring ∞",
+    "AlternateName": [
+      "Ring Infinity"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137934,
+    "Name": "Robot Works",
+    "AlternateName": [
+      "Wonder Borg"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19616,
+    "Name": "Rockman & Forte: Mirai Kara no Chousensha",
+    "AlternateName": [
+      "Megaman & Bass: Challenger from the Future",
+      "Mega Man & Bass: Challenger from the Future",
+      "Rockman & Forte: Challenger from the Future",
+      "Rockman & Forte Mirai kara no Chōsensha"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27654,
+    "Name": "Sangokushi for WonderSwan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27655,
+    "Name": "Sangokushi II for WonderSwan",
+    "AlternateName": [
+      "Rekishi Simulation Sangokushi II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27657,
+    "Name": "SD Gundam G Generation: Gather Beat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27656,
+    "Name": "SD Gundam: Emotional Jam",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27658,
+    "Name": "SD Gundam: Gashapon Senki Episode 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27659,
+    "Name": "Senkaiden: TV Animation Senkaiden Houshin Engi Yori",
+    "AlternateName": [
+      "仙界传"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27660,
+    "Name": "Sennou Millennium",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27661,
+    "Name": "Shanghai Pocket",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27662,
+    "Name": "Shin Nihon Pro Wrestling: Toukon Retsuden",
+    "AlternateName": [
+      "Shin Nippon Pro Wrestling: Toukon Retsuden"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155267,
+    "Name": "Shougi Touryuumon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27663,
+    "Name": "Side Pocket for WonderSwan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27664,
+    "Name": "Slither Link",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27665,
+    "Name": "Soccer Yarou!: Challenge the World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27666,
+    "Name": "Sotsugyou: Graduation for WonderSwan",
+    "AlternateName": [
+      "Sotsugyou for WonderSwan",
+      "毕业"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27667,
+    "Name": "Space Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27668,
+    "Name": "Super Robot Taisen Compact",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27669,
+    "Name": "Super Robot Taisen Compact 2 Dai-1-Bu: Chijou Gekidou Hen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27670,
+    "Name": "Super Robot Taisen Compact 2 Dai-2-Bu: Uchuu Gekishin Hen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27671,
+    "Name": "Super Robot Taisen Compact 2 Dai-3-Bu: Ginga Kessen-hen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 31927,
+    "Name": "Taikyoku Igo: Heisei Kiin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27595,
+    "Name": "Tane wo Maku Tori",
+    "AlternateName": [
+      "D's Garage 21 Koubo Game: Tane o Maku Tori",
+      "D's Garage 21 Koubo Game: Tane wo Maku Tori",
+      "Tane o Maku Tori"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27672,
+    "Name": "Tanjou Debut for WonderSwan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27673,
+    "Name": "Tarepanda no Gunpey",
+    "AlternateName": [
+      "Tare Panda no Gunpey"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27674,
+    "Name": "Tekken Card Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 200872,
+    "Name": "Tenori-on",
+    "AlternateName": [
+      "Mobile interactive music machine Tenori-on"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 27675,
+    "Name": "Terrors",
+    "AlternateName": [
+      "恐惧"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27676,
+    "Name": "Tetsujin 28 Gou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27677,
+    "Name": "Time Bokan Series: Bokan Densetsu: Buta mo Odaterya Doronboo",
+    "AlternateName": [
+      "Time Bokan Series: Bokan Densetsu: Butamo Odaterya Doronbou"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27678,
+    "Name": "Tokyo Majin Gakuen: Fuju Houroku",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127354,
+    "Name": "Trump Collection 2: Bottom Up Teki Sekaiisshuu no Tabi",
+    "AlternateName": [
+      "Trump Collection 2: Bottom Up Teki Sekai Isshuu no Tabi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127425,
+    "Name": "Trump Collection: Bottom Up Teki Trump Seikatsu",
+    "AlternateName": [
+      "Trump Collection: Bottom Up Teki Trump Seikatsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27680,
+    "Name": "Turntablist: DJ Battle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27681,
+    "Name": "Umizuri ni Ikou!",
+    "AlternateName": [
+      "Umitsuri ni Ikou!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27625,
+    "Name": "Uzumaki: Denshi Kaiki Hen",
+    "AlternateName": [
+      "Uzumaki: Denshi Kaikihen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27626,
+    "Name": "Uzumaki: Noroi Simulation",
+    "AlternateName": [
+      "Itou Junji Uzumaki: Noroi Simulation",
+      "Uzumaki ~Curse Simulation~"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27682,
+    "Name": "Vaitz Blade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27685,
+    "Name": "Wonder Stadium",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27687,
+    "Name": "Wonder Stadium '99",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177552,
+    "Name": "WonderSwan Handy Sonar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27684,
+    "Name": "Wuz↑b? Produce: Street Dancer ",
+    "AlternateName": [
+      "Wasabi Produce: Street Dancer"
+    ],
+    "ReleaseType": "Released"
+  }
+]

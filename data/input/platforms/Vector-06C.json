@@ -1,0 +1,16 @@
+[
+  {
+    "DatabaseID": 167572,
+    "Name": "ADSKOK",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 168178,
+    "Name": "CD-Pacman",
+    "AlternateName": [
+      "cdpacman"
+    ],
+    "ReleaseType": "Released"
+  }
+]

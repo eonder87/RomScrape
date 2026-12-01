@@ -1,0 +1,125 @@
+[
+  {
+    "DatabaseID": 128722,
+    "Name": "Bubble Boy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 163208,
+    "Name": "Car Racing",
+    "AlternateName": [
+      "Formel 1"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 128723,
+    "Name": "Continental Galaxy",
+    "AlternateName": [
+      "Continental Galaxy 2000"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128724,
+    "Name": "Dungeon Adventure",
+    "AlternateName": [
+      "Dungeon Advanture"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128725,
+    "Name": "Falling Block!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201179,
+    "Name": "Finite Zone",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 174251,
+    "Name": "Fuss-Ball",
+    "AlternateName": [
+      "3on3 Soccer",
+      "Soccer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128726,
+    "Name": "Go Bang!",
+    "AlternateName": [
+      "Go Bang"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128727,
+    "Name": "Hyper Space",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128728,
+    "Name": "Kung Fu",
+    "AlternateName": [
+      "Kung Fu Challenge"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201226,
+    "Name": "Move It",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 128729,
+    "Name": "Pin Ball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128730,
+    "Name": "Space Castle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201180,
+    "Name": "Space Invader",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201181,
+    "Name": "Space Warrior",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 201182,
+    "Name": "Tank War",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128731,
+    "Name": "Tennis",
+    "AlternateName": [
+      "Tennis Master"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128732,
+    "Name": "Urban Champion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

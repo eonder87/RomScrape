@@ -1,0 +1,852 @@
+[
+  {
+    "DatabaseID": 91043,
+    "Name": "007 James Bond",
+    "AlternateName": [
+      "James Bond 007"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472236,
+    "Name": "Akalabeth1000",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 455995,
+    "Name": "Arno Dash",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 472142,
+    "Name": "Arno Dash 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 33324,
+    "Name": "Bank Panic",
+    "AlternateName": [
+      "バンクパニック",
+      "比利大盜"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107045,
+    "Name": "Bomb Jack",
+    "AlternateName": [
+      "ボンジャック",
+      "超人"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157974,
+    "Name": "Bomberman Special",
+    "AlternateName": [
+      "轟炸隊"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 33326,
+    "Name": "Borderline",
+    "AlternateName": [
+      "ボーダーライン"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 100953,
+    "Name": "C-So!",
+    "AlternateName": [
+      "C So!",
+      "シーソー",
+      "頑皮鬼"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 160698,
+    "Name": "Cabbage Patch Kids",
+    "AlternateName": [
+      "娃娃歷險"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 33327,
+    "Name": "Chack'n Pop",
+    "AlternateName": [
+      "チャックン ポップ",
+      "打漁"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107047,
+    "Name": "Challenge Derby",
+    "AlternateName": [
+      "チャレンジダービー"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107059,
+    "Name": "Champion Baseball",
+    "AlternateName": [
+      "世界棒球賽"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35134,
+    "Name": "Champion Billiards",
+    "AlternateName": [
+      "花式撞球"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107213,
+    "Name": "Champion Boxing",
+    "AlternateName": [
+      "拳王爭霸戰"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107214,
+    "Name": "Champion Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107215,
+    "Name": "Champion Ice Hockey",
+    "AlternateName": [
+      "曲棍球"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107216,
+    "Name": "Champion Kendou",
+    "AlternateName": [
+      "劍道"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107217,
+    "Name": "Champion Pro Wrestling",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35135,
+    "Name": "Champion Soccer",
+    "AlternateName": [
+      "足球王"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107218,
+    "Name": "Champion Tennis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127210,
+    "Name": "Championship Lode Runner",
+    "AlternateName": [
+      "尋寶二代"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418236,
+    "Name": "Cheril Perils Classic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 100954,
+    "Name": "Choplifter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 173873,
+    "Name": "Circus Charlie",
+    "AlternateName": [
+      "馬戲團"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 100955,
+    "Name": "Congo Bongo",
+    "AlternateName": [
+      "コンゴ・ボンゴ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 100951,
+    "Name": "Doki Doki Penguin Land",
+    "AlternateName": [
+      "Dokidoki Penguin Land"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35136,
+    "Name": "Dragon Wang",
+    "AlternateName": [
+      "ドラゴン・ワン",
+      "精武門"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35128,
+    "Name": "Drol",
+    "AlternateName": [
+      "救難小英雄"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446761,
+    "Name": "Earth Attack",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 107212,
+    "Name": "Elevator Action",
+    "AlternateName": [
+      "諜對諜"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107219,
+    "Name": "Exerion",
+    "AlternateName": [
+      "地球保衛戰"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102352,
+    "Name": "Flicky",
+    "AlternateName": [
+      "餓貓抓小雞"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446926,
+    "Name": "Foryster",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 33168,
+    "Name": "Girl's Garden",
+    "AlternateName": [
+      "美人會英雄"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 33246,
+    "Name": "GOLGO 13",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35146,
+    "Name": "GP World",
+    "AlternateName": [
+      "瘋狂大賽車"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35130,
+    "Name": "Gulkave",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107222,
+    "Name": "Guzzler",
+    "AlternateName": [
+      "水精靈"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 33244,
+    "Name": "H.E.R.O.",
+    "AlternateName": [
+      "青蜂俠"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446927,
+    "Name": "H7N9",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 107223,
+    "Name": "Hang-On II",
+    "AlternateName": [
+      "摩托飛車"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107335,
+    "Name": "Home Mahjong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446769,
+    "Name": "Hopman",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 35132,
+    "Name": "Hustle Chumy",
+    "AlternateName": [
+      "頑皮鼠"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107341,
+    "Name": "Hyper Sports",
+    "AlternateName": [
+      "奧運大賽"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 173872,
+    "Name": "Hyper Sports 2",
+    "AlternateName": [
+      "奧運二代"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 418237,
+    "Name": "Jet Paco & Jet Puri",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 164916,
+    "Name": "King's Valley",
+    "AlternateName": [
+      "金字塔"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 446994,
+    "Name": "Klondike Solitaire",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165647,
+    "Name": "Knightmare",
+    "AlternateName": [
+      "魔域伝奇"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 107342,
+    "Name": "Lode Runner",
+    "AlternateName": [
+      "尋寶記"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472150,
+    "Name": "Loretta no Shouzou: Sherlock Holmes",
+    "AlternateName": [
+      "Loretta no Shōzō: Sherlock Holmes"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165739,
+    "Name": "Magical Kid Wiz",
+    "AlternateName": [
+      "魔法師"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 173869,
+    "Name": "Magical Tree",
+    "AlternateName": [
+      "魔鬼樹"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 127202,
+    "Name": "Mahjong",
+    "AlternateName": [
+      "Sega Mahjong",
+      "雙人麻雀"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446792,
+    "Name": "Mahjong Solitaire",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 35145,
+    "Name": "Monaco GP",
+    "AlternateName": [
+      "摩納哥賽車"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107580,
+    "Name": "N-Sub",
+    "AlternateName": [
+      "潛水大戰"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35138,
+    "Name": "Ninja Princess",
+    "AlternateName": [
+      "忍者公主"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107581,
+    "Name": "Okamoto Ayako no Match Play Golf",
+    "AlternateName": [
+      "女子高爾夫"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35139,
+    "Name": "Orguss",
+    "AlternateName": [
+      "太空怪獸"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107612,
+    "Name": "Othello",
+    "AlternateName": [
+      "黑白棋"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107613,
+    "Name": "Pacar",
+    "AlternateName": [
+      "迷魂車"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107614,
+    "Name": "Pachinko",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107615,
+    "Name": "Pachinko II",
+    "AlternateName": [
+      "賓果遊戲"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446811,
+    "Name": "Palikat",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 446812,
+    "Name": "Pegged",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175580,
+    "Name": "Ping Pong",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 175581,
+    "Name": "Pippols",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 35140,
+    "Name": "Pitfall II: The Lost Caverns",
+    "AlternateName": [
+      "法櫃奇兵"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446813,
+    "Name": "Pitman",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 107625,
+    "Name": "Pop Flamer",
+    "AlternateName": [
+      "精靈鼠"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107626,
+    "Name": "Q*bert",
+    "AlternateName": [
+      "Q*bert",
+      "Q-bert"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 173811,
+    "Name": "Rally-X",
+    "AlternateName": [
+      "Dū Dū Chē",
+      "嘟嘟車"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 173813,
+    "Name": "Road Fighter",
+    "AlternateName": [
+      "火箭車"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 107627,
+    "Name": "Rock n' Bolt",
+    "AlternateName": [
+      "摩天大樓"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 33247,
+    "Name": "Safari Hunting",
+    "AlternateName": [
+      "叢林歷險"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35141,
+    "Name": "Safari Race",
+    "AlternateName": [
+      "非洲大賽車"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107647,
+    "Name": "San-nin Mahjong",
+    "AlternateName": [
+      "3-nin Mahjong",
+      "三人麻雀"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107648,
+    "Name": "Sega Flipper",
+    "AlternateName": [
+      "Video Flipper",
+      "霹靂彈"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35142,
+    "Name": "Sega-Galaga",
+    "AlternateName": [
+      "蜜蜂二代"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107649,
+    "Name": "Serizawa Hachidan no Tsumeshougi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35143,
+    "Name": "Shinnyuushain Tooru-Kun",
+    "AlternateName": [
+      "Shinnyushain Tooru Kun",
+      "妙伙計"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107715,
+    "Name": "Sindbad Mystery",
+    "AlternateName": [
+      "天方夜譚"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 206992,
+    "Name": "Snake (Rick Skribna)",
+    "AlternateName": [
+      "Snake"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 447096,
+    "Name": "Snake (Under4Mhz)",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 107716,
+    "Name": "Soukoban",
+    "AlternateName": [
+      "I.Q.",
+      "倉庫番"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107717,
+    "Name": "Space Armor",
+    "AlternateName": [
+      "帝國大反擊"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107718,
+    "Name": "Space Invaders",
+    "AlternateName": [
+      "太空侵略戰"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107719,
+    "Name": "Space Mountain",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107720,
+    "Name": "Space Slalom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107721,
+    "Name": "Star Force",
+    "AlternateName": [
+      "スターフォース",
+      "星際大戰"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35137,
+    "Name": "Star Jacker",
+    "AlternateName": [
+      "太空城"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175582,
+    "Name": "Star Soldier",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 107722,
+    "Name": "Super Tank",
+    "AlternateName": [
+      "超級坦克"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218898,
+    "Name": "Super Uwol",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 472237,
+    "Name": "SwordWork",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 173851,
+    "Name": "Tank Battalion",
+    "AlternateName": [
+      "坦克大戰"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 158586,
+    "Name": "Terebi Oekaki",
+    "AlternateName": [
+      "テレビおえかき"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 97159,
+    "Name": "The Black Onyx",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35127,
+    "Name": "The Castle",
+    "AlternateName": [
+      "魔王迷宮"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165728,
+    "Name": "The Legend of Kage",
+    "AlternateName": [
+      "影子傳說"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 173852,
+    "Name": "TwinBee",
+    "AlternateName": [
+      "雙響炮"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 446977,
+    "Name": "Vexed",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 107723,
+    "Name": "Wonder Boy",
+    "AlternateName": [
+      "Wonder Boy",
+      "ワンダーボーイ",
+      "桃太郎"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107768,
+    "Name": "Yamato",
+    "AlternateName": [
+      "太和艦"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199952,
+    "Name": "Yie Ar Kung-Fu",
+    "AlternateName": [
+      "Gōngfu"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 173853,
+    "Name": "Yie Ar Kung-Fu II",
+    "AlternateName": [
+      "大刺客"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 107787,
+    "Name": "Zaxxon",
+    "AlternateName": [
+      "ザクソン",
+      "突擊大本營"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107788,
+    "Name": "Zippy Race",
+    "AlternateName": [
+      "MotoRace USA",
+      "ジッピーレース",
+      "摩托車遊美國"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107789,
+    "Name": "Zoom 909",
+    "AlternateName": [
+      "ズーム909",
+      "火狐狸"
+    ],
+    "ReleaseType": "Released"
+  }
+]

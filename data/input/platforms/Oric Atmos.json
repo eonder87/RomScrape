@@ -1,0 +1,1955 @@
+[
+  {
+    "DatabaseID": 458563,
+    "Name": "1337",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 458488,
+    "Name": "1k Centipede",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 458490,
+    "Name": "1k Colors",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 458459,
+    "Name": "1k Snake",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 458460,
+    "Name": "1k Space",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 458470,
+    "Name": "1k Sudoku",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 478930,
+    "Name": "2048",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479361,
+    "Name": "24 Heures Du Mans",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 441513,
+    "Name": "3-D Battlestar Defence",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458510,
+    "Name": "3D Driver",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 124839,
+    "Name": "3D Fongus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458515,
+    "Name": "3D Link Four",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 181151,
+    "Name": "3D Luffar-Schack",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175393,
+    "Name": "3D Maze & Breakout",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458517,
+    "Name": "3D Maze (-)",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 479291,
+    "Name": "3D Maze Escape",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 181528,
+    "Name": "3D Munch",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175926,
+    "Name": "3D Noughts & X's",
+    "AlternateName": [
+      "3D Noughts and Crosses",
+      "3D Noughts & Crosses",
+      "3D OXO"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479297,
+    "Name": "3D Os And Xs",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 458530,
+    "Name": "3X3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175917,
+    "Name": "4 Games for Children",
+    "AlternateName": [
+      "Four Games for Children"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458533,
+    "Name": "4KFire",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 458531,
+    "Name": "4KGyro",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175625,
+    "Name": "4KKong",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 181913,
+    "Name": "A View To A Kill: The Computer Game",
+    "AlternateName": [
+      "007: Dangereusement Votre",
+      "A View to a Kill"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 194703,
+    "Name": "A.T.M.",
+    "AlternateName": [
+      "Air Terre Mer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 183927,
+    "Name": "Acheron's Rage",
+    "AlternateName": [
+      "La Rage d'Acheron"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462557,
+    "Name": "Acrobates",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421913,
+    "Name": "Adventure Quest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458025,
+    "Name": "Aerial",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 467301,
+    "Name": "Aiglon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 467304,
+    "Name": "Airfox",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175793,
+    "Name": "Airline",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458326,
+    "Name": "AntiAir",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175716,
+    "Name": "Arena 3000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 198207,
+    "Name": "Arrow of Death",
+    "AlternateName": [
+      "Arrow of Death: Pt. 1",
+      "Mysterious Adventures: Arrow of Death by Brian Howard"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175863,
+    "Name": "Arrow of Death: Part 2",
+    "AlternateName": [
+      "Arrow of Death: Part II",
+      "Arrow of Death: Pt. 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175912,
+    "Name": "Arsene Lapin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458345,
+    "Name": "Ascend",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 215861,
+    "Name": "Asteroids (Arctic Computing)",
+    "AlternateName": [
+      "Oric Meteors"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175848,
+    "Name": "Athanor",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 442354,
+    "Name": "Atlantid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175865,
+    "Name": "Atlantis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175395,
+    "Name": "Attack of the Cybermen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472111,
+    "Name": "Attack on Kixi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 215862,
+    "Name": "Awari",
+    "AlternateName": [
+      "Oric Awari"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470086,
+    "Name": "Awass",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175906,
+    "Name": "Backgammon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423559,
+    "Name": "Bandit",
+    "AlternateName": [
+      "One Arm Bandit"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458729,
+    "Name": "Battlot",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 477264,
+    "Name": "Bering",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476797,
+    "Name": "Big Baston",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477266,
+    "Name": "Billard",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459664,
+    "Name": "Blowtorch Blaster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 197948,
+    "Name": "Bombyx",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458781,
+    "Name": "Bootskell",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175408,
+    "Name": "Bozy Boa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423560,
+    "Name": "Bricky",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175884,
+    "Name": "Brique a Brac",
+    "AlternateName": [
+      "Le Brique a Brac"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176987,
+    "Name": "Buccaneer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458782,
+    "Name": "Cacorm",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175590,
+    "Name": "Candy Floss & Hangman",
+    "AlternateName": [
+      "Candy Floss",
+      "Hangman (IJK Software)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423556,
+    "Name": "Canonnade / Oric Pot",
+    "AlternateName": [
+      "Canonnade and Oric Pot"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477267,
+    "Name": "Carn-3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 215943,
+    "Name": "Cassette 50",
+    "AlternateName": [
+      "Cascade Cassette 50"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175879,
+    "Name": "Categ/Oric",
+    "AlternateName": [
+      "Categ-Oric"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458800,
+    "Name": "Cavit",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175660,
+    "Name": "Centipede",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175658,
+    "Name": "Challenge Voile",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175842,
+    "Name": "Chef",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175885,
+    "Name": "Cheops",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175905,
+    "Name": "Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175662,
+    "Name": "Chess II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 215858,
+    "Name": "Chopper (Melbourne House)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175599,
+    "Name": "Chopper (Severn Software)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175914,
+    "Name": "Citadelle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175847,
+    "Name": "Classic Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423531,
+    "Name": "Cobra Pinball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175851,
+    "Name": "Cock'In",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 442357,
+    "Name": "Columns",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175878,
+    "Name": "Concours Hippique",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 423561,
+    "Name": "Contract Bridge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175916,
+    "Name": "Course aux Lettres",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 458817,
+    "Name": "Cracky",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175904,
+    "Name": "Cribbage ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175587,
+    "Name": "Crocky",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421971,
+    "Name": "Cross Snake",
+    "AlternateName": [
+      "XSnake"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175853,
+    "Name": "Crypt Show",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 173492,
+    "Name": "Dallas",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175406,
+    "Name": "Dam Buster",
+    "AlternateName": [
+      "Dambuster"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175405,
+    "Name": "Damsel in Distress",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159866,
+    "Name": "Defence Force",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423532,
+    "Name": "Delta 4",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421199,
+    "Name": "Dico 5",
+    "AlternateName": [
+      "Dico-5"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175545,
+    "Name": "Dig Dog",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175588,
+    "Name": "Digger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175544,
+    "Name": "Dinky Kong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476110,
+    "Name": "Dino Run",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175795,
+    "Name": "Doggy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175877,
+    "Name": "Don Juan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175898,
+    "Name": "Don Juans et Dragueurs",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 183928,
+    "Name": "Don't Press the Letter Q",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175651,
+    "Name": "Dracula's Revenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175652,
+    "Name": "Draughts",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423547,
+    "Name": "Driver",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175412,
+    "Name": "Elektro Storm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175624,
+    "Name": "Encounter",
+    "AlternateName": [
+      "Encounter Adventure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175394,
+    "Name": "Fantasy Quest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175864,
+    "Name": "Feasibility Experiment",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476120,
+    "Name": "Fire",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175876,
+    "Name": "Fire Flash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175650,
+    "Name": "Flight 401?",
+    "AlternateName": [
+      "Flight 401"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423572,
+    "Name": "Flight Simulator",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175918,
+    "Name": "Flipper",
+    "AlternateName": [
+      "Video Flipper"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175854,
+    "Name": "Football Manager",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175866,
+    "Name": "Formule 1",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175621,
+    "Name": "Frelon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175659,
+    "Name": "Frigate Commander",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458873,
+    "Name": "Fut'Oric",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175720,
+    "Name": "Galactosmas",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 173491,
+    "Name": "Galaxians",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 183929,
+    "Name": "Galaxion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440172,
+    "Name": "Galaxy 5",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 183930,
+    "Name": "Gastronon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175911,
+    "Name": "Gest",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175564,
+    "Name": "Ghost Gobbler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175846,
+    "Name": "Ghostman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423569,
+    "Name": "Godilloric",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175882,
+    "Name": "Grand Prix",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175845,
+    "Name": "Gravitor",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175623,
+    "Name": "Green X Toad",
+    "AlternateName": [
+      "Green Cross Toad"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440171,
+    "Name": "Gubbie",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 442353,
+    "Name": "Guntus",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 216418,
+    "Name": "Hangman (Granada Publishing)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175589,
+    "Name": "Hangman (IJK Software)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175902,
+    "Name": "Hareraiser (Finale)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175901,
+    "Name": "Hareraiser (Prelude)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175409,
+    "Name": "Harrier Attack!",
+    "AlternateName": [
+      "Harrier Attack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175543,
+    "Name": "Hell's Temple",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458819,
+    "Name": "Hopman",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175411,
+    "Name": "Hopper",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175476,
+    "Name": "House of Death",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175718,
+    "Name": "Hu*Bert ",
+    "AlternateName": [
+      "Hu-Bert"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 155100,
+    "Name": "Hunchback",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175616,
+    "Name": "Ice Giant",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 443187,
+    "Name": "Impossible Mission",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 183931,
+    "Name": "Insect Insanity",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423562,
+    "Name": "Intertron",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175919,
+    "Name": "Intox et Zoé",
+    "AlternateName": [
+      "Intox et Zoe"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476521,
+    "Name": "Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175856,
+    "Name": "Invaders (Arcadia)",
+    "AlternateName": [
+      "Oric Invaders"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459626,
+    "Name": "Invaders (IJK Software)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446854,
+    "Name": "Invaders (Program Factory)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159869,
+    "Name": "Island of Death",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175579,
+    "Name": "Jackman",
+    "AlternateName": [
+      "Jack Man"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175562,
+    "Name": "Jogger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423543,
+    "Name": "Johnny Reb",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175899,
+    "Name": "Karate",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175839,
+    "Name": "Kilburn Encounter",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 455279,
+    "Name": "Killer Caverns",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175797,
+    "Name": "Krillys",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124840,
+    "Name": "L'Aigle d'Or",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175896,
+    "Name": "La Cité Maudite",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175886,
+    "Name": "La Flute Inca",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175653,
+    "Name": "Lancelot",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 183932,
+    "Name": "Land of Illusion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423535,
+    "Name": "Le diamant de Kheops",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175920,
+    "Name": "Le diamant de l'Ile maudite",
+    "AlternateName": [
+      "Le Diamant de l'Île Maudite"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175852,
+    "Name": "Le Fer D'Amnukor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175921,
+    "Name": "Le General",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175922,
+    "Name": "Le Manoir Du Dr. Genius",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175873,
+    "Name": "Le Pieton",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175895,
+    "Name": "Le Rendez Vous de la Terreur",
+    "AlternateName": [
+      "Le-Rendez Vous de la Terreur"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175614,
+    "Name": "Le Retour du Dr Genius",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175618,
+    "Name": "Le Sceptre d'Anubis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175923,
+    "Name": "Le Secret du Tombeau",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421484,
+    "Name": "Le Tresor du Pirate",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175661,
+    "Name": "Le Trident de Neptune",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175875,
+    "Name": "Le Yi King",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 216349,
+    "Name": "Letter Slide",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 458834,
+    "Name": "Lift",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 159829,
+    "Name": "Light Cycle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175798,
+    "Name": "Locus",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175796,
+    "Name": "Loki",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175563,
+    "Name": "Lone Raider",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175913,
+    "Name": "Lords of Time",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175924,
+    "Name": "Loritel",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175925,
+    "Name": "Lotoriciels",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175654,
+    "Name": "Lunar Lander",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439831,
+    "Name": "Lunar Lander / Asteroids",
+    "AlternateName": [
+      "Asteroids (Durell Software)",
+      "Lunar Lander"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175799,
+    "Name": "M.A.R.C: Moonbase Alpha Recovery Craft",
+    "AlternateName": [
+      "M.A.R.C.",
+      "MARC"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175546,
+    "Name": "Macadam Bumper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476108,
+    "Name": "Manhole",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175570,
+    "Name": "Manic Miner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 449201,
+    "Name": "Maze Rally",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458833,
+    "Name": "Mazy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 458832,
+    "Name": "Mazy 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175867,
+    "Name": "Meurtre: A Grande Vitesse",
+    "AlternateName": [
+      "Meurtre à Grande Vitesse"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175859,
+    "Name": "Meurtres en Serie",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 458829,
+    "Name": "Mieyen",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175850,
+    "Name": "Mined-Out",
+    "AlternateName": [
+      "Mined Out"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175547,
+    "Name": "Mission Delta",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175883,
+    "Name": "Mission Impossible",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216420,
+    "Name": "Monopolic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175622,
+    "Name": "Moria",
+    "AlternateName": [
+      "The Mines of Moria"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423538,
+    "Name": "Morpion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175860,
+    "Name": "Mr President",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175542,
+    "Name": "Mr. Wimpy: The Hamburger Game",
+    "AlternateName": [
+      "Mr. Wimpy"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166912,
+    "Name": "Mushroom Mania",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458827,
+    "Name": "Neuras",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 423541,
+    "Name": "Nowotnik Puzzle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 449053,
+    "Name": "Nuclear Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 215944,
+    "Name": "O-Thrust",
+    "AlternateName": [
+      "Oric Thrust",
+      "O-Thrust 1.2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175894,
+    "Name": "Objectif Élysée",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 215842,
+    "Name": "Oric Golf",
+    "AlternateName": [
+      "48K Oric Golf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175613,
+    "Name": "Oric Trek",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175871,
+    "Name": "Orical Backgammon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175872,
+    "Name": "Orical Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440561,
+    "Name": "Oricium",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 159842,
+    "Name": "Oricmunch",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175927,
+    "Name": "Orion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175915,
+    "Name": "Oriscribe",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 458826,
+    "Name": "Osotos",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175584,
+    "Name": "Painter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175583,
+    "Name": "Panic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175800,
+    "Name": "Paras",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175857,
+    "Name": "Pasta Wars: Pasta Blasta",
+    "AlternateName": [
+      "Pasta Blasta"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 183933,
+    "Name": "Pengoric",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175655,
+    "Name": "Perseus & Andromeda",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175844,
+    "Name": "Picture Book",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219636,
+    "Name": "Play Maths",
+    "AlternateName": [
+      "Playmaths"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175903,
+    "Name": "Playground 21",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219635,
+    "Name": "Poker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175615,
+    "Name": "Poopy",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 219639,
+    "Name": "Probe 3",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175841,
+    "Name": "Psychiatric",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175862,
+    "Name": "Pulsoids",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458534,
+    "Name": "Qix",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 219632,
+    "Name": "Quack a Jack",
+    "AlternateName": [
+      "Quack a Jack!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458888,
+    "Name": "Rabbit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458867,
+    "Name": "Rain Panic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155939,
+    "Name": "Rat Splat!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175868,
+    "Name": "Rescue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175928,
+    "Name": "Reversi Champion",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175719,
+    "Name": "Road-Frog",
+    "AlternateName": [
+      "Road Frog"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 183934,
+    "Name": "Rock 'n Roll",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 450708,
+    "Name": "Roland Garros",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 449217,
+    "Name": "Ruptus",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175893,
+    "Name": "S.A.G.A.",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175497,
+    "Name": "Scuba Dive",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175620,
+    "Name": "Shuttle Simulator",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175869,
+    "Name": "Skool Daze",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 475729,
+    "Name": "Skramble",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175929,
+    "Name": "Sorvivor",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175619,
+    "Name": "Spooky Mansion",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175888,
+    "Name": "Star",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175721,
+    "Name": "Starfighter",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175722,
+    "Name": "Starter",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175870,
+    "Name": "Stormlord",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175843,
+    "Name": "Story Book",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465159,
+    "Name": "Stress!",
+    "AlternateName": [
+      "Stress"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 183935,
+    "Name": "Styx",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159867,
+    "Name": "Super Advanced Breakout",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175568,
+    "Name": "Super Fruit",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175569,
+    "Name": "Super Jeep",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175657,
+    "Name": "Super Meteors",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 476123,
+    "Name": "SwordWork",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175910,
+    "Name": "Talisman",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175900,
+    "Name": "Teknis",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175840,
+    "Name": "Tendre Poulet",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175892,
+    "Name": "Terminus",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175861,
+    "Name": "Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458532,
+    "Name": "Tetris (Borislav Zahariev)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 160747,
+    "Name": "The Castle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216376,
+    "Name": "The Dark Village Mystery",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175874,
+    "Name": "The Diabolical Tower",
+    "AlternateName": [
+      "La Tour Fantastique"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175617,
+    "Name": "The Hare and the Tortoise",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 175881,
+    "Name": "The Haunt",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 168887,
+    "Name": "The Hellion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175541,
+    "Name": "The Hobbit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219631,
+    "Name": "The Pits",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175838,
+    "Name": "The Ring of Darkness",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457930,
+    "Name": "The Snake Temple",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 166577,
+    "Name": "The Ultra",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 197397,
+    "Name": "The Valley",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423540,
+    "Name": "Them: A Paranoid Fantasy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175908,
+    "Name": "Titan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465169,
+    "Name": "Toxic Slime",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175656,
+    "Name": "Transat One",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476103,
+    "Name": "Transversion",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 183936,
+    "Name": "Triathlon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175565,
+    "Name": "TrickShot",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 465154,
+    "Name": "Trouble in Store",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454513,
+    "Name": "Two-Gun Turtle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175566,
+    "Name": "Tyrann",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159848,
+    "Name": "Ultima Zone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175849,
+    "Name": "Velnor's Lair ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175626,
+    "Name": "Vision",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175567,
+    "Name": "Warlord",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175553,
+    "Name": "Water Panic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175552,
+    "Name": "Waydor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175858,
+    "Name": "Word Search",
+    "AlternateName": [
+      "Wordsearch"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166640,
+    "Name": "Xenon 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175551,
+    "Name": "Xenon III: The Genesis Probe",
+    "AlternateName": [
+      "Xenon 3: The Genesis Probe"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458818,
+    "Name": "Yewdow",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 175549,
+    "Name": "Zebbie",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175540,
+    "Name": "Zodiac",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175539,
+    "Name": "Zoolympics",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166641,
+    "Name": "Zorgons Revenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

@@ -1,0 +1,468 @@
+[
+  {
+    "DatabaseID": 121989,
+    "Name": "Bad Road",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130562,
+    "Name": "Battle Ship",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453339,
+    "Name": "Boa Constrictor",
+    "AlternateName": [
+      "Udav",
+      "Удав"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130561,
+    "Name": "Bombard",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 121990,
+    "Name": "Boulder Dash",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 130535,
+    "Name": "Boxing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130560,
+    "Name": "Buck Rogers: Planet of Zoom",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 453331,
+    "Name": "Chase in the Maze",
+    "AlternateName": [
+      "Погоня в Лабиринте"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130564,
+    "Name": "Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453332,
+    "Name": "Chicken Yard",
+    "AlternateName": [
+      "Nesushka",
+      "Ptichij Dvor",
+      "Птичий Двор"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130524,
+    "Name": "Chudov",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130565,
+    "Name": "Cirk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452897,
+    "Name": "Cosmic Insects",
+    "AlternateName": [
+      "Spinsect",
+      "Космические Насекомые"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130532,
+    "Name": "Crocket",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130566,
+    "Name": "Crossfire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130568,
+    "Name": "Descent",
+    "AlternateName": [
+      "Discent"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130567,
+    "Name": "Diggers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130569,
+    "Name": "Foxhunt",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130570,
+    "Name": "Froggi 15",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130520,
+    "Name": "Gonki",
+    "AlternateName": [
+      "Races-1",
+      "Гонки-1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130541,
+    "Name": "Gorodoki",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130571,
+    "Name": "Klad",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130539,
+    "Name": "Kolobok",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130534,
+    "Name": "Kommutator",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130572,
+    "Name": "Landmine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130538,
+    "Name": "Lestnica",
+    "AlternateName": [
+      "Stairs"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130527,
+    "Name": "Liquid Sky ",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130521,
+    "Name": "Lode Runner",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 130536,
+    "Name": "Mars",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 453354,
+    "Name": "Military Marathon",
+    "AlternateName": [
+      "Voennyj Marafon",
+      "ВОЕННЫЙ МАРАФОН"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130540,
+    "Name": "Mirage",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130533,
+    "Name": "Muzykalnaya Programma: Kalinka Malinka",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130529,
+    "Name": "Pacman",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 452902,
+    "Name": "Panika",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130575,
+    "Name": "Pentis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130525,
+    "Name": "Pif",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130576,
+    "Name": "Ping Pong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130577,
+    "Name": "Planeta",
+    "AlternateName": [
+      "Планета"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130579,
+    "Name": "Pvo87",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130580,
+    "Name": "Ralli",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130582,
+    "Name": "Ralslal",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130583,
+    "Name": "Redflower",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130584,
+    "Name": "Rein",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130578,
+    "Name": "Rikoshet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130585,
+    "Name": "Rise",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130586,
+    "Name": "Sad",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465634,
+    "Name": "Saper",
+    "AlternateName": [
+      "Сапёр"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130587,
+    "Name": "Shahty",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130588,
+    "Name": "Shmel",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130589,
+    "Name": "Shturm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130590,
+    "Name": "Skachki",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130591,
+    "Name": "Skaloed ",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130592,
+    "Name": "Slams",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130593,
+    "Name": "Snake",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 452876,
+    "Name": "SOS",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 130595,
+    "Name": "Spysdem",
+    "AlternateName": [
+      "Spy's Demise"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453333,
+    "Name": "Stakan",
+    "AlternateName": [
+      "Glass",
+      "Стакан"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453342,
+    "Name": "Stealth",
+    "AlternateName": [
+      "СТЕЛБИ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453353,
+    "Name": "Stonefield",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453351,
+    "Name": "Swamp",
+    "AlternateName": [
+      "Trassina",
+      "ТРАСИНА"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130530,
+    "Name": "Tennis",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130523,
+    "Name": "Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453334,
+    "Name": "The Saboteur",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453337,
+    "Name": "Torpedo Attack",
+    "AlternateName": [
+      "Торпедная атака"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453335,
+    "Name": "Wall",
+    "AlternateName": [
+      "Stena",
+      "СТЕНA"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453336,
+    "Name": "Wood",
+    "AlternateName": [
+      "Лес"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130531,
+    "Name": "Xonix",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 453348,
+    "Name": "Xtro",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452899,
+    "Name": "Отражение Атаки Инопланетян",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453338,
+    "Name": "Утка",
+    "AlternateName": [
+      "Duck",
+      "Utka"
+    ],
+    "ReleaseType": "Released"
+  }
+]

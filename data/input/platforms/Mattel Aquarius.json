@@ -1,0 +1,380 @@
+[
+  {
+    "DatabaseID": 115012,
+    "Name": "3D Battle Zone",
+    "AlternateName": [
+      "Battle Zone"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 115013,
+    "Name": "Advanced Dungeons & Dragons",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 115014,
+    "Name": "Alien Quest",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 127928,
+    "Name": "Alien Storm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 115015,
+    "Name": "Aliens",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421539,
+    "Name": "Aquarius Lander",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 420853,
+    "Name": "Aquariworm",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 421619,
+    "Name": "Aquatris",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 102697,
+    "Name": "Astrosmash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102698,
+    "Name": "Biorhythms",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 421367,
+    "Name": "Bomb Catcher 2",
+    "AlternateName": [
+      "Bomb Catcher II"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 115016,
+    "Name": "Bounder",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 115019,
+    "Name": "Break Out",
+    "AlternateName": [
+      "Breakout"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102699,
+    "Name": "Burgertime",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 102700,
+    "Name": "Chess",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 127896,
+    "Name": "Chuckman",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 418182,
+    "Name": "Cracky",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 421925,
+    "Name": "Cross Snake",
+    "AlternateName": [
+      "XSnake"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 127934,
+    "Name": "Cute Cubes",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 127898,
+    "Name": "D-Fenders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127923,
+    "Name": "Depthcharge",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 421361,
+    "Name": "Diamond Mine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127900,
+    "Name": "Disco Fever",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127901,
+    "Name": "Ed-On",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421242,
+    "Name": "Fall of the Eastern Blocks",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 127927,
+    "Name": "Grand Prix",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 127905,
+    "Name": "Gridbug",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421172,
+    "Name": "Guntus",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 421722,
+    "Name": "Hopper",
+    "AlternateName": [
+      "Hopper"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421806,
+    "Name": "House of Terrors",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 127919,
+    "Name": "Local Bomber",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 127963,
+    "Name": "Lonely Night Driver",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127916,
+    "Name": "Macho-Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127935,
+    "Name": "Mad Mould",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 127922,
+    "Name": "Mastermind",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 127907,
+    "Name": "Mazantics",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102701,
+    "Name": "Melody Chase",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 127920,
+    "Name": "Metior",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 127908,
+    "Name": "Millypede",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421397,
+    "Name": "Mower Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127962,
+    "Name": "Mutants",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127909,
+    "Name": "N-Vaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102702,
+    "Name": "Night Stalker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127917,
+    "Name": "Othello",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421997,
+    "Name": "Outpack 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421999,
+    "Name": "Outpack 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127910,
+    "Name": "Pac Mr",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127924,
+    "Name": "Painter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127904,
+    "Name": "Phrogger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127925,
+    "Name": "Pontoon",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 127911,
+    "Name": "Postman Pot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102703,
+    "Name": "Shark",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 127921,
+    "Name": "Sheepdog",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102704,
+    "Name": "Snafu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421420,
+    "Name": "Space Ram",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127912,
+    "Name": "Space Speller",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 127915,
+    "Name": "Stalactites",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127933,
+    "Name": "Torment",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 102705,
+    "Name": "Tron: Deadly Discs",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 102706,
+    "Name": "Utopia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102709,
+    "Name": "Zero In",
+    "AlternateName": [
+      "Zero-In"
+    ],
+    "ReleaseType": "Released"
+  }
+]

@@ -1,0 +1,1958 @@
+[
+  {
+    "DatabaseID": 209868,
+    "Name": "1000 Miles 128 ",
+    "AlternateName": [
+      "1000 Miles"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418405,
+    "Name": "128 Classics",
+    "AlternateName": [
+      "Gazette's 128 Classics"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219097,
+    "Name": "3D Mühle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209870,
+    "Name": "80 Column Games",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 32440,
+    "Name": "A Mind Forever Voyaging",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 480553,
+    "Name": "A Taste of Terror",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480568,
+    "Name": "A Train to Piccadilly",
+    "AlternateName": [
+      "Train to Piccadilly"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 181662,
+    "Name": "Adventure Games 128",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418676,
+    "Name": "Adventure! ",
+    "AlternateName": [
+      "Adventure C7"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418675,
+    "Name": "Airport 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 218025,
+    "Name": "Akalabeth: World of Doom",
+    "AlternateName": [
+      "Akalabeth 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209799,
+    "Name": "Alien 8",
+    "AlternateName": [
+      "Alient 8 V1.20"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209824,
+    "Name": "Alien Attack",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210112,
+    "Name": "Alien Research Centre III",
+    "AlternateName": [
+      "Alien Research Center 3",
+      "Alien Research Centre 3: The Hograt Edition",
+      "ARC 3"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209757,
+    "Name": "Alien Storm",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480428,
+    "Name": "All That Shimmers",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 212596,
+    "Name": "Amaurote",
+    "AlternateName": [
+      "Amaurote 128",
+      "Amaurote Isometric",
+      "Amaurote Isometric 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203339,
+    "Name": "Amoba C128",
+    "AlternateName": [
+      "Amoba"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209648,
+    "Name": "Angle Racer 128",
+    "AlternateName": [
+      "Angracer"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210017,
+    "Name": "Archer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417644,
+    "Name": "Arkanoid: Revenge of Doh",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209699,
+    "Name": "Attack of the PETSCII Robots",
+    "AlternateName": [
+      "C128-Robots"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418677,
+    "Name": "Bacgamon",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418410,
+    "Name": "Backgammon (Loadstar)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176384,
+    "Name": "Backgammon 128 ",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418679,
+    "Name": "Bagels",
+    "AlternateName": [
+      "Twin Bagels"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 449821,
+    "Name": "Ballyhoo",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 442217,
+    "Name": "Baseball Trivia Quiz",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177931,
+    "Name": "Battle Blox",
+    "AlternateName": [
+      "battle-blox"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450422,
+    "Name": "Behind Closed Doors",
+    "AlternateName": [
+      "Behind Closed Doors C128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 417641,
+    "Name": "Beleaguered Castle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125321,
+    "Name": "Beyond Zork",
+    "AlternateName": [
+      "Beyond Zork: The Coconut of Quendor"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418438,
+    "Name": "Blackjack",
+    "AlternateName": [
+      "Blackjack 80"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177933,
+    "Name": "Block Drop 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418408,
+    "Name": "Blotto",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471078,
+    "Name": "Blue Bastards from Outer Space",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418436,
+    "Name": "Border Zone: A Game of Intrigue",
+    "AlternateName": [
+      "Border Zone"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418411,
+    "Name": "Boris",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209833,
+    "Name": "BrainStorm 128",
+    "AlternateName": [
+      "BrainStorm128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 182324,
+    "Name": "Brett Games 128",
+    "AlternateName": [
+      "Brett-Games 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 182188,
+    "Name": "Bucket Wars 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 125658,
+    "Name": "Bureaucracy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418403,
+    "Name": "Burger Time '97 ",
+    "AlternateName": [
+      "Burger Time 97 "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176386,
+    "Name": "BurgerWhop! ",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450478,
+    "Name": "Calypso",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418440,
+    "Name": "Card Trilogy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210697,
+    "Name": "Careers",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480432,
+    "Name": "Cargo Breach",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209872,
+    "Name": "Casino 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 447017,
+    "Name": "Castle Quest",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210018,
+    "Name": "Chainmail!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176925,
+    "Name": "Chess 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210225,
+    "Name": "Cloneimals",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209874,
+    "Name": "Clubhouse Turn",
+    "AlternateName": [
+      "Clubhouse Turn 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 417643,
+    "Name": "Clue Castle",
+    "AlternateName": [
+      "Crudly Castle"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210434,
+    "Name": "Colossal Cave Adventure",
+    "AlternateName": [
+      "Adventure",
+      "Colossal Cave Revisited 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209719,
+    "Name": "Commodore 128 Dice",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418407,
+    "Name": "Concentrate",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216566,
+    "Name": "Concentration 128",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209649,
+    "Name": "Connectris 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418446,
+    "Name": "Crazy 8's",
+    "AlternateName": [
+      "Crazy Eights"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418445,
+    "Name": "Cribbage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209825,
+    "Name": "Cross Bomber 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209826,
+    "Name": "Cross Chase 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 176800,
+    "Name": "Crush",
+    "AlternateName": [
+      "128Crush",
+      "C128Crush"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177194,
+    "Name": "Crypt/80",
+    "AlternateName": [
+      "Crypt 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418450,
+    "Name": "Crypti-Crostics",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 450513,
+    "Name": "Cutthroats",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418454,
+    "Name": "Cybertank",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418447,
+    "Name": "Daffy-nition",
+    "AlternateName": [
+      "Daffynition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209821,
+    "Name": "Dark Fortress",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210040,
+    "Name": "Dark Fortress II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418449,
+    "Name": "Darwin's Bugs",
+    "AlternateName": [
+      "Simulated Evolution: Darwinian Bugs"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 467105,
+    "Name": "Das Schwert Skar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 450611,
+    "Name": "Deadline",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 176658,
+    "Name": "Demon Dungeon",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177195,
+    "Name": "Dice Poker",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480441,
+    "Name": "Djinn on the Rocks",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418448,
+    "Name": "Doctor Crypto",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177375,
+    "Name": "Dominoes 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209875,
+    "Name": "Double",
+    "AlternateName": [
+      "Double 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177381,
+    "Name": "Dragon's Tower",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177932,
+    "Name": "Dropzone 128",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177380,
+    "Name": "Eggs Away/40",
+    "AlternateName": [
+      "Eggs Away"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 167617,
+    "Name": "Elite",
+    "AlternateName": [
+      "Elite 128"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210019,
+    "Name": "Empire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209653,
+    "Name": "Empire: A Trading Adventure",
+    "AlternateName": [
+      "Empire 128",
+      "Empire 128: Enhanced"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 450701,
+    "Name": "Enchanter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210426,
+    "Name": "English Exercises",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418453,
+    "Name": "Epic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418452,
+    "Name": "ESP Tester",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209805,
+    "Name": "Euclid's Game",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 217243,
+    "Name": "Eye of the Beholder C128",
+    "AlternateName": [
+      "EOB C128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 417657,
+    "Name": "Faster Blaster",
+    "AlternateName": [
+      "Fast Blast"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418451,
+    "Name": "Foreign Passport",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177934,
+    "Name": "Frantic Freddie II",
+    "AlternateName": [
+      "Frantic Freddie II : Frantic Edition"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418545,
+    "Name": "Frutty Man",
+    "AlternateName": [
+      "Frutty Man 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450842,
+    "Name": "Fuddo & Slam ",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450862,
+    "Name": "Fuddo & Slam 2: The Fishing-Trip",
+    "AlternateName": [
+      "Fuddo and Slam 2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157999,
+    "Name": "Fun Pak 128",
+    "AlternateName": [
+      "ReRun Fun Pack 128",
+      "Run's Run Pak 128"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210016,
+    "Name": "Galactic Cab Co.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177662,
+    "Name": "Galactic Empire",
+    "AlternateName": [
+      "Galactic Invasion 128",
+      "G-Empire"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177739,
+    "Name": "Games 128",
+    "AlternateName": [
+      "80 Column Games"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418456,
+    "Name": "Gangster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177936,
+    "Name": "Ghost 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177816,
+    "Name": "Gold 1987: System 25000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164300,
+    "Name": "Graham Gooch's Test Cricket",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418470,
+    "Name": "Gridlock",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210056,
+    "Name": "Grim Oak Manor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210227,
+    "Name": "Gunfright",
+    "AlternateName": [
+      "Gunfright: Improved Edition"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209876,
+    "Name": "Hearts 128",
+    "AlternateName": [
+      "Hearts-128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209877,
+    "Name": "Hexpluzzer",
+    "AlternateName": [
+      "Hexpluzzer 128 "
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209947,
+    "Name": "Hibernated 1",
+    "AlternateName": [
+      "Hibernated 1: This Place is Death"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209878,
+    "Name": "High Rollers",
+    "AlternateName": [
+      "High Rollers 80"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450853,
+    "Name": "Hollywood Hijinx",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 195247,
+    "Name": "Hose It Out Deluxe",
+    "AlternateName": [
+      "Hose it Out Deluxe!",
+      "Hose it Out Deluxe 128",
+      "House It Out"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177910,
+    "Name": "Hungry Hawk",
+    "AlternateName": [
+      "Hungry Hawk 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209778,
+    "Name": "Hydra",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 450800,
+    "Name": "Infidel",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177914,
+    "Name": "Invaders 128",
+    "AlternateName": [
+      "Alien Invaders"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177930,
+    "Name": "Invasion 3: Astra ",
+    "AlternateName": [
+      "Astra Intruders",
+      "Astra Invasion 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 450639,
+    "Name": "Invisiclues Deadline",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 448501,
+    "Name": "Iowa Jack and the Crystals of Chaos ",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418467,
+    "Name": "Isolation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417669,
+    "Name": "Janet Pack Man",
+    "AlternateName": [
+      "Janet Packs them Away Man",
+      "Jan Pac"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 417653,
+    "Name": "Java Jail ",
+    "AlternateName": [
+      "Janet in the Java Jail"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210039,
+    "Name": "Jungle Jake",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418466,
+    "Name": "Keno",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 168088,
+    "Name": "Kikstart 128",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 171470,
+    "Name": "Kikstart: Off-Road Simulator",
+    "AlternateName": [
+      "Kikstart 128"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202111,
+    "Name": "King Size: 50 Games in One Pack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177937,
+    "Name": "KISS 128",
+    "AlternateName": [
+      "KISS"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177948,
+    "Name": "Klondike Jones",
+    "AlternateName": [
+      "Klondike Jones 128"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209866,
+    "Name": "Knight Lore 128",
+    "AlternateName": [
+      "Knight Lore"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209777,
+    "Name": "Knight's Quest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417672,
+    "Name": "Labyrinth",
+    "AlternateName": [
+      "Labyrinth 128"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209879,
+    "Name": "Landslide",
+    "AlternateName": [
+      "Lanslide 128 v2.9 "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209654,
+    "Name": "Leather Goddesses of Phobos: Solid Gold Edition",
+    "AlternateName": [
+      "Leather Goddesses of Phobos 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192124,
+    "Name": "LogiTrumps VS",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453611,
+    "Name": "Lost Pig",
+    "AlternateName": [
+      "Lost Pig: And Place Under Ground"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209717,
+    "Name": "Ludo",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418490,
+    "Name": "Lunacy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210059,
+    "Name": "Lunar Buggy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177953,
+    "Name": "Madlib 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209827,
+    "Name": "Maggot 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209785,
+    "Name": "Magic Blocks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177985,
+    "Name": "Mah-Jong 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209661,
+    "Name": "Manic Miner 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418475,
+    "Name": "Match It",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209881,
+    "Name": "Match Wits",
+    "AlternateName": [
+      "Match 80"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203338,
+    "Name": "Math Challenge 128",
+    "AlternateName": [
+      "Math Challenge",
+      "Rechenduell"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 417506,
+    "Name": "Memory Lane",
+    "AlternateName": [
+      "Memory Lane C128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177986,
+    "Name": "Mike's Maze",
+    "AlternateName": [
+      "Mikes Maze 128"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177939,
+    "Name": "Millifoot 128",
+    "AlternateName": [
+      "Millifoot 80"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418486,
+    "Name": "Minefield",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 200574,
+    "Name": "Mini-Zork II",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418478,
+    "Name": "Mondo Crypto",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457851,
+    "Name": "Monster Bar-B-Q",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 450830,
+    "Name": "Moonmist",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480516,
+    "Name": "Morris",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210425,
+    "Name": "Mudfrog Math",
+    "AlternateName": [
+      "Mudfrog Math 128"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418488,
+    "Name": "Murder in the Museum",
+    "AlternateName": [
+      "Knees Calhoon's Murder in the Museum"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466699,
+    "Name": "Mythos 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418483,
+    "Name": "Night Mirrors",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209867,
+    "Name": "Nightmare Theatre 128",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209850,
+    "Name": "Norad 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450831,
+    "Name": "Nord and Bert Couldn't Make Head or Tail of It",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177950,
+    "Name": "OH! Thello 128",
+    "AlternateName": [
+      "Oh! Thello"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210020,
+    "Name": "Orbit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209882,
+    "Name": "PacMan Jnr.",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210226,
+    "Name": "Pentagram",
+    "AlternateName": [
+      "Pentagram: Improved Edition"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210041,
+    "Name": "Phantasy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177989,
+    "Name": "Phazer",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480763,
+    "Name": "Philip K. Dick Stories",
+    "AlternateName": [
+      "Philip K. Dick Short Stories C128 80 columns"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210021,
+    "Name": "Pizza Boy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210012,
+    "Name": "Planet Duel ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419813,
+    "Name": "Planet of Demise",
+    "AlternateName": [
+      "Adventure A 128: Planet of Demise"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450870,
+    "Name": "Planetfall",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450851,
+    "Name": "Plundered Hearts",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418479,
+    "Name": "Potpourri",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219858,
+    "Name": "Pro Coach: A Football Strategy Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209662,
+    "Name": "Puncher",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164301,
+    "Name": "Qix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418485,
+    "Name": "Questor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177941,
+    "Name": "Quick Eyes 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418489,
+    "Name": "Quickdraw",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418493,
+    "Name": "Quiltin' Bee",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177942,
+    "Name": "QWAK 128",
+    "AlternateName": [
+      "Q.W.A.K.",
+      "QWAK 128 v1.3: Reset Edition"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209663,
+    "Name": "Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210058,
+    "Name": "Rashgar",
+    "AlternateName": [
+      "Rashgar: Master of Dimension X"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 450852,
+    "Name": "Return to the Castle",
+    "AlternateName": [
+      "Retarded Creatures and Caverns 2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209883,
+    "Name": "Reverse",
+    "AlternateName": [
+      "Reverse 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209884,
+    "Name": "Riskey Warfare",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 417674,
+    "Name": "Robodroids",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 178199,
+    "Name": "RockFall 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480472,
+    "Name": "RogueZ80",
+    "AlternateName": [
+      "Rogue Z80"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 172709,
+    "Name": "Science Fiction Classics",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 178093,
+    "Name": "Sea Wolf 128/40",
+    "AlternateName": [
+      "Sea Wof 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 178091,
+    "Name": "SeaHunt 128/40",
+    "AlternateName": [
+      "Sea Hunt"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480517,
+    "Name": "Search for the Lost Ark",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450879,
+    "Name": "Seastalker",
+    "AlternateName": [
+      "Seastalker: Dive Deep into Danger"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450883,
+    "Name": "Sherlock: The Riddle of the Crown Jewels",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209666,
+    "Name": "SHiPS",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418510,
+    "Name": "Shoot the Breeze",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209646,
+    "Name": "Silk Dust",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 178094,
+    "Name": "Smash",
+    "AlternateName": [
+      "Smash 80"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 417673,
+    "Name": "Snap Snake",
+    "AlternateName": [
+      "Snapsnake"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209885,
+    "Name": "Solitaire 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450943,
+    "Name": "Sorcerer",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177943,
+    "Name": "Space Hit 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209771,
+    "Name": "Space Pirates",
+    "AlternateName": [
+      "Space Pirates 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418120,
+    "Name": "Speed Trap",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450955,
+    "Name": "Spellbreaker",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209698,
+    "Name": "Star Traders 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209886,
+    "Name": "Star Trek 128",
+    "AlternateName": [
+      "Star Trek",
+      "Star Trek 128 v2.0"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 450970,
+    "Name": "Starcross",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209887,
+    "Name": "Starfighter's Academy",
+    "AlternateName": [
+      "Starfighter's Academy 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209650,
+    "Name": "Starfleet Simulator 128",
+    "AlternateName": [
+      "Starfleet Command Simulator"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451001,
+    "Name": "Stationfall",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209888,
+    "Name": "Stock Broker 80",
+    "AlternateName": [
+      "Stock Broker 80/128"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 480546,
+    "Name": "Submarine Sabotage",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209800,
+    "Name": "Super Mario Bros 128",
+    "AlternateName": [
+      "Super Mario Bros 64 Enhanced for the 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450990,
+    "Name": "Suspect",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450993,
+    "Name": "Suspended: A Cryogenic Nightmare",
+    "AlternateName": [
+      " Suspended"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418060,
+    "Name": "Taxman",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209664,
+    "Name": "Teenage Mutant Runner Turtle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177944,
+    "Name": "Tempest 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 178095,
+    "Name": "Tetris 128",
+    "AlternateName": [
+      "Tetris 80"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 171501,
+    "Name": "Thai Boxing",
+    "AlternateName": [
+      "Thai Boxing 128"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177434,
+    "Name": "The Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450809,
+    "Name": "The Four-in-One Infocom Sampler",
+    "AlternateName": [
+      "Infocom Sampler"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418468,
+    "Name": "The Hitchhiker's Guide to the Galaxy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210171,
+    "Name": "The Innuh's Pyramid",
+    "AlternateName": [
+      "Blackjack 80",
+      "Innuh's Pyramid"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480506,
+    "Name": "The King's Ball",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 171420,
+    "Name": "The Last V8",
+    "AlternateName": [
+      "The Last V8 128"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 450859,
+    "Name": "The Lurking Horror",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480520,
+    "Name": "The Mystery of Winchester High",
+    "AlternateName": [
+      "Mystery of Winchester High"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177990,
+    "Name": "The Prince's Quest",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209765,
+    "Name": "The Queen's Footsteps",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209665,
+    "Name": "The Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157687,
+    "Name": "The Rocky Horror Show",
+    "AlternateName": [
+      "The Rocky Horror Picture Show"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 480518,
+    "Name": "The Ruin of 0ceanus Pr1me",
+    "AlternateName": [
+      "The Ruin of Oceanus Prime"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 448871,
+    "Name": "The Seven Doctors",
+    "AlternateName": [
+      "The 7 Doctors"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 173068,
+    "Name": "The Sorcerer's Apprentice",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451027,
+    "Name": "The Witness",
+    "AlternateName": [
+      "Witness"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 178403,
+    "Name": "The Wreck of the S.S. Copernicus",
+    "AlternateName": [
+      "Wreck128"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209871,
+    "Name": "The Zimbazi Bingo Machine",
+    "AlternateName": [
+      "Bingo Machine 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418186,
+    "Name": "Tie Fighter 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418507,
+    "Name": "Totem",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209889,
+    "Name": "Trader",
+    "AlternateName": [
+      "Trader 128",
+      "Trader V2.2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418506,
+    "Name": "Treasure Trove",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146929,
+    "Name": "Trinity",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 209722,
+    "Name": "Tristam Island",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418130,
+    "Name": "Trucker 128",
+    "AlternateName": [
+      "Truckin'"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 209941,
+    "Name": "Two Days to the Race",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 32441,
+    "Name": "Ultima V: Warriors of Destiny",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 178203,
+    "Name": "Ultimate Risk",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 178206,
+    "Name": "Unicron II",
+    "AlternateName": [
+      "Unicrom II"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 178211,
+    "Name": "UniQuest",
+    "AlternateName": [
+      "Quest of the Unicorn"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210424,
+    "Name": "United States Geography",
+    "AlternateName": [
+      "United States Geography 128 "
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 202108,
+    "Name": "Vectors",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417654,
+    "Name": "Vega Lander",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418508,
+    "Name": "Verbatim!",
+    "AlternateName": [
+      "Verbatim"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418514,
+    "Name": "Video Craps",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192123,
+    "Name": "Volley for Two",
+    "AlternateName": [
+      "Volley for 2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418512,
+    "Name": "Wheels and Bones",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 480582,
+    "Name": "Who Kidnapped Mother Goose",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 451137,
+    "Name": "Wishbringer",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418520,
+    "Name": "Wizard Wind",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418519,
+    "Name": "Word Play",
+    "AlternateName": [
+      "Wordplay 128"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418542,
+    "Name": "Word Slide",
+    "AlternateName": [
+      "1993"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 178313,
+    "Name": "World at War",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 178314,
+    "Name": "WormQuest",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210015,
+    "Name": "Wraiths",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 178406,
+    "Name": "Wumpus",
+    "AlternateName": [
+      "Wumpus 128"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203337,
+    "Name": "X-Mas Buggy C128",
+    "AlternateName": [
+      " \tX-Mas Buggy"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418549,
+    "Name": "Yacht Word",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 178408,
+    "Name": "Yahtzee",
+    "AlternateName": [
+      "Yahtzee 80",
+      "Yahtzee.80"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480583,
+    "Name": "You Are Standing",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177955,
+    "Name": "Zapped 128",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480584,
+    "Name": "Zodiac: An Arthur Blonde Mission",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418404,
+    "Name": "Zone 13",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 450986,
+    "Name": "Zork III",
+    "AlternateName": [
+      "Zork III: The Dungeon Master"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 422240,
+    "Name": "Zork: The Great Underground Empire",
+    "AlternateName": [
+      "Zork",
+      "Zork I"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171759,
+    "Name": "Zork: The Undiscovered Underground",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

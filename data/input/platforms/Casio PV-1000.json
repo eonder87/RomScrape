@@ -1,0 +1,84 @@
+[
+  {
+    "DatabaseID": 127602,
+    "Name": "Amidar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146068,
+    "Name": "Dig Dug",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146069,
+    "Name": "Dirty Chameleon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127603,
+    "Name": "Excite Mahjong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 173937,
+    "Name": "Fighting Bug",
+    "AlternateName": [
+      "Lady Bug"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146070,
+    "Name": "Naughty Boy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127605,
+    "Name": "Pachinko-UFO",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127604,
+    "Name": "Pooyan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146071,
+    "Name": "Space Panic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127606,
+    "Name": "Super Cobra",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146072,
+    "Name": "Turpin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146067,
+    "Name": "Tutankham",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 117454,
+    "Name": "Warp & Warp",
+    "AlternateName": [
+      "Wapu to Wapu"
+    ],
+    "ReleaseType": "Released"
+  }
+]

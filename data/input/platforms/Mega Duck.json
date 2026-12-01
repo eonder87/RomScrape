@@ -1,0 +1,241 @@
+[
+  {
+    "DatabaseID": 102710,
+    "Name": "2nd Space",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465410,
+    "Name": "Aerial",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 125681,
+    "Name": "Ant Soldiers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125682,
+    "Name": "Armour Force",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102711,
+    "Name": "Artic Zone",
+    "AlternateName": [
+      "Arctic Zone"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472056,
+    "Name": "Battlot",
+    "AlternateName": [
+      "Battlot Mini"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 148986,
+    "Name": "Beast Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466541,
+    "Name": "Black Castle",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 102712,
+    "Name": "Black Forest Tale",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102713,
+    "Name": "Bomb Disposer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466544,
+    "Name": "Cacorm Mini",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466543,
+    "Name": "Canyon Racer",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 125684,
+    "Name": "Captain Knick Knack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125685,
+    "Name": "Duck Adventure",
+    "AlternateName": [
+      "Duck Adventures"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102715,
+    "Name": "Five in One",
+    "AlternateName": [
+      "Commin 5 in 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125686,
+    "Name": "Four in One",
+    "AlternateName": [
+      "Mega Duck 4 in 1 Game"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466545,
+    "Name": "Hopman Mini",
+    "AlternateName": [
+      "Hopman"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 102714,
+    "Name": "Magic Maze",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125687,
+    "Name": "Magic Tower",
+    "AlternateName": [
+      "Magical Tower"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466542,
+    "Name": "Max Pirate",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466755,
+    "Name": "Pegged",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466756,
+    "Name": "Penguin Migrants",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 125688,
+    "Name": "Pile Wonder",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102716,
+    "Name": "Puppet Knight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102717,
+    "Name": "Railway",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102718,
+    "Name": "Snake Roy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102719,
+    "Name": "Street Rider",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148991,
+    "Name": "Suleiman's Treasure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472300,
+    "Name": "Sushi Nights",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 125683,
+    "Name": "The Brick Wall",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102720,
+    "Name": "Trap and Turn",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 102721,
+    "Name": "Vex",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466757,
+    "Name": "Vexed",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 456008,
+    "Name": "Waternet",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 466743,
+    "Name": "Wordyl",
+    "AlternateName": [
+      "Duck Duck Wordyl",
+      "GB Wordyl"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 125689,
+    "Name": "Worm Visitor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125699,
+    "Name": "Zipball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

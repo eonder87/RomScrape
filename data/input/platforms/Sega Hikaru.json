@@ -1,0 +1,43 @@
+[
+  {
+    "DatabaseID": 199346,
+    "Name": "Air Trix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466991,
+    "Name": "Brave Firefighters: Real Life Heroes",
+    "AlternateName": [
+      "Brave Fire Fighters"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464486,
+    "Name": "Cyber Troopers Virtual-On Force",
+    "AlternateName": [
+      "Cyber Troopers Virtual-On 4: Force",
+      "電脳戦機バーチャロン フォース"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466990,
+    "Name": "NASCAR Arcade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151201,
+    "Name": "Planet Harriers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182083,
+    "Name": "Star Wars: Racer Arcade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

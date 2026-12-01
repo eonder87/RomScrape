@@ -1,0 +1,136 @@
+[
+  {
+    "DatabaseID": 149788,
+    "Name": "Avenger",
+    "AlternateName": [
+      "Avengers"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149790,
+    "Name": "Billiards",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149791,
+    "Name": "Bowling",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149792,
+    "Name": "Clowns",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149794,
+    "Name": "Gorf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149795,
+    "Name": "Jupiter Lander",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149796,
+    "Name": "Kickman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149797,
+    "Name": "Le Mans",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149799,
+    "Name": "Mole Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149803,
+    "Name": "Money Wars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149806,
+    "Name": "Music Composer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149810,
+    "Name": "Music Machine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149814,
+    "Name": "Omega Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149818,
+    "Name": "Pinball Spectacular",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149820,
+    "Name": "Radar Rat Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149822,
+    "Name": "Road Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149823,
+    "Name": "Sea Wolf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149824,
+    "Name": "Slalom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149825,
+    "Name": "Speed Math and Bingo Math",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 173983,
+    "Name": "Super Alien",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149829,
+    "Name": "Visible Solar System",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149830,
+    "Name": "Wizard of Wor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

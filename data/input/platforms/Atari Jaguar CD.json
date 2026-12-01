@@ -1,0 +1,291 @@
+[
+  {
+    "DatabaseID": 205310,
+    "Name": "Alice's Mom's Rescue",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 446809,
+    "Name": "American Hero",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 203189,
+    "Name": "ANTS",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 5251,
+    "Name": "Asteroids",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 156762,
+    "Name": "Asteroids 2000",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 5250,
+    "Name": "Atomic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 5252,
+    "Name": "Baldies",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5254,
+    "Name": "Battlemorph",
+    "AlternateName": [
+      "Battle Morph"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 195755,
+    "Name": "Beebris",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 5255,
+    "Name": "Black ICE\\White Noise",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 5256,
+    "Name": "Blue Lightning",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5257,
+    "Name": "Brain Dead 13",
+    "AlternateName": [
+      "BrainDead 13"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 448769,
+    "Name": "Brett Hull NHL Hockey",
+    "AlternateName": [
+      "Brett Hull Hockey",
+      "Jaguar Hockey"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 448711,
+    "Name": "Caves of Fear",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 448733,
+    "Name": "Demolition Man",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 5258,
+    "Name": "Diam Jag",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 5259,
+    "Name": "Dragon's Lair",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203192,
+    "Name": "Fast Food 64",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203288,
+    "Name": "Fast Food 64: Holiday Snacks",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 151646,
+    "Name": "Frog Feast",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203190,
+    "Name": "Frogz 64",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 196068,
+    "Name": "Full Circle: Rocketeer",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 196059,
+    "Name": "Gorf",
+    "AlternateName": [
+      "Gorf: Special Release"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 5260,
+    "Name": "Highlander: The Last of the MacLeods",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5261,
+    "Name": "Hover Strike: Unconquered Lands",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5262,
+    "Name": "Iron Soldier 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171592,
+    "Name": "JagMania",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177987,
+    "Name": "JagTris",
+    "AlternateName": [
+      "JSTetris"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 219234,
+    "Name": "Klax",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 190652,
+    "Name": "Kobayashi Maru: Final",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 5263,
+    "Name": "Myst",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133494,
+    "Name": "Myst Demo",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 5264,
+    "Name": "Native",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 446581,
+    "Name": "Painter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 5265,
+    "Name": "Primal Rage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 195675,
+    "Name": "Protector: RESURGENCE",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 137621,
+    "Name": "Robinson's Requiem",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203191,
+    "Name": "Saucer Wars",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471401,
+    "Name": "Simone",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 5266,
+    "Name": "Soulstar",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 5267,
+    "Name": "Space Ace",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140868,
+    "Name": "SuperFly DX",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 448772,
+    "Name": "Varuna's Forces",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 92638,
+    "Name": "Vid Grid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465010,
+    "Name": "Virtual Light Machine",
+    "AlternateName": [
+      "VLM"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5268,
+    "Name": "World Tour Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

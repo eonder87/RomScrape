@@ -1,0 +1,159 @@
+[
+  {
+    "DatabaseID": 462525,
+    "Name": "Beach Spikers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 293053,
+    "Name": "Club Kart for Cycraft",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 36060,
+    "Name": "Club Kart Prize",
+    "AlternateName": [
+      "Club Kart Prize Version B"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152542,
+    "Name": "Club Kart: European Session",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152551,
+    "Name": "Initial D Arcade Stage",
+    "AlternateName": [
+      "IDAS",
+      "Inital D",
+      "Initial D"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152584,
+    "Name": "Initial D Arcade Stage Ver. 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152553,
+    "Name": "Initial D Arcade Stage Ver. 3",
+    "AlternateName": [
+      "Initial D Version 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187246,
+    "Name": "Initial D Arcade Stage Ver. 3 Cycraft Edition",
+    "AlternateName": [
+      "Initial D Arcade Stage Ver. 3: Cycraft Edition",
+      "Initial D Version 3 for Cycraft"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 293052,
+    "Name": "Sega Driving Simulator",
+    "AlternateName": [
+      "Driving Simulator"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152544,
+    "Name": "Soul Surfer",
+    "AlternateName": [
+      "Soul Surfer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152543,
+    "Name": "The King of Route 66",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152524,
+    "Name": "Virtua Fighter 4",
+    "AlternateName": [
+      "Virtua Fighter 4 Version C"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152546,
+    "Name": "Virtua Fighter 4 Final Tuned",
+    "AlternateName": [
+      "Virtua Fighter 4: Final Tuned"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152545,
+    "Name": "Virtua Fighter 4: Evolution",
+    "AlternateName": [
+      "Virtua Fighter 4 Evolution"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152547,
+    "Name": "Virtua Striker 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 473876,
+    "Name": "Virtual fighter 4",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 152548,
+    "Name": "Wild Riders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 317390,
+    "Name": "World Club Champion Football European Clubs 2004-2005",
+    "AlternateName": [
+      "World Club Champion Football European Clubs 2004-2005 Ver.1.1",
+      "World Club Champion Football European Clubs 2004-2005 Ver.3.22"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 317365,
+    "Name": "World Club Champion Football European Clubs 2005-2006",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 317305,
+    "Name": "World Club Champion Football Serie A 2001-2002",
+    "AlternateName": [
+      "World Club Champion Football Serie A 2001-2002 DIMM FIRM Ver.3.03",
+      "World Club Champion Football Serie A 2001-2002 Ver.2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 317376,
+    "Name": "World Club Champion Football Serie A 2002-2003",
+    "AlternateName": [
+      "World Club Champion Football Serie A 2002-2003 Drive Checker",
+      "World Club Champion Football Serie A 2002-2003 Ver.2.12",
+      "World Club Champion Football Serie A 2002-2003 Ver.2.34"
+    ],
+    "ReleaseType": "Released"
+  }
+]

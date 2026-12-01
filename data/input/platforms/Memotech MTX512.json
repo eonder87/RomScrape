@@ -1,0 +1,376 @@
+[
+  {
+    "DatabaseID": 90672,
+    "Name": "3D Tachyon Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91209,
+    "Name": "Alice in Wonderland",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90473,
+    "Name": "Astro Pac",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90671,
+    "Name": "Astromilon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91208,
+    "Name": "Attack of the Killer Tomatoes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458519,
+    "Name": "Backgammon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90397,
+    "Name": "Blobbo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90396,
+    "Name": "Chamberoids",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135991,
+    "Name": "Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91225,
+    "Name": "Cobra",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 91196,
+    "Name": "Continental Raiders",
+    "AlternateName": [
+      "Cosmic Raiders"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90731,
+    "Name": "Downstream Danger",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 135992,
+    "Name": "Draughts",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90669,
+    "Name": "Dungeon Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135973,
+    "Name": "Emerald Isle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90432,
+    "Name": "Escape from Zarkos",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136066,
+    "Name": "Fathoms Deep",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90761,
+    "Name": "Felix in the Factory",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 458548,
+    "Name": "Flummox",
+    "AlternateName": [
+      "Flumox"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90736,
+    "Name": "Goldmine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136068,
+    "Name": "Jet Set Willy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91200,
+    "Name": "Johnny Reb",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458520,
+    "Name": "Jumping Jack Flash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91201,
+    "Name": "Karate King",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 91207,
+    "Name": "Kilopede",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90760,
+    "Name": "Knuckles",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91231,
+    "Name": "Lords of Time",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90757,
+    "Name": "Maxima",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91223,
+    "Name": "Miner Dick",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 90759,
+    "Name": "Mission Alphatron",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91206,
+    "Name": "Murder at the Manor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91210,
+    "Name": "Nemo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136067,
+    "Name": "Obliteration Zone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91226,
+    "Name": "Obloids",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90472,
+    "Name": "Phaid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458522,
+    "Name": "Pontoon & Blackjack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90670,
+    "Name": "Pothole Pete",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90762,
+    "Name": "Qogo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91228,
+    "Name": "Qogo 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458523,
+    "Name": "Quantum",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91211,
+    "Name": "Quazzia",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 135974,
+    "Name": "Return to Eden",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135993,
+    "Name": "Reversi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90758,
+    "Name": "Roller Bearing",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 90729,
+    "Name": "Sepulcri Scelerati",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 90571,
+    "Name": "SMG",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 91199,
+    "Name": "Snappo",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 458524,
+    "Name": "Snowball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90570,
+    "Name": "Son of Pete",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 91197,
+    "Name": "Star Command",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 91230,
+    "Name": "Super Minefield",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 90763,
+    "Name": "Surface Scanner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135994,
+    "Name": "Tapeworm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135975,
+    "Name": "The Caves of Orb",
+    "AlternateName": [
+      "Caves of the Orb"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135995,
+    "Name": "The Designer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458521,
+    "Name": "The Key to Time",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91224,
+    "Name": "The Wall",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 91198,
+    "Name": "Toado",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458525,
+    "Name": "Tournament Snooker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91229,
+    "Name": "Turbo",
+    "AlternateName": [
+      "3D Turbo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458526,
+    "Name": "Vernon and the Vampires",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

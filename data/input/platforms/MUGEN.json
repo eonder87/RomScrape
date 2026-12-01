@@ -1,0 +1,834 @@
+[
+  {
+    "DatabaseID": 164776,
+    "Name": "Alien vs Predator MUGEN",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 164774,
+    "Name": "Anti-Gouki Project",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 164775,
+    "Name": "Art of Fury",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 457380,
+    "Name": "Avengers Vs Street Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 112000,
+    "Name": "Avengers vs. X-Men",
+    "AlternateName": [
+      "Avengers Vs. X-Men"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165799,
+    "Name": "Babel Sword",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203368,
+    "Name": "Bastard",
+    "AlternateName": [
+      "Bastard!!"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 212845,
+    "Name": "Battle Stormer Classics",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203369,
+    "Name": "Biohazard",
+    "AlternateName": [
+      "Biohazard DEMO"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203580,
+    "Name": "Bleach MUGEN",
+    "AlternateName": [
+      "Bleach M.U.G.E.N"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 182551,
+    "Name": "Capcom Universe: Nexus of Heroes",
+    "AlternateName": [
+      "Capcom Universe"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 182554,
+    "Name": "Capcom vs. SNK 3: Battle of the Millennium",
+    "AlternateName": [
+      "Capcom vs. SNK 3"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 162032,
+    "Name": "Capcom vs. SNK: Evolution",
+    "AlternateName": [
+      "Capcom VS. SNK: Evolution"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418699,
+    "Name": "Capcom vs. The World",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 153163,
+    "Name": "Card Sagas Wars",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 164777,
+    "Name": "Cartoon Fighters",
+    "AlternateName": [
+      "Cartoon Fighters 2010",
+      "M.U.G.E.N Cartoon Fighters"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165546,
+    "Name": "Cartoon vs Anime MUGEN",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 218984,
+    "Name": "Castlevania Fighter",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 185677,
+    "Name": "Classic Spider-Man MUGEN",
+    "AlternateName": [
+      "Classic Spider-Man"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 182701,
+    "Name": "Comic Fighters",
+    "AlternateName": [
+      "Hyper Marvel vs. Capcom"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203581,
+    "Name": "Coruscation MUGEN",
+    "AlternateName": [
+      "Coruscation M.U.G.E.N"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 481369,
+    "Name": "DBGT: Ultimate Warriors",
+    "AlternateName": [
+      " DBGT：アルティメット・ウォリアーズ"
+    ],
+    "ReleaseType": "Early Access"
+  },
+  {
+    "DatabaseID": 418707,
+    "Name": "DBZ Saiyan Fury 09",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 164778,
+    "Name": "DC Versus Marvel",
+    "AlternateName": [
+      "DC vs Marvel"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165545,
+    "Name": "DC vs Capcom vs Marvel",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 463123,
+    "Name": "DC vs. Marvel",
+    "AlternateName": [
+      "DC vs. Marvel 2025"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189879,
+    "Name": "DIGIMON M.U.G.E.N",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 142520,
+    "Name": "Dino Crisis MUGEN",
+    "AlternateName": [
+      "Dino Crisis 2D"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 122262,
+    "Name": "Dragon Ball Z: Ultimate Fighter",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 216075,
+    "Name": "Dragon Destiny: Bust Version ",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 475972,
+    "Name": "DragonBall Z Sagas",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142515,
+    "Name": "Famicom Fighters",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 155882,
+    "Name": "Gameboy Fighters",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 183180,
+    "Name": "Guilty Gear XX Bloodshed Type OD+",
+    "AlternateName": [
+      "Guilty Gear XX Bloodshed"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 140520,
+    "Name": "Hyper Dragon Ball Z",
+    "AlternateName": [
+      "Hyper DBZ"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 141973,
+    "Name": "JoJo's Bizarre Adventure: Ultimate MUGEN HD",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 451828,
+    "Name": "Jump Force Mugen",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 475922,
+    "Name": "Justice League Crisis",
+    "AlternateName": [
+      "Krise der Justice League"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 183293,
+    "Name": "Justice League Task Force 2",
+    "AlternateName": [
+      "Justice League: Task Force 2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 174874,
+    "Name": "Justice League vs Street Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 447858,
+    "Name": "Kirby Battle Blitz",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 155883,
+    "Name": "Kirby: The Dream Battle",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165552,
+    "Name": "M.U.G.E.N Super Heroes",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 199730,
+    "Name": "Marvel Super Heroes",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 472784,
+    "Name": "Marvel Super Heroes 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 202141,
+    "Name": "Marvel vs Capcom: All Generations",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 152098,
+    "Name": "Marvel Vs. Capcom 2",
+    "AlternateName": [
+      "Marvel Vs. Capcom 2: New Age of Heroes"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 472780,
+    "Name": "Marvel vs. Capcom Legacy: Heroes of the New Century",
+    "AlternateName": [
+      "Marvel vs. Capcom Legacy: Heroes of the New Century (Legacy MvC Edition)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182574,
+    "Name": "Marvel vs. Capcom: Maximum",
+    "AlternateName": [
+      "Marvel vs. Capcom Maximum"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189902,
+    "Name": "Mega Man Battle: The Last Fight",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 142596,
+    "Name": "Mega Man: Robot Master Mayhem",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 212847,
+    "Name": "Megaman X Unleashed",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 215352,
+    "Name": "MICA FINAL",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 218048,
+    "Name": "Mortal Kombat 11 2022",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 199732,
+    "Name": "Mortal Kombat 3: Cartoon",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 195078,
+    "Name": "Mortal Kombat Chaotic",
+    "AlternateName": [
+      "Mortal Kombat Chaotic II",
+      "Mortal Kombat Chaotic Season 2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 455783,
+    "Name": "Mortal Kombat II Remix",
+    "AlternateName": [
+      "Mortal Kombat II: Remix"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 151361,
+    "Name": "Mortal Kombat Project",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 176735,
+    "Name": "Mortal Kombat Quadrilogy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 150719,
+    "Name": "Mortal Kombat Trilogy Extended",
+    "AlternateName": [
+      "Mortal Kombat Trilogy X"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165547,
+    "Name": "Mortal Kombat vs Street Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 206928,
+    "Name": "Mortal Kombat: Anime Project",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 150521,
+    "Name": "Mortal Kombat: Defenders of the Earth",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 202682,
+    "Name": "Mortal Kombat: New Era",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 218712,
+    "Name": "Mortal Kombat: Solano Edition",
+    "AlternateName": [
+      "Mortal Kombat Project: Solano Edition"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 217178,
+    "Name": "Mugen Battle Climax HD",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 153819,
+    "Name": "MUGEN Fighting Climax",
+    "AlternateName": [
+      "MUGEN Fighters Climax"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 166285,
+    "Name": "Namco X Capcom Brawlers",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 34904,
+    "Name": "Naruto Infinity Mugen 3",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 166079,
+    "Name": "Naruto MUGEN Battle Climax",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 183463,
+    "Name": "Naruto Shippuden: Struggle Ninja",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 183464,
+    "Name": "Naruto: Konoha Legends",
+    "AlternateName": [
+      "Naruto Konoha Legends"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 166080,
+    "Name": "Naruto: The Last Revolution",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 447855,
+    "Name": "One Piece Fighting Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 195298,
+    "Name": "Otanix Battle",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165549,
+    "Name": "Pocket Dimensional Clash: Mugen",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 152044,
+    "Name": "Pocket Fighter",
+    "AlternateName": [
+      "Super Gem Fighter Mini Mix"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 164779,
+    "Name": "Pocket World: DC Edition",
+    "AlternateName": [
+      "Pocket World: DC Edition v2.0"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 163268,
+    "Name": "Retro Starz Mugen",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 475967,
+    "Name": "Retroversus 2k20",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150720,
+    "Name": "Rumble Pack",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 142355,
+    "Name": "Rurouni Kenshin: Soul and Sword",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 153925,
+    "Name": "Saint Seiya: Ultimate Cosmo",
+    "AlternateName": [
+      "Saint Seiya Ultimate Cosmo"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165109,
+    "Name": "Saturday Mornin' Mayhem",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 419286,
+    "Name": "Scott Pilgrim Versus",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165550,
+    "Name": "Secret Wars",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 206859,
+    "Name": "SEGA Fighters EX",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 174758,
+    "Name": "Sengoku: Basara 3 vs Guilty Gear XX vs Hokuto No Ken",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 218899,
+    "Name": "Shades of Manhattan",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 218900,
+    "Name": "Shades of Manhattan 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189891,
+    "Name": "SNK vs Capcom: Ultimate MUGEN 2007",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 425627,
+    "Name": "Sonic Battle Rematch",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 142351,
+    "Name": "Sonic the Fighters 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177550,
+    "Name": "Star Wars Jedi Knight: Dark Forces II",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 142363,
+    "Name": "Steel Warriors",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 216560,
+    "Name": "Street Fighter One",
+    "AlternateName": [
+      "Street Fighter One MR",
+      "Street Fighter One M.U.G.E.N Remake",
+      "Street Fighter One MUGEN Remake"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 185623,
+    "Name": "Street Fighter Z",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 204121,
+    "Name": "Super Crazy Jam",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165551,
+    "Name": "Super Heroes MUGEN",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 152045,
+    "Name": "Super Marvel vs. Capcom: Eternity of Heroes",
+    "AlternateName": [
+      "Super Marvel vs Capcom EoH"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 212844,
+    "Name": "Super Smash Bros. Clash",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 185168,
+    "Name": "Superheroes 2000",
+    "AlternateName": [
+      "Mugen Superheroes 2000"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 457395,
+    "Name": "Tech Fighter: TURBO",
+    "AlternateName": [
+      "Tech Fighter"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165553,
+    "Name": "Tekken 3: Mugen Edition",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 142354,
+    "Name": "The Black Heart",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157998,
+    "Name": "The King of Fighters Anthology",
+    "AlternateName": [
+      "KOF Anthology",
+      "The King of Fighters: Anothology"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 195372,
+    "Name": "The King of Fighters Memorial Level 3",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 163692,
+    "Name": "The King of Fighters Zillion",
+    "AlternateName": [
+      "KOFZ",
+      "Kof Zillion",
+      "KOF ZILLION PLUS",
+      "KOF ZILLION ULTIMATE"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 166325,
+    "Name": "The King of Fighters: Definitive Match",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 443192,
+    "Name": "The King of Fighters: EX Unlimited Match Plus",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466634,
+    "Name": "The King of Fighters: Final Attack",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466635,
+    "Name": "The King of Fighters: Renegade",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 183540,
+    "Name": "The Queen of Hentai",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 211975,
+    "Name": "TMNT x Justice League Turbo",
+    "AlternateName": [
+      "Teenage Mutant Ninja Turtles X Justice League Turbo"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 183517,
+    "Name": "Tough Guy: Fighting Titans",
+    "AlternateName": [
+      "Tough Guy Fighting Titans"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189895,
+    "Name": "Ultimate Marvel vs Capcom 3",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203343,
+    "Name": "Ultimate Sonic Mugen",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 142855,
+    "Name": "Ultra Cartoon Fight: Nova Geração: Versão Extendida",
+    "AlternateName": [
+      "Cartoon Fight Ultra: Versão Extendida"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 475970,
+    "Name": "Ultra DragonBall Z",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149768,
+    "Name": "VHFSMACVUSMRRM",
+    "AlternateName": [
+      "Vargskelethor's Hardcore Friday Super Metal Almost Criminally Violent Ultra Swedish Meatball Royal Rumble MASSACRE!"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165555,
+    "Name": "Wolverine and the X-Men: MUGEN",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 199729,
+    "Name": "X-Men: Next Dimension: M.U.G.E.N Edition",
+    "AlternateName": [
+      "X-Men Next Dimension MUGEN Edition"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165554,
+    "Name": "X-Men: Second Coming",
+    "AlternateName": [
+      "X-Men Second Coming"
+    ],
+    "ReleaseType": "Homebrew"
+  }
+]

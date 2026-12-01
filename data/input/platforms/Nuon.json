@@ -1,0 +1,68 @@
+[
+  {
+    "DatabaseID": 32226,
+    "Name": "Ballistic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465018,
+    "Name": "BOMB",
+    "AlternateName": [
+      "BOMB!"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 32227,
+    "Name": "Crayon Shin Chan 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462306,
+    "Name": "Doom",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 32120,
+    "Name": "Freefall 3050 A.D.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 32225,
+    "Name": "Iron Soldier 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 32223,
+    "Name": "Merlin Racing",
+    "AlternateName": [
+      "Rascal Racers"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 32224,
+    "Name": "Space Invaders XL",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 32119,
+    "Name": "Tempest 3000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 32121,
+    "Name": "The Next Tetris",
+    "AlternateName": [
+      "The Next Tetris DLX"
+    ],
+    "ReleaseType": "Released"
+  }
+]

@@ -1,0 +1,765 @@
+[
+  {
+    "DatabaseID": 418114,
+    "Name": "4 in 1 Row",
+    "AlternateName": [
+      "4 en 1 fila",
+      "4 en 1 ligne",
+      "4 gewinnt",
+      "4 i 1 rad",
+      "4 op 1 rij",
+      "4 palloa 1 riviin",
+      "In fila per quattro"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22811,
+    "Name": "Alien Invaders - Plus!",
+    "AlternateName": [
+      "Alien!",
+      "Space Monster"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22812,
+    "Name": "Alpine Skiing!",
+    "AlternateName": [
+      "Alpine Skiing",
+      "Faire du ski",
+      "Skiing"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 205948,
+    "Name": "Amityville",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22813,
+    "Name": "AMOK!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22885,
+    "Name": "Armored Encounter! / Sub Chase!",
+    "AlternateName": [
+      "Air-Sea War / Battle",
+      "Armored Encounter + Sub Chase",
+      "Armored Encounter / Sub Chase",
+      "Armored Encounter! + Sub Chase!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22816,
+    "Name": "Atlantis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22817,
+    "Name": "Attack of the Timelord!",
+    "AlternateName": [
+      "Senhor das Trevas!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22818,
+    "Name": "Baseball!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418145,
+    "Name": "Blobbers",
+    "AlternateName": [
+      "Blobbers, The"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22822,
+    "Name": "Blockout! / Breakdown!",
+    "AlternateName": [
+      "Blockout + Breakdown",
+      "Le Mur Magique",
+      "Mur Magique, Le"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 424091,
+    "Name": "Boobs",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22823,
+    "Name": "Bowling! / Basketball!",
+    "AlternateName": [
+      "Bowling! and Basketball!",
+      "Bowling + Basketball",
+      "Jeu de Quilles + Basket Ball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22901,
+    "Name": "Calculator!",
+    "AlternateName": [
+      "Calculator"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22824,
+    "Name": "Casino Slot Machine!",
+    "AlternateName": [
+      "Las Vegas",
+      "Las Vegas Gambling"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22920,
+    "Name": "Catch the Ball / Noughts and Crosses",
+    "AlternateName": [
+      "Catch the Ball + Noughts and Crosses",
+      "O Malabarista! / Jogo da Velha!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425561,
+    "Name": "Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419839,
+    "Name": "Chez Maxime",
+    "AlternateName": [
+      "Restaurant"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 468317,
+    "Name": "Chief Chef",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22935,
+    "Name": "Chinese Logic",
+    "AlternateName": [
+      "Desafio Chines"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22828,
+    "Name": "Clay Pigeon!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22830,
+    "Name": "Comando Noturno!",
+    "AlternateName": [
+      "Comando Noturno",
+      "Nightfighter"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22831,
+    "Name": "Computer Golf!",
+    "AlternateName": [
+      "Golf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22832,
+    "Name": "Computer Intro!",
+    "AlternateName": [
+      "Computer Intro",
+      "Computer Programmer",
+      "Programmation"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179514,
+    "Name": "Conquest of the World",
+    "AlternateName": [
+      "A Conquista do Mundo!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144670,
+    "Name": "Cosmic Conflict!",
+    "AlternateName": [
+      "Conflit Cosmique"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22836,
+    "Name": "Demon Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22938,
+    "Name": "Depth Charge / Marksman",
+    "AlternateName": [
+      "Bombardeio Submarino / Tiro ao Alvo",
+      "Depth Charge + Marksman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22838,
+    "Name": "Dynasty!",
+    "AlternateName": [
+      "Samurai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22840,
+    "Name": "Electronic Table Soccer!",
+    "AlternateName": [
+      "Electronic Table Football"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22842,
+    "Name": "Football!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22843,
+    "Name": "Freedom Fighters!",
+    "AlternateName": [
+      "Freedom Fighters"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418068,
+    "Name": "Frogger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465620,
+    "Name": "GoSub 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 424092,
+    "Name": "Happy Bird!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22847,
+    "Name": "Hockey! / Soccer!",
+    "AlternateName": [
+      "Football Electronique / Hockey Electronique",
+      "Hockey! + Soccer!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22849,
+    "Name": "I've Got Your Number!",
+    "AlternateName": [
+      "I've Got Your Number",
+      "Playschool Maths"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22932,
+    "Name": "Interpol",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 22848,
+    "Name": "Invaders from Hyperspace!",
+    "AlternateName": [
+      "Guerra lasar,",
+      "Guerra laser",
+      "Guerre Laser",
+      "Invaders from Hyperspace",
+      "Invasores do Cosmos!",
+      "Laser-krieg",
+      "Laser-krig",
+      "Laser war"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22850,
+    "Name": "K.C. Munchkin!",
+    "AlternateName": [
+      "Come-Come II",
+      "K.C. Munchkin"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22851,
+    "Name": "K.C.'s Krazy Chase!",
+    "AlternateName": [
+      "Come-Come!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22852,
+    "Name": "Keyboard Creations!",
+    "AlternateName": [
+      "Criatividade!",
+      "Keyboard Creations",
+      "Laufschrift",
+      "Löpsedeln",
+      "Message",
+      "Newscaster",
+      "Videomessaggi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162543,
+    "Name": "Killer Bees!",
+    "AlternateName": [
+      "Abelhas Assassinas",
+      "Killer Bees"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463078,
+    "Name": "Labyrinth / Supermind",
+    "AlternateName": [
+      "Labyrinth Game + Supermind"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22856,
+    "Name": "Las Vegas Blackjack!",
+    "AlternateName": [
+      "Blackjack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419840,
+    "Name": "Loony Balloon",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 419838,
+    "Name": "Martian Threat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22859,
+    "Name": "Matchmaker! / Buzzword! / Logix!",
+    "AlternateName": [
+      "Matchmaker + Logix + Buzzword",
+      "Pairs + Space Rendezvous + Logic"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22860,
+    "Name": "Math-A-Magic! / Echo!",
+    "AlternateName": [
+      "Math-A-Magic + Echo",
+      "Math-A-Magic / Echo",
+      "Math-A-Magic! + Echo!",
+      "Mathematicien + Echo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22925,
+    "Name": "Mission Impossible / Programmed Trip",
+    "AlternateName": [
+      "Missão Impossível / Viagem Programada",
+      "Mission Impossible + Programmed Trip"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22861,
+    "Name": "Monkeyshines!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418129,
+    "Name": "Morse",
+    "AlternateName": [
+      "Telegrafista!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419846,
+    "Name": "Moto-Crash",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22897,
+    "Name": "Mr. Roboto!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418083,
+    "Name": "Musician",
+    "AlternateName": [
+      "Musicien",
+      "Músico",
+      "Musicus",
+      "Musikant"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22937,
+    "Name": "Neutron Star",
+    "AlternateName": [
+      "Buraco Negro!"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 418079,
+    "Name": "Nightmare",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22868,
+    "Name": "Nimble Numbers Ned",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22870,
+    "Name": "Out of this World! / Helicopter Rescue!",
+    "AlternateName": [
+      "Acoplagem! + Resgate!",
+      "Acoplagem! / Resgate!",
+      "Out of this World + Helicopter Rescue",
+      "Out of this World! + Helicopter Rescue!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22876,
+    "Name": "P.T. Barnum's Acrobats!",
+    "AlternateName": [
+      "Jumping Acrobats"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22871,
+    "Name": "Pachinko!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22839,
+    "Name": "Pick Axe Pete!",
+    "AlternateName": [
+      "Didi na Mina Encantada"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22903,
+    "Name": "Pinball!",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 22898,
+    "Name": "Planet Lander!",
+    "AlternateName": [
+      "Planet Lander"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 463322,
+    "Name": "Playtag",
+    "AlternateName": [
+      "Plantage",
+      "Play Tag"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 22873,
+    "Name": "Pocket Billiards!",
+    "AlternateName": [
+      "Billiard Americain",
+      "Pocket Billiards"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22904,
+    "Name": "Pong for Odyssey 2!",
+    "AlternateName": [
+      "Pong"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 179516,
+    "Name": "Popeye",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22875,
+    "Name": "Power Lords",
+    "AlternateName": [
+      "Serpente do Poder"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22899,
+    "Name": "Puzzle Piece Panic!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 184160,
+    "Name": "Q*bert",
+    "AlternateName": [
+      "Q-Bert"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463323,
+    "Name": "Red Baron",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 419862,
+    "Name": "Robot City",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 22919,
+    "Name": "Secret of the Pharaohs",
+    "AlternateName": [
+      "O Segredo do Farao",
+      "O Segredo do Farao!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419828,
+    "Name": "Shark Hunter",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 22882,
+    "Name": "Showdown in 2100 A.D.",
+    "AlternateName": [
+      "Gunfighter",
+      "Showdown in 2100 AD"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22880,
+    "Name": "SID the Spellbinder",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22883,
+    "Name": "Smithereens!",
+    "AlternateName": [
+      "Smithereens",
+      "Stone Sling"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22884,
+    "Name": "Speedway! / Spin-Out! / Crypto-Logic!",
+    "AlternateName": [
+      "Course de Voitures + Autodrome + Cryptogramme",
+      "Course de Voitures / Autodrome / Cryptogramme",
+      "Speedway + Spin-out + Crypto-logic",
+      "Speedway / Spin-Out / Crypto-Logic"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419834,
+    "Name": "Spider-Man",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 418140,
+    "Name": "Super Bee",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 194370,
+    "Name": "Super Cobra",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419836,
+    "Name": "Syracuse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22889,
+    "Name": "Take the Money and Run!",
+    "AlternateName": [
+      "Prendre l'Argent et Fuir",
+      "Take the Money and Run"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22845,
+    "Name": "The Great Wall Street Fortune Hunt",
+    "AlternateName": [
+      "Great Wall Street Fortune Hunt, The",
+      "Wall Street"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418118,
+    "Name": "The Mousing Cat",
+    "AlternateName": [
+      "Chat et Souris",
+      "O Gato e o Rato!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22900,
+    "Name": "The Quest for the Rings",
+    "AlternateName": [
+      "Em Busca dos Anéis Perdidos",
+      "La Quete des Anneaux",
+      "Quete des Anneaux, La"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22890,
+    "Name": "Thunderball!",
+    "AlternateName": [
+      "Billard Electrique",
+      "Thunderball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22892,
+    "Name": "Turtles!",
+    "AlternateName": [
+      "Turtles"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22905,
+    "Name": "Tutankham",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 22893,
+    "Name": "Type & Tell",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22894,
+    "Name": "UFO!",
+    "AlternateName": [
+      "Satellite Attack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133396,
+    "Name": "Verkehrsspiele 1",
+    "AlternateName": [
+      "Kinder im Verkehr 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133397,
+    "Name": "Verkehrsspiele 2",
+    "AlternateName": [
+      "Kinder im Verkehr 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22895,
+    "Name": "Volleyball!",
+    "AlternateName": [
+      "Volleyball",
+      "Volleyball Electronique"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22896,
+    "Name": "War of Nerves!",
+    "AlternateName": [
+      "War of Nerves"
+    ],
+    "ReleaseType": "Released"
+  }
+]

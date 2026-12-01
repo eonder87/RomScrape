@@ -1,0 +1,387 @@
+[
+  {
+    "DatabaseID": 126479,
+    "Name": "3D Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126408,
+    "Name": "3D Bowling",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126409,
+    "Name": "3D Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126410,
+    "Name": "Alien Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124593,
+    "Name": "American Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125804,
+    "Name": "Astro Invader",
+    "AlternateName": [
+      "Kamikaze"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126411,
+    "Name": "Auto Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126412,
+    "Name": "Baseball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126413,
+    "Name": "Basketball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126481,
+    "Name": "Battle Los Angeles",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126414,
+    "Name": "Black Jack & Poker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126415,
+    "Name": "Boxing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126416,
+    "Name": "Brain Quiz",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91804,
+    "Name": "Breakaway",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126417,
+    "Name": "Capture",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126418,
+    "Name": "Cat Trax",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126419,
+    "Name": "Circus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126420,
+    "Name": "Combat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126422,
+    "Name": "Crazy Climber",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126423,
+    "Name": "Crazy Gobbler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126424,
+    "Name": "Doraemon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126427,
+    "Name": "Dr. Slump",
+    "AlternateName": [
+      "Dr Slump"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126443,
+    "Name": "Escape",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126444,
+    "Name": "Frogger",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 126445,
+    "Name": "Funky Fish",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126446,
+    "Name": "Galaxian",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463689,
+    "Name": "Geometrydash",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 126447,
+    "Name": "Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126448,
+    "Name": "Grand Slam Tennis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126449,
+    "Name": "Hobo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126450,
+    "Name": "Horse Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126482,
+    "Name": "JTron",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 126451,
+    "Name": "Jump Bug",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126452,
+    "Name": "Jungler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126453,
+    "Name": "Math Logic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126454,
+    "Name": "Missile War",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126455,
+    "Name": "Mobile Soldier Gundam",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125844,
+    "Name": "Monaco Grand Prix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126456,
+    "Name": "Nibblemen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126457,
+    "Name": "Ocean Battle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126458,
+    "Name": "Parashooter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126459,
+    "Name": "Pleiades",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126460,
+    "Name": "R2D Tank",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126461,
+    "Name": "Red Clash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126463,
+    "Name": "Robot Killer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125803,
+    "Name": "Route 16",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126464,
+    "Name": "Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126466,
+    "Name": "Space Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126468,
+    "Name": "Space Mission",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91805,
+    "Name": "Space Raiders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126469,
+    "Name": "Space Squadron",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126470,
+    "Name": "Space Vultures",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126471,
+    "Name": "Spiders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126472,
+    "Name": "Star Chess",
+    "AlternateName": [
+      "Space Chess"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126473,
+    "Name": "Super Bug",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126474,
+    "Name": "Super Dimension Fortress Macross",
+    "AlternateName": [
+      "Chō Jikū Yōsai Macross",
+      "Choujikuu Yousai Macross"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126475,
+    "Name": "Super Gobbler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126476,
+    "Name": "Tanks a Lot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126477,
+    "Name": "Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 126428,
+    "Name": "The End",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126478,
+    "Name": "Turtles",
+    "AlternateName": [
+      "Turpin"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464672,
+    "Name": "Video-Panzerspiel",
+    "AlternateName": [
+      "Panzerspiel"
+    ],
+    "ReleaseType": "Released"
+  }
+]

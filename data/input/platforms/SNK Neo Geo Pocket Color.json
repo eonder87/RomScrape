@@ -1,0 +1,588 @@
+[
+  {
+    "DatabaseID": 465400,
+    "Name": "Another Day in Hell",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 141304,
+    "Name": "Barbarian Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 18478,
+    "Name": "Baseball Stars",
+    "AlternateName": [
+      "Baseball Stars Color: Pocket Sports Series",
+      "Pocket Sports Series: Baseball Stars"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27580,
+    "Name": "Big Bang Pro Wrestling",
+    "AlternateName": [
+      "Wrestling Madness"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29333,
+    "Name": "Bikkuriman 2000: Viva! Pocket Festival!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18492,
+    "Name": "Biomotor Unitron",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466517,
+    "Name": "Blocks",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466522,
+    "Name": "BomberMan",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22445,
+    "Name": "Bust-A-Move Pocket",
+    "AlternateName": [
+      "Puzzle Bobble Mini"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18500,
+    "Name": "Cool Boarders Pocket",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 34656,
+    "Name": "Cool Cool Jam",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18490,
+    "Name": "Crush Roller",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18495,
+    "Name": "Dark Arms: Beast Buster 1999",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19180,
+    "Name": "Delta Warp",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 23478,
+    "Name": "Densetsu no Ogre Battle Gaiden: Zenobia no Ouji",
+    "AlternateName": [
+      "Legend of Ogre Battle Gaiden: Prince of Zenobia"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 34657,
+    "Name": "Densha de Go! 2",
+    "AlternateName": [
+      "Densha de Go! 2 on Neo Geo Pocket",
+      "电车 GO 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466510,
+    "Name": "Diamond Run",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 18501,
+    "Name": "Dive Alert: Becky's Version",
+    "AlternateName": [
+      "Dive Alert: Rebecca Hen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18502,
+    "Name": "Dive Alert: Matt's Version",
+    "AlternateName": [
+      "Dive Alert: Burn Hen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127645,
+    "Name": "Dokodemo Mahjong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18491,
+    "Name": "Dynamite Slugger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18503,
+    "Name": "Evolution: Eternal Dungeons",
+    "AlternateName": [
+      "Shinki Sekai Evolution: Hateshinai Dungeon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18493,
+    "Name": "Fantastic Night Dreams: Cotton",
+    "AlternateName": [
+      "Cotton: Fantastic Night Dreams"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18504,
+    "Name": "Faselei!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18489,
+    "Name": "Fatal Fury: First Contact: Pocket Fighting Series",
+    "AlternateName": [
+      "Fatal Fury F-Contact: Pocket Fighting Series",
+      "Garou Densetsu F-Contact: Pocket Fighting Series"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 30140,
+    "Name": "Ganbare Neo Poke-Kun",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455515,
+    "Name": "Gears of Fate",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 34658,
+    "Name": "Infinity Cure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127631,
+    "Name": "Kikou Seiki Unitron: Sono Tsuide. Hikari Umareru Chi Yori.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18483,
+    "Name": "King of Fighters R-2",
+    "AlternateName": [
+      "King of Fighters R-2: Pocket Fighting Series"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127630,
+    "Name": "Koi Koi Mahjong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18499,
+    "Name": "Magical Drop Pocket",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 23480,
+    "Name": "Memories Off: Pure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18485,
+    "Name": "Metal Slug: 1st Mission",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18486,
+    "Name": "Metal Slug: 2nd Mission",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131581,
+    "Name": "Mezase! Kanji Ou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466520,
+    "Name": "Mines",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 127629,
+    "Name": "Mizuki Shigeru no Youkai Shashinkan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466511,
+    "Name": "Mr. Do!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 18513,
+    "Name": "Neo 21",
+    "AlternateName": [
+      "Neo 21: Pocket Casino Series",
+      "Neo 21: Real Casino Series",
+      "Neo Twenty One"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18515,
+    "Name": "Neo Baccarat",
+    "AlternateName": [
+      "Neo Baccarat: Pocket Casino Series",
+      "Neo Baccarat: Real Casino Series"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18516,
+    "Name": "Neo Cherry Master Color",
+    "AlternateName": [
+      "Neo Cherry Master Color: Pocket Casino Series",
+      "Neo Cherry Master Color: Real Casino Series"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127628,
+    "Name": "Neo Derby Champ Daiyosou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18514,
+    "Name": "Neo Dragon's Wild",
+    "AlternateName": [
+      "Neo Dragon's Wild: Pocket Casino Series",
+      "Neo Dragon's Wild: Real Casino Series"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22446,
+    "Name": "Neo Geo Cup '98 Plus Color",
+    "AlternateName": [
+      "NeoGeo Cup '98 Plus Color: Pocket Sports Series"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18517,
+    "Name": "Neo Mystery Bonus",
+    "AlternateName": [
+      "Neo Mystery Bonus: Pocket Casino Series",
+      "Neo Mystery Bonus: Real Casino Series"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127627,
+    "Name": "Neo Poke Pro Yakyuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18487,
+    "Name": "Neo Turf Masters: Pocket Sports Series",
+    "AlternateName": [
+      "Big Tournament Golf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127626,
+    "Name": "Nigeronpa",
+    "AlternateName": [
+      "Nige-ron-pa"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18510,
+    "Name": "Pac-Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127623,
+    "Name": "Pachi-Slot Aruze Oukoku Pocket: Azteca",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127622,
+    "Name": "Pachi-Slot Aruze Oukoku Pocket: Dekahel 2",
+    "AlternateName": [
+      "Pachi Slot Aruze Oukoku Pocket : DH2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127621,
+    "Name": "Pachi-Slot Aruze Oukoku Pocket: Delsol 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127620,
+    "Name": "Pachi-Slot Aruze Oukoku Pocket: e-Cup",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127619,
+    "Name": "Pachi-Slot Aruze Oukoku Pocket: Hanabi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127618,
+    "Name": "Pachi-Slot Aruze Oukoku Pocket: Ohhanabi",
+    "AlternateName": [
+      "Pachi-Slot Aruze Oukoku Pocket: Ohanabi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127617,
+    "Name": "Pachi-Slot Aruze Oukoku Pocket: Porcano 2",
+    "AlternateName": [
+      "Pachi-slot Aruze Oukoku Porcano 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127616,
+    "Name": "Pachi-Slot Aruze Oukoku Pocket: Ward of Lights",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127624,
+    "Name": "Pachinko Hisshou Guide: Pocket Parlor",
+    "AlternateName": [
+      "Pachinko Hissyou Guide: Pocket Parlor"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127615,
+    "Name": "Party Mail",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18512,
+    "Name": "Picture Puzzle",
+    "AlternateName": [
+      "Oekaki Puzzle"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131582,
+    "Name": "Pocket Love: If",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18498,
+    "Name": "Pocket Reversi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18482,
+    "Name": "Pocket Tennis Color",
+    "AlternateName": [
+      "Pocket Tennis Color: Pocket Sports Series"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18511,
+    "Name": "Puyo Pop",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466512,
+    "Name": "Puzzle Gems",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 18507,
+    "Name": "Puzzle Link",
+    "AlternateName": [
+      "Renketsu Puzzle Tsunagete Pon! Color"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18508,
+    "Name": "Puzzle Link 2",
+    "AlternateName": [
+      "Tsunagete Pon! 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27582,
+    "Name": "Rockman Battle & Fighters",
+    "AlternateName": [
+      "Mega Man: Battle & Fighters"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18481,
+    "Name": "Samurai Shodown! 2: Pocket Fighting Series",
+    "AlternateName": [
+      "Samurai Shodown! 2",
+      "Samurai Spirits! 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18509,
+    "Name": "Shanghai Mini",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127612,
+    "Name": "Shougi no Tatsujin Color",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466518,
+    "Name": "Snake",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 18488,
+    "Name": "SNK Gals' Fighters",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130554,
+    "Name": "SNK vs. Capcom: Card Fighters' Clash 2: Expand Edition",
+    "AlternateName": [
+      "SNK vs. Capcom: Card Fighters 2: Expand Edition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18505,
+    "Name": "SNK vs. Capcom: Card Fighters' Clash: Capcom Cardfighter's Version",
+    "AlternateName": [
+      "SNK vs. Capcom: Card Fighters' Clash: Capcom Version",
+      "SNK vs. Capcom: Gekitotsu Card Fighters - Capcom Supporter Version"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18506,
+    "Name": "SNK vs. Capcom: Card Fighters' Clash: SNK Cardfighter's Version",
+    "AlternateName": [
+      "SNK vs. Capcom: Card Fighters' Clash - SNK Version",
+      "SNK vs. Capcom: Gekitotsu Card Fighters - SNK Supporter Version"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18477,
+    "Name": "SNK vs. Capcom: The Match of the Millennium",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18479,
+    "Name": "Sonic the Hedgehog Pocket Adventure",
+    "AlternateName": [
+      "Sonic Pocket Adventure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127611,
+    "Name": "Soreike!! Hanafuda Doujou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217700,
+    "Name": "Super 12 in 1",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 127610,
+    "Name": "Super Real Mahjong: Premium Collection",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131583,
+    "Name": "The King of Fighters: Battle de Paradise",
+    "AlternateName": [
+      "KOF: Battle de Paradise"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18484,
+    "Name": "The Last Blade: Beyond the Destiny",
+    "AlternateName": [
+      "w Rouman Tokubetsu Hen-Gekka no Kenshi: Tsuki ni Saku Hana, Chiri Yuku Hana "
+    ],
+    "ReleaseType": "Released"
+  }
+]

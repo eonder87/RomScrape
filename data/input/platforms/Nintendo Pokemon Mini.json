@@ -1,0 +1,297 @@
+[
+  {
+    "DatabaseID": 464088,
+    "Name": "2048",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418007,
+    "Name": "Bat Trip",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 167814,
+    "Name": "Cortex",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465917,
+    "Name": "DeathTrap",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418011,
+    "Name": "Flappy Bird Mini",
+    "AlternateName": [
+      "Flappy Bird"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465906,
+    "Name": "Frank the Fruit Fly",
+    "AlternateName": [
+      "Franky the Fruit Fly"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189747,
+    "Name": "Galactix",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465912,
+    "Name": "GJPG",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 451134,
+    "Name": "Hamburger in Space!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418017,
+    "Name": "LightsOut",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465918,
+    "Name": "Loopover",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465913,
+    "Name": "Mini Cookie",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465919,
+    "Name": "Mini Running Ant",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465914,
+    "Name": "P-Type",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465920,
+    "Name": "Pac-It",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418018,
+    "Name": "Pazuru",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418021,
+    "Name": "Petals Around The Rose",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 121761,
+    "Name": "Pichu Bros. Mini",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460420,
+    "Name": "PokeMaze",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 195362,
+    "Name": "PokeSonic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 121762,
+    "Name": "Pokémon Breeder Mini",
+    "AlternateName": [
+      "Pokemon Breeder Mini",
+      "Pokémon Mini Eleveur",
+      "Pokemon Sodateyasan Mini",
+      "Pokémon Sodateyasan Mini"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470931,
+    "Name": "Pokémon Mini Ambulation",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418020,
+    "Name": "Pokémon Orange",
+    "AlternateName": [
+      "Pokemon Orange"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 121763,
+    "Name": "Pokémon Party Mini",
+    "AlternateName": [
+      "Pokemon Party Mini"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465915,
+    "Name": "Pokémon Party Mini 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 121764,
+    "Name": "Pokémon Pinball Mini",
+    "AlternateName": [
+      "Pokemon Pinball Mini",
+      "Pokémon Pinball mini"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175370,
+    "Name": "Pokémon Psychic Seeds",
+    "AlternateName": [
+      "~Homebrew~ Pokemon Psychic Seeds"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 121765,
+    "Name": "Pokémon Puzzle Collection",
+    "AlternateName": [
+      "Pokemon Puzzle Collection",
+      "Pokémon Puzzle Collection"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 121766,
+    "Name": "Pokémon Puzzle Collection Vol. 2",
+    "AlternateName": [
+      "Pokemon Puzzle Collection Vol. 2",
+      "Pokémon Puzzle Collection Vol. 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 121768,
+    "Name": "Pokémon Race Mini",
+    "AlternateName": [
+      "Pokemon Race Mini",
+      "Pokémon Race Mini"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 121769,
+    "Name": "Pokémon Tetris",
+    "AlternateName": [
+      "Pokemon Shock Tetris",
+      "Pokémon Shock Tetris",
+      "Pokemon Tetris",
+      "Pokémon Tetris"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 121770,
+    "Name": "Pokémon Zany Cards",
+    "AlternateName": [
+      "Pokemon Anime Card Daisakusen",
+      "Pokémon Anime Card Daisakusen",
+      "Pokemon Zany Cards"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465921,
+    "Name": "PokéSnake",
+    "AlternateName": [
+      "PokeSnake"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 425205,
+    "Name": "Pongemon",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465922,
+    "Name": "Silver Falls: Monsters in North Island",
+    "AlternateName": [
+      "Silver Falls Mini"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 124348,
+    "Name": "Snorlax's Lunch Time",
+    "AlternateName": [
+      "Lunch Time"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 465923,
+    "Name": "SOKOmini",
+    "AlternateName": [
+      "SOKOfun"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 195358,
+    "Name": "Sonic Arena",
+    "AlternateName": [
+      "Sonikku Arîna"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 121771,
+    "Name": "Togepi no Daibouken",
+    "AlternateName": [
+      "Togepi no Dai Bouken",
+      "Togepi's Great Adventure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465924,
+    "Name": "Wooloo's Run Away",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 425450,
+    "Name": "Zelda Mini",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  }
+]

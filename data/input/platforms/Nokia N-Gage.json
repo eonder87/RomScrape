@@ -1,0 +1,454 @@
+[
+  {
+    "DatabaseID": 472201,
+    "Name": "8-Kings",
+    "AlternateName": [
+      "8 Kings"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 143106,
+    "Name": "Alien Front",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 142833,
+    "Name": "Ashen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142836,
+    "Name": "Asphalt: Urban GT",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142838,
+    "Name": "Asphalt: Urban GT 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142839,
+    "Name": "Atari Masterpieces Vol. I",
+    "AlternateName": [
+      "Atari Masterpieces Vol. 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142841,
+    "Name": "Atari Masterpieces Vol. II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143101,
+    "Name": "Barakel: The Fallen Angel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142842,
+    "Name": "Bomberman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142843,
+    "Name": "Call of Duty",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142844,
+    "Name": "Catan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142840,
+    "Name": "Civilization",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142846,
+    "Name": "Colin McRae Rally 2005",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142850,
+    "Name": "Crash Nitro Kart",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142852,
+    "Name": "FIFA Soccer 2004",
+    "AlternateName": [
+      "FIFA Football 2004"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142853,
+    "Name": "FIFA Soccer 2005",
+    "AlternateName": [
+      "FIFA Football 2005"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142854,
+    "Name": "Flo Boarding",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142858,
+    "Name": "Glimmerati",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465633,
+    "Name": "Habbo Islands",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 142856,
+    "Name": "High Seize",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472202,
+    "Name": "Hinter Wars: The Aterian Invasion",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 142860,
+    "Name": "Leisure Suit Larry: Pocket Party",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 142861,
+    "Name": "Marcel Desailly Pro Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 214145,
+    "Name": "Metal Gear Solid Mobile",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142862,
+    "Name": "Mile High Pinball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142871,
+    "Name": "MLB Slam!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218982,
+    "Name": "Moto Cross Freestyle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142872,
+    "Name": "MotoGP",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142873,
+    "Name": "NCAA Football 2004",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142876,
+    "Name": "ONE",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142878,
+    "Name": "Operation Shadow",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142880,
+    "Name": "Pandemonium!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142882,
+    "Name": "Pathway to Glory",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142884,
+    "Name": "Pathway to Glory: Ikusa Islands",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142888,
+    "Name": "Payload",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142893,
+    "Name": "Pocket Kingdom: Own the World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143103,
+    "Name": "Pool Friction",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142895,
+    "Name": "Puyo Pop",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142896,
+    "Name": "Puzzle Bobble VS",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142898,
+    "Name": "Rayman 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142899,
+    "Name": "Red Faction",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142900,
+    "Name": "Requiem of Hell",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142901,
+    "Name": "Rifts: Promise of Power",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453977,
+    "Name": "SanGo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142922,
+    "Name": "Sega Rally Championship",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143105,
+    "Name": "Snakes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142924,
+    "Name": "SonicN",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425880,
+    "Name": "Space Impact Evolution X",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142925,
+    "Name": "Spider-Man 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142926,
+    "Name": "SSX: Out of Bounds",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472204,
+    "Name": "Stunt Car Extreme",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 142927,
+    "Name": "Super Monkey Ball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142930,
+    "Name": "System Rush",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143110,
+    "Name": "Taito Memories",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 451948,
+    "Name": "TechWars",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 142851,
+    "Name": "The Elder Scrolls Travels: Shadowkey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142859,
+    "Name": "The King of Fighters: Extreme",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142921,
+    "Name": "The Roots: Gates of Chaos",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142923,
+    "Name": "The Sims: Bustin' Out",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142931,
+    "Name": "Tiger Woods PGA Tour 2004",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142932,
+    "Name": "Tom Clancy's Ghost Recon: Jungle Storm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142933,
+    "Name": "Tom Clancy's Splinter Cell: Chaos Theory",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142934,
+    "Name": "Tom Clancy's Splinter Cell: Team Stealth Action",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142935,
+    "Name": "Tomb Raider: Starring Lara Croft",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142936,
+    "Name": "Tony Hawk's Pro Skater",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143109,
+    "Name": "Virtua Cop",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 142937,
+    "Name": "Virtua Tennis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142939,
+    "Name": "Warhammer 40,000: Glory in Death",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142941,
+    "Name": "Worms World Party",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142961,
+    "Name": "WWE: Aftershock",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142970,
+    "Name": "X-Men Legends",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142977,
+    "Name": "X-Men Legends II: Rise of Apocalypse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142988,
+    "Name": "Xanadu Next",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472203,
+    "Name": "Xyanide",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  }
+]

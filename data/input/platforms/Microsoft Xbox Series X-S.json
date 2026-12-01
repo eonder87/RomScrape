@@ -1,0 +1,793 @@
+[
+  {
+    "DatabaseID": 462753,
+    "Name": "3D Don't Die Mr. Robot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462150,
+    "Name": "A Juggler's Tale",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440615,
+    "Name": "A Little to the Left",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216292,
+    "Name": "A Plague Tale: Requiem",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459643,
+    "Name": "Afterimage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462760,
+    "Name": "Airoheart",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465937,
+    "Name": "Alan Wake 2: Night Springs",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 440574,
+    "Name": "Alan Wake II",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 440579,
+    "Name": "Alan Wake II: Deluxe Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465940,
+    "Name": "Alan Wake II: The Lake House",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 468411,
+    "Name": "Alone in the Dark ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458447,
+    "Name": "Assassin's Creed: Valhalla Complete Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455577,
+    "Name": "Battlefield 2042",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 463008,
+    "Name": "Call of Duty: Black Ops 6",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462751,
+    "Name": "Charon's Staircase",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466154,
+    "Name": "Clock Tower Rewind ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 208559,
+    "Name": "Control: Ultimate Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458305,
+    "Name": "Crash Bandicoot 4: It's About Time",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460644,
+    "Name": "Crime Scene Cleaner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472404,
+    "Name": "Cyberpunk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 443928,
+    "Name": "Destroy All Humans! 2: Reprobed",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470729,
+    "Name": "doom 3",
+    "AlternateName": [
+      "docteur ",
+      "yo51"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 458378,
+    "Name": "DOOM: The Dark Ages",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457475,
+    "Name": "Dragon Ball: Sparking! Zero",
+    "AlternateName": [
+      "Dragon Ball: Sparking Zero",
+      "Dragon Ball Z: Budokai Tenkaichi 4",
+      "Dragon Ball Z: Budokai Tenkaichi Zero"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 483223,
+    "Name": "EA Sports College Football 26",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456496,
+    "Name": "EA Sports UFC 5",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 483225,
+    "Name": "EA Sports UFC 6",
+    "AlternateName": [
+      "UFC 6"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420462,
+    "Name": "EXOPRIMAL",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 458386,
+    "Name": "FANTASY LIFE i: The Girl Who Steals Time",
+    "AlternateName": [
+      "FANTASY LIFE i: La pequeña ladrona del tiempo"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 447516,
+    "Name": "Forza Horizon 5",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472620,
+    "Name": "Forza Horizon 6",
+    "AlternateName": [
+      "Forza Horizon: 6"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462926,
+    "Name": "Ghostbusters: Spirits Unleashed: Ecto Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462762,
+    "Name": "Golf Guys: Complete Edition",
+    "AlternateName": [
+      "Golf Guys: Complete Edition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421174,
+    "Name": "Gotham Knights",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 481497,
+    "Name": "Grand Theft Auto VI",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 481498,
+    "Name": "Grand Theft Auto VI: Ultimate Edition",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 464219,
+    "Name": "Greak: Memories of Azur",
+    "AlternateName": [
+      "Greak: Azur no Kioku"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 475132,
+    "Name": "Grounded",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 448341,
+    "Name": "Halo Infinite",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459685,
+    "Name": "Halo: The Master Chief Collection",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445888,
+    "Name": "Hauntred Factory Skibidi Poppy Freedy",
+    "AlternateName": [
+      "Haunted Factory Toys Revenge"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 448342,
+    "Name": "Hi-Fi Rush",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463010,
+    "Name": "Hogwarts Legacy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462765,
+    "Name": "Hollow Knight: Silksong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455805,
+    "Name": "House Flipper: Farm Flipper",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 454442,
+    "Name": "Indiana Jones and the Great Circle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457176,
+    "Name": "Jet Kave Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423991,
+    "Name": "Jusant",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 475139,
+    "Name": "Kabuto Park",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457815,
+    "Name": "Killer Instinct: Anniversary Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456195,
+    "Name": "Klang 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459083,
+    "Name": "KLONOA Phantasy Reverie Series",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453688,
+    "Name": "KOF",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 446702,
+    "Name": "Kona",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445161,
+    "Name": "LEGO 2K Drive",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479209,
+    "Name": "LEGO Batman: Legacy of the Dark Knight",
+    "AlternateName": [
+      "LEGO Batman: Das Vermächtnis des Dunklen Ritters"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453352,
+    "Name": "MADiSON",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 441462,
+    "Name": "Maneater",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459198,
+    "Name": "Metaphor: ReFantazio",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417764,
+    "Name": "Metro Exodus: Complete Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462766,
+    "Name": "Microsoft Flight Simulator 2024: Aviator Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457173,
+    "Name": "Minecraft Legends",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459381,
+    "Name": "Miraculous: Paris Under Siege",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 483227,
+    "Name": "MLB The Show 26",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462144,
+    "Name": "Monster Boy and the Cursed Kingdom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482967,
+    "Name": "Mortal Kombat 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454980,
+    "Name": "Moving Out 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 481546,
+    "Name": "Need for Speed Unbound",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462312,
+    "Name": "New Joe & Mac: Caveman Ninja",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463494,
+    "Name": "NHL 22",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463502,
+    "Name": "NHL 23",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463492,
+    "Name": "NHL 24",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463554,
+    "Name": "NHL 25",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463490,
+    "Name": "NHL 26",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 483224,
+    "Name": "NHL 27",
+    "AlternateName": [
+      "EA Sports NHL 27"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457429,
+    "Name": "Nickelodeon Kart Racers 3: Slime Speedway",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476163,
+    "Name": "Oddballers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446716,
+    "Name": "Open Roads",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216302,
+    "Name": "Overcooked! All You Can Eat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 448356,
+    "Name": "Pentiment",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440577,
+    "Name": "PlateUp!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463022,
+    "Name": "PowerWash Simulator 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 448333,
+    "Name": "Psychonauts 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462770,
+    "Name": "Rally Rock 'N Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418848,
+    "Name": "Redfall",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462769,
+    "Name": "RedRaptor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476315,
+    "Name": "Resident Evil Requiem",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457756,
+    "Name": "RoboCop: Rogue City: Alex Murphy Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462779,
+    "Name": "Rock 'N Racing Grand Prix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462782,
+    "Name": "Rock 'N Racing Off Road DX",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454981,
+    "Name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462148,
+    "Name": "Samurai Shodown Deluxe Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447310,
+    "Name": "Senua's Saga: Hellblade II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455788,
+    "Name": "Shady Part of Me",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456207,
+    "Name": "Skycadia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457482,
+    "Name": "Sonic Origins",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457471,
+    "Name": "Sonic Origins Plus",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 455754,
+    "Name": "Sonic Superstars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459942,
+    "Name": "Souldiers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458446,
+    "Name": "Soulstice: Deluxe Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462781,
+    "Name": "Speed Truck Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458709,
+    "Name": "Speedway Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476314,
+    "Name": "Split Fiction ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462334,
+    "Name": "Spray Paint Simulator",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452971,
+    "Name": "Star Wars Jedi: Survivor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476184,
+    "Name": "Star Wars: Outlaws",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 448541,
+    "Name": "Still Wakes the Deep",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457313,
+    "Name": "Submerged: Hidden Depths",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462794,
+    "Name": "Super Engine GT Turbo SPEC",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485149,
+    "Name": "Tape to Tape",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 448536,
+    "Name": "The Callisto Protocol ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456333,
+    "Name": "The Callisto Protocol - Final Transmission",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 462333,
+    "Name": "The Casting of Frank Stone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462154,
+    "Name": "The Game of Life 2: Deluxe Life Bundle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463024,
+    "Name": "The Grinch Christmas Adventures",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463007,
+    "Name": "The Jackbox Survey Scramble",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462556,
+    "Name": "The Mortuary Assistant",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464231,
+    "Name": "The Smurfs 2: The Prisoner of the Green Stone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425515,
+    "Name": "Tin Hearts",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458469,
+    "Name": "Tom Clancy's Rainbow Six: Extraction",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458902,
+    "Name": "Top Racer Collection",
+    "AlternateName": [
+      "Top Gear Collection"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458925,
+    "Name": "Void Gore",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459659,
+    "Name": "Werewolf: The Apocalypse: Earthblood Champion of Gaia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462787,
+    "Name": "WildTrax Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457945,
+    "Name": "WRC 10: The Official Game",
+    "AlternateName": [
+      "WRC 10: FIA World Rally Championship"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457946,
+    "Name": "WRC 9: The Official Game",
+    "AlternateName": [
+      "WRC 9: FIA World Rally Championship"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 475225,
+    "Name": "Yars: Recharged",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

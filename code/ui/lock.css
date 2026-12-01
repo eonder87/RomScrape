@@ -1,0 +1,4 @@
+#games .lock{width:34px;padding:0}
+.locked{background:var(--bar)}
+#games .locked .lock{color:var(--acc);border-color:var(--acc)}
+#games .locked .roms button{opacity:.6;cursor:not-allowed}

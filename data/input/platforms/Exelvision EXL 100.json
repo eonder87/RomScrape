@@ -1,0 +1,398 @@
+[
+  {
+    "DatabaseID": 166550,
+    "Name": "10.000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447032,
+    "Name": "1000 Bornes",
+    "AlternateName": [
+      "Mille Bornes"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 317438,
+    "Name": "8-Bit Battle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165118,
+    "Name": "Amiral Cup",
+    "AlternateName": [
+      "Admiral Cup"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 317351,
+    "Name": "Anaconda",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 446622,
+    "Name": "Arcade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 326817,
+    "Name": "ATI 42",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 330238,
+    "Name": "B 25",
+    "AlternateName": [
+      "B-25"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453963,
+    "Name": "Boulderdash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 326619,
+    "Name": "Bugs Buster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 330223,
+    "Name": "Burgertime",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166740,
+    "Name": "Capt Menkar",
+    "AlternateName": [
+      "Capitaine Menkar",
+      "Cap Menkar "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 327394,
+    "Name": "Car Crash",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 327393,
+    "Name": "Casse Briques Puissance 5",
+    "AlternateName": [
+      "CB5"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 327352,
+    "Name": "Citadelle",
+    "AlternateName": [
+      "Citadel"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 330213,
+    "Name": "Cité d'Or",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 412919,
+    "Name": "Coloric",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 412780,
+    "Name": "Crapette",
+    "AlternateName": [
+      "La Crapette"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446662,
+    "Name": "Decouverte: Tome II: Les fleuves, les mers, les oceans",
+    "AlternateName": [
+      "Decouverte: Tome II",
+      "Découverte tome II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 412833,
+    "Name": "Diamond Thief",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 413485,
+    "Name": "Exel Jack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 413363,
+    "Name": "Exel Poker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446660,
+    "Name": "Geomega: Le monde",
+    "AlternateName": [
+      "Géoméga le Monde"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446663,
+    "Name": "Golphabet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 197309,
+    "Name": "Guppy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446607,
+    "Name": "Initiation a l'addition",
+    "AlternateName": [
+      "Initiation à l'Addition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446616,
+    "Name": "Kung-Fu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446898,
+    "Name": "L'Alphabet de Pat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446608,
+    "Name": "La Conjugaichouette",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446995,
+    "Name": "Le corps humain",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446601,
+    "Name": "Le monde de Pat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446827,
+    "Name": "Le Trésor de Tout Ankh Amon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446682,
+    "Name": "Lecture Rapide Mnemologik",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446628,
+    "Name": "Les animaux et la ferme",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446638,
+    "Name": "Logifaune",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446992,
+    "Name": "Logiphrases",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446621,
+    "Name": "M'yams",
+    "AlternateName": [
+      "Myams"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417535,
+    "Name": "Mabool",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453979,
+    "Name": "Mario's Cement Factory",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219550,
+    "Name": "Meurtre a Grande Vitesse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417534,
+    "Name": "Midway",
+    "AlternateName": [
+      "Midway - 1942"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417544,
+    "Name": "Mille-Pattes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417545,
+    "Name": "Monopolic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446810,
+    "Name": "Musical",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417537,
+    "Name": "Natacha",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 446735,
+    "Name": "Nimbus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166725,
+    "Name": "Pindo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417542,
+    "Name": "Rafale X",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446632,
+    "Name": "Remi",
+    "AlternateName": [
+      "Rémi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417543,
+    "Name": "Robix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417612,
+    "Name": "Sphinx",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446914,
+    "Name": "Superbad",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166726,
+    "Name": "Tennis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417536,
+    "Name": "The Treasure of All Ankh Amon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447035,
+    "Name": "Tour d'Europe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446915,
+    "Name": "Une affaire en or",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417580,
+    "Name": "Vega X4",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165117,
+    "Name": "Virus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446718,
+    "Name": "Voyage en France",
+    "AlternateName": [
+      "Voyages en France"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166728,
+    "Name": "Wizord",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417584,
+    "Name": "World War 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

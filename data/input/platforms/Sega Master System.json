@@ -1,0 +1,3862 @@
+[
+  {
+    "DatabaseID": 3129,
+    "Name": "20 em 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219168,
+    "Name": "2048",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 201122,
+    "Name": "3 in 1: The Best Game Collection A",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 441317,
+    "Name": "3 in 1: The Best Game Collection B",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 441321,
+    "Name": "3 in 1: The Best Game Collection C",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 441307,
+    "Name": "3 in 1: The Best Game Collection D",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 441305,
+    "Name": "3 in 1: The Best Game Collection E",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 441306,
+    "Name": "3 in 1: The Best Game Collection F",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 194042,
+    "Name": "3D Gunner",
+    "AlternateName": [
+      "3Dガンナー"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 91563,
+    "Name": "4 Pak All Action",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 201125,
+    "Name": "8 in 1: The Best Game Collection A",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 441309,
+    "Name": "8 in 1: The Best Game Collection B",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 326878,
+    "Name": "8 in 1: The Best Game Collection C",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 91622,
+    "Name": "94 Super World Cup Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2676,
+    "Name": "Ace of Aces",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464240,
+    "Name": "Acerte o Alvo",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2677,
+    "Name": "Action Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2679,
+    "Name": "Aerial Assault",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 1613,
+    "Name": "After Burner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3058,
+    "Name": "Agigongnyong Dooly",
+    "AlternateName": [
+      " The Dinosaur Dooley"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2680,
+    "Name": "Air Rescue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 200091,
+    "Name": "Alex Kidd 3: Curse in Miracle World",
+    "AlternateName": [
+      "Alex Kidd 2: Curse in Miracle World - Demo (2016)"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 452712,
+    "Name": "Alex Kidd in Bro! No!",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 452316,
+    "Name": "Alex Kidd in Damned World",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 2684,
+    "Name": "Alex Kidd in Miracle World",
+    "AlternateName": [
+      "Alex Kidd no Miracle World",
+      "Alex Kido"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136577,
+    "Name": "Alex Kidd in Miracle World 2",
+    "AlternateName": [
+      "Alex Kidd 2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 452191,
+    "Name": "Alex Kidd In Miracle World: Extended Edition",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 452228,
+    "Name": "Alex Kidd In Miracle World: Turrican 2 Mod",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 451863,
+    "Name": "Alex Kidd in Mushroom World",
+    "AlternateName": [
+      "Alex Kidd in Miracle World: Alex Kidd in Mushroom World"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 452865,
+    "Name": "Alex Kidd in Nightmare World",
+    "AlternateName": [
+      "4lex Kidd in Nightmare World"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 452656,
+    "Name": "Alex Kidd in Radaxian Rumble",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 475442,
+    "Name": "Alex Kidd in Shadow World Edition Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 2685,
+    "Name": "Alex Kidd in Shinobi World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5536,
+    "Name": "Alex Kidd: High-Tech World",
+    "AlternateName": [
+      "Alex Kidd in High Tech World",
+      "Anmitsu Hime"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5498,
+    "Name": "Alex Kidd: The Lost Stars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419084,
+    "Name": "Alex Kidd: The Lost Stars: Stella Edition",
+    "AlternateName": [
+      "Alex Kidd: The Lost Stars with Stella"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 2686,
+    "Name": "ALF",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134737,
+    "Name": "Ali Baba and 40 Thieves",
+    "AlternateName": [
+      "Alibaba and 40 Thieves"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2967,
+    "Name": "Alien 3",
+    "AlternateName": [
+      "Alien³"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464284,
+    "Name": "Alien Cat 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2687,
+    "Name": "Alien Storm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2973,
+    "Name": "Alien Syndrome",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476109,
+    "Name": "Alter Ego",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 5244,
+    "Name": "Altered Beast",
+    "AlternateName": [
+      "수왕기",
+      "Juuouki",
+      "Suwang-gi",
+      "獣王記"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 1705,
+    "Name": "Andre Agassi Tennis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2691,
+    "Name": "Arcade Smash Hits",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2692,
+    "Name": "Argos no Juujiken",
+    "AlternateName": [
+      "Alocos",
+      "Rygar: Legendary Warrior"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 212886,
+    "Name": "Arno Dash 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 218944,
+    "Name": "As Aventuras da TV Colosso",
+    "AlternateName": [
+      "Aventuras da TV Colosso, As",
+      "The Adventures of TV Colosso"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 11521,
+    "Name": "Assault City",
+    "AlternateName": [
+      "Assault City: Light Phaser Edition",
+      "Assault City: Pad Version"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462480,
+    "Name": "Astro Climber",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 457754,
+    "Name": "Astro Force",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2695,
+    "Name": "Astro Warrior",
+    "AlternateName": [
+      "Astro Warrior"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2696,
+    "Name": "Astro Warrior / Pit Pot",
+    "AlternateName": [
+      "Astro Warrior & Pit Pot"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2981,
+    "Name": "Astérix",
+    "AlternateName": [
+      "Asterix"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2693,
+    "Name": "Astérix and the Great Rescue",
+    "AlternateName": [
+      "Asterix and the Great Rescue"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2694,
+    "Name": "Astérix and the Secret Mission",
+    "AlternateName": [
+      "Asterix and the Secret Mission",
+      "Astérix and the Secret Mission"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471384,
+    "Name": "Atoms",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2697,
+    "Name": "Ayrton Senna's Super Monaco GP II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451951,
+    "Name": "Azled in Fantasy World",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2698,
+    "Name": "Aztec Adventure",
+    "AlternateName": [
+      "Aztec Adventure: Nazca '88: The Golden Road to Paradise",
+      "Aztec Adventure: The Golden Road to Paradise",
+      "Nazca '88: The Golden Road to Paradise"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2699,
+    "Name": "Back to the Future Part II",
+    "AlternateName": [
+      "Back to the Future 2",
+      "Back to the Future II",
+      "Back to the Future Part 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2700,
+    "Name": "Back to the Future Part III",
+    "AlternateName": [
+      "Back to the Future 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2701,
+    "Name": "Baku Baku",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2702,
+    "Name": "Bank Panic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203659,
+    "Name": "Bara Burū",
+    "AlternateName": [
+      "Bara Buruu"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2703,
+    "Name": "Basketball Nightmare",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5245,
+    "Name": "Batman Returns",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472427,
+    "Name": "Battle City",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2704,
+    "Name": "Battle Out Run",
+    "AlternateName": [
+      "Battle OutRun"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2705,
+    "Name": "Battlemaniacs",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2706,
+    "Name": "Black Belt",
+    "AlternateName": [
+      "Fist of the North Star",
+      "Fist of the North Star: Hokuto no Ken",
+      "Hokuto No Ken",
+      "Northen Ken"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2707,
+    "Name": "Blade Eagle 3-D",
+    "AlternateName": [
+      "Blade Eagle",
+      "Blade Eagle ~ Blade Eagle 3-D",
+      "Blade Eagle: Blade Eagle 3-D"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425253,
+    "Name": "Blast Arena",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 134743,
+    "Name": "Block Hole",
+    "AlternateName": [
+      "Quarth",
+      "Sagak-ui Bimil "
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2683,
+    "Name": "BMX Trial: Alex Kidd",
+    "AlternateName": [
+      "Alex Kidd: BMX Trial"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464241,
+    "Name": "Bolas e Cores",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464242,
+    "Name": "Bolhas",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464243,
+    "Name": "Bombeiros",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2708,
+    "Name": "Bomber Raid",
+    "AlternateName": [
+      "Battle Wings",
+      "Super River Raid"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2709,
+    "Name": "Bonanza Bros.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2710,
+    "Name": "Bonkers: Wax Up!",
+    "AlternateName": [
+      "Disney's Bonkers: Wax Up!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 448917,
+    "Name": "Borderline",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459853,
+    "Name": "Boxguy Adventure 2",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 3075,
+    "Name": "Bram Stoker's Dracula",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 212887,
+    "Name": "Bread and Butter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 212888,
+    "Name": "Bread and Butter World",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 119335,
+    "Name": "Bruce Lee",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2777,
+    "Name": "Bubble Bobble",
+    "AlternateName": [
+      "Bobble Bobble",
+      "Bubble Bobble ~ Dragon Maze",
+      "Bubble Bobble: Dragon Maze",
+      "Final Bubble Bobble"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451954,
+    "Name": "Bubble Dragon In Paradise Island",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 2711,
+    "Name": "Buggy Run",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146599,
+    "Name": "C So!",
+    "AlternateName": [
+      "C_So!"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 7746,
+    "Name": "California Games",
+    "AlternateName": [
+      "California Games: Jogos de Verao"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3080,
+    "Name": "California Games II",
+    "AlternateName": [
+      "Jogos de Verao II",
+      "Jogos de Verão II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2712,
+    "Name": "Captain Silver",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2713,
+    "Name": "Casino Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27505,
+    "Name": "Castelo Rá-Tim-Bum",
+    "AlternateName": [
+      "Castelo Ra-Tim-Bum"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462231,
+    "Name": "Castle Escape",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3084,
+    "Name": "Castle of Illusion Starring Mickey Mouse",
+    "AlternateName": [
+      "Mickey Mouse: Castle of Illusion"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 469578,
+    "Name": "Castlevania",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 464247,
+    "Name": "Cava-Cava",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2714,
+    "Name": "Champions of Europe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2715,
+    "Name": "Championship Hockey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218945,
+    "Name": "Chapolim X Drácula: Um Duelo Assustador",
+    "AlternateName": [
+      "Chapolim vs. Dracula: A Frightening Duel",
+      "Chapolim X Dracula: Um Duelo Assustador",
+      "El Chapulín Colorado X Drácula: Un Duelo Aterrador",
+      "The Red Grasshopper vs. Dracula: A Scary Duel"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2716,
+    "Name": "Cheese Cat-Astrophe Starring Speedy Gonzales",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2717,
+    "Name": "Choplifter",
+    "AlternateName": [
+      "チョップリフター"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 11762,
+    "Name": "Chuck Rock",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2718,
+    "Name": "Chuck Rock II: Son of Chuck",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218296,
+    "Name": "Clever Raccoon Dog: Defenders of the Nation",
+    "AlternateName": [
+      "령리한 너구리: 국가의 수호자",
+      "Yeonglihan Neoguli: Guggaui Suhoja"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 2719,
+    "Name": "Cloud Master",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 208869,
+    "Name": "Color & Switch Test",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 3085,
+    "Name": "Columns",
+    "AlternateName": [
+      "Columns ~ Shapes and Columns",
+      "Columns: Shapes and Columns"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134745,
+    "Name": "Comic Bakery",
+    "AlternateName": [
+      "Ppang Gongjang"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 26439,
+    "Name": "Comical Machine Gun Joe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464908,
+    "Name": "Con-Dori",
+    "AlternateName": [
+      "콘돌이",
+      "Con-dori"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3087,
+    "Name": "Cool Spot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2721,
+    "Name": "Cosmic Spacehead",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446053,
+    "Name": "Crazy Pinball",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 464249,
+    "Name": "Creature Capture",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 422559,
+    "Name": "Cross Snake",
+    "AlternateName": [
+      "XSnake"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2722,
+    "Name": "Cyborg Hunter",
+    "AlternateName": [
+      "Chouon Senshi Borgman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134747,
+    "Name": "Cyborg Z",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2724,
+    "Name": "Daffy Duck in Hollywood",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27355,
+    "Name": "Dallyeora Pigu-Wang",
+    "AlternateName": [
+      "Dodgeball King"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2726,
+    "Name": "Danan: The Jungle Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471977,
+    "Name": "Dangerous Demolition",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 468013,
+    "Name": "DARC",
+    "AlternateName": [
+      "D.A.R.C."
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2727,
+    "Name": "Dead Angle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2728,
+    "Name": "Deep Duck Trouble Starring Donald Duck",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 18804,
+    "Name": "Desert Speedtrap starring Road Runner and Wile E. Coyote",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2730,
+    "Name": "Desert Strike",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3088,
+    "Name": "Dick Tracy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 33921,
+    "Name": "Digger Chan",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 452061,
+    "Name": "Dino Blaster Hunter Cat",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 2731,
+    "Name": "Dinobasher: Starring Bignose the Caveman",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 2867,
+    "Name": "Disney's Aladdin",
+    "AlternateName": [
+      "Aladdin"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 26105,
+    "Name": "Disney's Ariel the Little Mermaid",
+    "AlternateName": [
+      "Ariel the Little Mermaid"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470335,
+    "Name": "Do the Same",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 134740,
+    "Name": "Doksuri 5 Hyeongjae",
+    "AlternateName": [
+      "Eagles 5"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464250,
+    "Name": "Dominó",
+    "AlternateName": [
+      "Domino"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 421244,
+    "Name": "DONKEY.SMS",
+    "AlternateName": [
+      "Donkey"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2883,
+    "Name": "Double Dragon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2732,
+    "Name": "Double Hawk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134748,
+    "Name": "Dr. Hello",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3092,
+    "Name": "Dr. Robotnik's Mean Bean Machine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2733,
+    "Name": "Dragon Crystal",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 480032,
+    "Name": "Dragon Quest",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 1799,
+    "Name": "Dragon: The Bruce Lee Story",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218901,
+    "Name": "Duke Nukem",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2734,
+    "Name": "Dynamite Duke",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2735,
+    "Name": "Dynamite Dux",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2736,
+    "Name": "Dynamite Headdy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2738,
+    "Name": "E-SWAT",
+    "AlternateName": [
+      "ESWAT: City Under Siege",
+      "E-SWAT: Cyber Police"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134753,
+    "Name": "E.I.: Exa Innova",
+    "AlternateName": [
+      "Exa Innova"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2892,
+    "Name": "Earthworm Jim",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2898,
+    "Name": "Ecco the Dolphin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3097,
+    "Name": "Ecco: The Tides of Time",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471404,
+    "Name": "Egle in Parallel Worlds",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453442,
+    "Name": "Electronic Dreams",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2737,
+    "Name": "Enduro Racer",
+    "AlternateName": [
+      "Super Cross",
+      "エンデューロレーサー"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134751,
+    "Name": "F-1 Spirit: The Way to Formula-1",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2740,
+    "Name": "F-16 Fighting Falcon",
+    "AlternateName": [
+      "F-16 Fighter",
+      "F-16 Fighter ~ F-16 Fighting Falcon",
+      "F-16 Fighter: F-16 Fighting Falcon",
+      "F-16 Fighting Falcon: F-16 Fighter"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2739,
+    "Name": "F1",
+    "AlternateName": [
+      "F1 Championship"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134915,
+    "Name": "FA Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2741,
+    "Name": "Fantastic Dizzy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3102,
+    "Name": "Fantasy Zone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2743,
+    "Name": "Fantasy Zone II",
+    "AlternateName": [
+      "Fantasy Zone 2",
+      "Fantasy Zone II: Opa-Opa no Namida",
+      "Fantasy Zone II: The Tears of Opa-Opa",
+      "ファンタジーゾーンII オパオパの涙"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2742,
+    "Name": "Fantasy Zone: The Maze",
+    "AlternateName": [
+      "Fantasy Zone 3: The Maze",
+      "Opa Opa"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2745,
+    "Name": "FIFA International Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2746,
+    "Name": "Fire & Forget II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2747,
+    "Name": "Fire & Ice",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134916,
+    "Name": "Flashpoint",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 163618,
+    "Name": "Flight of Pigarus",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465896,
+    "Name": "Flip Flap",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 461190,
+    "Name": "Forest Escape",
+    "AlternateName": [
+      "Forest Escape: A Knight's Quest"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2748,
+    "Name": "Forgotten Worlds",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471407,
+    "Name": "Fridge Fury",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 452285,
+    "Name": "Frontier Force",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3130,
+    "Name": "Fushigi no Oshiro Pit Pot",
+    "AlternateName": [
+      "Pit Pot: The Magical Castle",
+      "The Magical Castle Pit Pot"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464260,
+    "Name": "Fábrica de Chocolate",
+    "AlternateName": [
+      "Fabrica de Chocolate"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2744,
+    "Name": "Férias Frustradas do Pica Pau",
+    "AlternateName": [
+      "Ferias Frustradas do Pica Pau"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2798,
+    "Name": "G-LOC Air Battle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2750,
+    "Name": "Gaegujangi Kkachi",
+    "AlternateName": [
+      "Gaegujangi Ggachi"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2751,
+    "Name": "Gain Ground",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452025,
+    "Name": "Galactic Boogers",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 2752,
+    "Name": "Galactic Protector",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 173615,
+    "Name": "Galactic Revenge",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 151706,
+    "Name": "Galaxian",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2753,
+    "Name": "Galaxy Force",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151648,
+    "Name": "Game Box Série Esportes Radicais",
+    "AlternateName": [
+      "Game Box Serie Esportes Radicais"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203016,
+    "Name": "Game de Check! Koutsuu Anzen",
+    "AlternateName": [
+      "Let's Check with a Game! Traffic Safety"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134738,
+    "Name": "Gangcheol RoboCop",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2754,
+    "Name": "Gangster Town",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2755,
+    "Name": "Gauntlet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459376,
+    "Name": "GAW to Zelda",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 133355,
+    "Name": "Gekioko PunPun Maru",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 447480,
+    "Name": "Gemitas",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 475267,
+    "Name": "GG Aleste 3",
+    "AlternateName": [
+      "GGアレスタ3"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2791,
+    "Name": "Ghost House",
+    "AlternateName": [
+      "Chapolim X Drácula: Um Duelo Assustador",
+      "Ghost House",
+      "Gousutohausu",
+      "Yuyryeong-ui Jip"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2793,
+    "Name": "Ghostbusters",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2795,
+    "Name": "Ghouls 'n Ghosts",
+    "AlternateName": [
+      "Ghouls'n Ghosts"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2797,
+    "Name": "Global Defense",
+    "AlternateName": [
+      "SDI"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2910,
+    "Name": "Global Gladiators",
+    "AlternateName": [
+      "Mick & Mack as the Global Gladiators"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471414,
+    "Name": "GLUF Tesla Frog",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470491,
+    "Name": "Goblin Kart Rescue",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2799,
+    "Name": "Golden Axe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2800,
+    "Name": "Golden Axe Warrior",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2801,
+    "Name": "Golfamania",
+    "AlternateName": [
+      "Golf Mania",
+      "Super Golf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2802,
+    "Name": "Golvellius: Valley of Doom",
+    "AlternateName": [
+      "Maou Golvellius"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2803,
+    "Name": "GP Rider",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2804,
+    "Name": "Great Baseball (1987)",
+    "AlternateName": [
+      "Great Baseball",
+      "Great Baseball USA",
+      "The Pro Yakyū: Pennant Race"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 220812,
+    "Name": "Great Baseball (Japan Version)",
+    "AlternateName": [
+      "Great Baseball Japan",
+      "グレート ベースボール"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2806,
+    "Name": "Great Basketball",
+    "AlternateName": [
+      "94-Nen Super Basketball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2808,
+    "Name": "Great Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2810,
+    "Name": "Great Golf",
+    "AlternateName": [
+      "Great Golf ~ Masters Golf",
+      "Great Golf: Masters Golf",
+      "Masters Golf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143567,
+    "Name": "Great Golf (Japanese Version)",
+    "AlternateName": [
+      "Great Golf (Japan)",
+      "Great Golf Japan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2812,
+    "Name": "Great Ice Hockey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3119,
+    "Name": "Great Soccer: The Mega Cartridge",
+    "AlternateName": [
+      "Sports Pad Soccer",
+      "Super Futebol",
+      "World Soccer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2814,
+    "Name": "Great Soccer: The Sega Card",
+    "AlternateName": [
+      "Great Soccer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2816,
+    "Name": "Great Volleyball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 475269,
+    "Name": "Green Beret",
+    "AlternateName": [
+      "Rush'N Attack"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 134917,
+    "Name": "Gun.Smoke",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2817,
+    "Name": "Hang On",
+    "AlternateName": [
+      "Hang-On"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2819,
+    "Name": "Hang-On & Astro Warrior",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2821,
+    "Name": "Hang-On & Safari Hunt",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187492,
+    "Name": "Heroes Against Demons",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2824,
+    "Name": "Heroes of the Lance",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2828,
+    "Name": "High School! Kimengumi",
+    "AlternateName": [
+      "Highschool! Kimengumi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2829,
+    "Name": "Home Alone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134918,
+    "Name": "Hong Kil Dong",
+    "AlternateName": [
+      "Hong Gildong"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 27540,
+    "Name": "Hook",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 2849,
+    "Name": "Hoshi wo Sagashite...",
+    "AlternateName": [
+      "Hoshi wo Sagasite...",
+      "Story of Mio"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2852,
+    "Name": "Impossible Mission",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2855,
+    "Name": "Indiana Jones and the Last Crusade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472235,
+    "Name": "Intergalactic Prophylactic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459786,
+    "Name": "Iron Man",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 20682,
+    "Name": "James \"Buster\" Douglas Knockout Boxing",
+    "AlternateName": [
+      "George Foreman's KO Boxing",
+      "Heavyweight Champ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2857,
+    "Name": "James Bond 007: The Duel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2861,
+    "Name": "James Pond 2: Codename RoboCod",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 26744,
+    "Name": "Jang Pung 3",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 26731,
+    "Name": "Jang Pung II",
+    "AlternateName": [
+      "Jang Pung 2"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 26743,
+    "Name": "Janggun-ui Adeul",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 471416,
+    "Name": "Jet Pack",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 476101,
+    "Name": "Jetpac",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2870,
+    "Name": "Joe Montana Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457627,
+    "Name": "Jumping Jack'son",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2873,
+    "Name": "Jurassic Park",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2874,
+    "Name": "Kenseiden",
+    "AlternateName": [
+      "Hwarang Ui Geom"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134986,
+    "Name": "King & Balloon",
+    "AlternateName": [
+      "Wang-gwa Pungseon"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2875,
+    "Name": "King's Quest: Quest for the Crown",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2877,
+    "Name": "KLAX",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134988,
+    "Name": "Knightmare II: The Maze of Galious",
+    "AlternateName": [
+      "Maseong Jeonseol II"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 470501,
+    "Name": "Knights of the Square",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2879,
+    "Name": "Krusty's Fun House",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2439,
+    "Name": "Kung Fu Kid",
+    "AlternateName": [
+      "Dragon Wang 2",
+      "Makai Retsuden"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2881,
+    "Name": "Land of Illusion Starring Mickey Mouse",
+    "AlternateName": [
+      "Mickey Mouse: Land of Illusion"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133356,
+    "Name": "Lander 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2882,
+    "Name": "Laser Ghost",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2884,
+    "Name": "Legend of Illusion Starring Mickey Mouse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2885,
+    "Name": "Lemmings",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125587,
+    "Name": "Lemmings 2: The Tribes",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 2888,
+    "Name": "Line of Fire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470336,
+    "Name": "Little Samson Tribute",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 146602,
+    "Name": "Lodeu Paiteo",
+    "AlternateName": [
+      "Road Fighter"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2889,
+    "Name": "Lord of the Sword",
+    "AlternateName": [
+      "Lord of Sword"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2891,
+    "Name": "Loretta no Shouzou: Sherlock Holmes",
+    "AlternateName": [
+      "Loretta no Shouzou"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203235,
+    "Name": "Lucky Penguin",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 457617,
+    "Name": "Lunar Skirmish",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2893,
+    "Name": "Mahjong Sengoku Jidai",
+    "AlternateName": [
+      "Mahjong Sengoku Jidai: Mahjong"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445873,
+    "Name": "Mai Nurse",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2895,
+    "Name": "Marble Madness",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470555,
+    "Name": "Marble Zone in Sonic the Hedgehog",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 461436,
+    "Name": "Mario in Sonic The Hedgehog",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 2897,
+    "Name": "Marksman Shooting & Trap Shooting",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2899,
+    "Name": "Marksman Shooting / Trap Shooting / Safari Hunt",
+    "AlternateName": [
+      "Marksman Shooting & Trap Shooting & Safari Hunt",
+      "Trap Shooting: Marksman Shooting: Safari Hunt"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452323,
+    "Name": "Master Adventure Island",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 123192,
+    "Name": "Master Games 1",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 2901,
+    "Name": "Master of Darkness",
+    "AlternateName": [
+      " In the Wake of Vampire",
+      "Master of Darkness",
+      "Vampire: Master of Darkness"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453538,
+    "Name": "Master Smash Brothers",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 2902,
+    "Name": "Masters of Combat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2502,
+    "Name": "Maze Hunter 3-D",
+    "AlternateName": [
+      "Maze Walker"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420888,
+    "Name": "Mega Man II",
+    "AlternateName": [
+      "Mega Man 2",
+      "Rockman 2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2903,
+    "Name": "Megumi Rescue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464254,
+    "Name": "Memória Master",
+    "AlternateName": [
+      "Memoria Master"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2905,
+    "Name": "Mercs",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2908,
+    "Name": "Michael Jackson's Moonwalker",
+    "AlternateName": [
+      "Moonwalker",
+      "マイケルジャクソンズ ムーンウォーカー"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2913,
+    "Name": "Mickey's Ultimate Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2915,
+    "Name": "Micro Machines",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464257,
+    "Name": "Mina Terrestre",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464268,
+    "Name": "Minerador",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 203237,
+    "Name": "Minesweeper",
+    "AlternateName": [
+      "Mine Sweeper"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465900,
+    "Name": "Mini MSX",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 5500,
+    "Name": "Miracle Warriors: Seal of the Dark Lord",
+    "AlternateName": [
+      "Haja no Fuuin"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2919,
+    "Name": "Missile Defense 3-D",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418235,
+    "Name": "Moggy Master",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 417752,
+    "Name": "Monaco Master",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 452982,
+    "Name": "Monkey Lad",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2921,
+    "Name": "Monopoly",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2923,
+    "Name": "Montezuma's Revenge Featuring Panama Joe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134989,
+    "Name": "Mopiranger",
+    "AlternateName": [
+      "Mopi Ranger"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2926,
+    "Name": "Mortal Kombat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2928,
+    "Name": "Mortal Kombat 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2929,
+    "Name": "Mortal Kombat II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2932,
+    "Name": "Ms. Pac-Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476172,
+    "Name": "Ms. Pac-Man Classic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2936,
+    "Name": "My Hero",
+    "AlternateName": [
+      "Action Boy",
+      "Gang's Fighter",
+      "Seishun Scandal",
+      "Ttoriui Moheom"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472690,
+    "Name": "Mónica no Castelo do Dragão",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127191,
+    "Name": "NBA Jam",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 121785,
+    "Name": "Nekkyuu Koushien",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134995,
+    "Name": "Nemesis",
+    "AlternateName": [
+      "Gradius"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 134996,
+    "Name": "Nemesis 2",
+    "AlternateName": [
+      "Gradius 2",
+      "Gradius II",
+      "Nemesis II"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 134997,
+    "Name": "New Boggle Boggle 2",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2942,
+    "Name": "Ninja Gaiden",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463254,
+    "Name": "Noturno",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452199,
+    "Name": "Octo: Unleashed",
+    "AlternateName": [
+      "Octo Unleashed"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 2944,
+    "Name": "Olympic Gold: Barcelona '92",
+    "AlternateName": [
+      "Olympic Gold"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2946,
+    "Name": "Operation Wolf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471547,
+    "Name": "Operação Amazônia",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 464252,
+    "Name": "Os Doze Trabalhos de Jongo",
+    "AlternateName": [
+      "Os 12 Trabalhos de Jongo"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2947,
+    "Name": "OutRun",
+    "AlternateName": [
+      "아웃런",
+      "Out Run",
+      "アウトラン"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2949,
+    "Name": "OutRun 3D",
+    "AlternateName": [
+      "OutRun 3-D"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2951,
+    "Name": "OutRun Europa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479119,
+    "Name": "Pac-Man",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466842,
+    "Name": "Pac-Man Master Museum",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2953,
+    "Name": "Pac-Mania",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464261,
+    "Name": "Palhaços",
+    "AlternateName": [
+      "Palhacos"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2956,
+    "Name": "Paperboy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2958,
+    "Name": "Parlour Games",
+    "AlternateName": [
+      "Family Games"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2961,
+    "Name": "Pat Riley Basketball",
+    "AlternateName": [
+      "Super  Basketball",
+      "Super Real Basketball"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 134999,
+    "Name": "Penguin Adventure",
+    "AlternateName": [
+      "Kkum Ui Dai Ryuk"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2962,
+    "Name": "Penguin Land",
+    "AlternateName": [
+      "Astro Adventure",
+      "Doki Doki Penguin Land: Uchuu Daibouken"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471548,
+    "Name": "Pet Factory",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2964,
+    "Name": "PGA Tour Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2965,
+    "Name": "Phantasy Star",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 206995,
+    "Name": "Picross",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2966,
+    "Name": "Pit-Fighter",
+    "AlternateName": [
+      "Pit Fighter"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35261,
+    "Name": "Pong Master 4k",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 135263,
+    "Name": "Pooyan",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2968,
+    "Name": "Populous",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2971,
+    "Name": "Poseidon Wars 3-D",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146600,
+    "Name": "Power Boggle Boggle",
+    "AlternateName": [
+      "Bobble Bobble",
+      "Bubble Bobble"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 2972,
+    "Name": "Power Strike",
+    "AlternateName": [
+      "Aleste"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2974,
+    "Name": "Power Strike II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2975,
+    "Name": "Predator 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452325,
+    "Name": "Primates",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2977,
+    "Name": "Prince of Persia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2978,
+    "Name": "Pro Wrestling",
+    "AlternateName": [
+      "Gokuaku Doumei Dump Matsumoto"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182497,
+    "Name": "Promocao Especial M. System III Compact",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 472212,
+    "Name": "Proof of Bubbles",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2979,
+    "Name": "Psychic World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2980,
+    "Name": "Psycho Fox",
+    "AlternateName": [
+      "Psycho Fox",
+      "Psyco Fox"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2982,
+    "Name": "Putt & Putter",
+    "AlternateName": [
+      "Minigolf",
+      "Putt & Putter: Minigolf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134742,
+    "Name": "Puzzle Game",
+    "AlternateName": [
+      "Puznic"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 462230,
+    "Name": "Pyramid Escape",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2983,
+    "Name": "Quartet",
+    "AlternateName": [
+      "Double Target: Cynthia no Nemuri"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2984,
+    "Name": "Quest for the Shaven Yak Starring Ren Hoëk & Stimpy",
+    "AlternateName": [
+      "Quest for the Shaven Yak Starring Ren Hoek & Stimpy"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2996,
+    "Name": "R-Type",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2985,
+    "Name": "R.C. Grand Prix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2986,
+    "Name": "Rainbow Islands: Story of the Bubble Bobble 2",
+    "AlternateName": [
+      "Rainbow Islands"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2987,
+    "Name": "Rambo III",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5246,
+    "Name": "Rambo: First Blood Part II",
+    "AlternateName": [
+      "Ashura",
+      "Secret Command",
+      "Secret Commando",
+      "Shangwei Mingling"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2988,
+    "Name": "Rampage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 11522,
+    "Name": "Rampart",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2989,
+    "Name": "Rastan",
+    "AlternateName": [
+      "Rastan Saga"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452004,
+    "Name": "Rayman: Retro Rumble",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 459745,
+    "Name": "Razing Core",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 20615,
+    "Name": "Reggie Jackson Baseball",
+    "AlternateName": [
+      "American Baseball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2990,
+    "Name": "Renegade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2991,
+    "Name": "Rescue Mission",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456201,
+    "Name": "Resident Evil",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 477603,
+    "Name": "Ring Dash SMS",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 463779,
+    "Name": "Ristar",
+    "AlternateName": [
+      "Ristar: The Shooting Star"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 476127,
+    "Name": "Road Fighter (Homebrew)",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2557,
+    "Name": "Road Rash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2993,
+    "Name": "RoboCop 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2994,
+    "Name": "RoboCop Versus The Terminator",
+    "AlternateName": [
+      "Robocop vs. Terminator"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479471,
+    "Name": "RoboZZle",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2995,
+    "Name": "Rocky",
+    "AlternateName": [
+      "ロッキー"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2997,
+    "Name": "Running Battle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2998,
+    "Name": "Sagaia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2999,
+    "Name": "Samgukji III: Cheonha Jaengpae",
+    "AlternateName": [
+      "Samgukji 3",
+      "Samgukji III",
+      "Sangokushi 3",
+      "Sangokushi III"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 219759,
+    "Name": "Sapo Xulé vs Os Invasores do Brejo",
+    "AlternateName": [
+      "Sapo Xule vs. Os Invasores do Brejo",
+      "Sapo Xule vs. The Swamp Invaders"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219760,
+    "Name": "Sapo Xulé: O Mestre do Kung Fu",
+    "AlternateName": [
+      "Sapo Xule: O Mestre do Kung Fu",
+      "Sapo Xule: The Master of Kung Fu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218938,
+    "Name": "Sapo Xulé: S.O.S. Lagoa Poluída",
+    "AlternateName": [
+      "Sapo Xule: S.O.S. Lagoa Poluida",
+      "Sapo Xule: SOS Polluted Lagoon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3000,
+    "Name": "Satellite 7",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3001,
+    "Name": "Scramble Spirits",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3003,
+    "Name": "Sega Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3004,
+    "Name": "Sega World Tournament Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465897,
+    "Name": "Segle",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 464271,
+    "Name": "Senha",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3005,
+    "Name": "Sensible Soccer: European Champions",
+    "AlternateName": [
+      "Sensible Soccer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5530,
+    "Name": "Shadow Dancer: The Secret of Shinobi",
+    "AlternateName": [
+      "Shadow Dancer: The Secret of Shinobi: Shadow Dancer",
+      "Shadow Dancer: The Secret Of Shinobi ~ Shadow Dancer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3007,
+    "Name": "Shadow of the Beast",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3008,
+    "Name": "Shanghai",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2071,
+    "Name": "Shinobi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 467487,
+    "Name": "Shinobi: The Real Ninja",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 465903,
+    "Name": "Shootagem",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3009,
+    "Name": "Shooting Gallery",
+    "AlternateName": [
+      "Shooting G",
+      "Shooting G."
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169562,
+    "Name": "Silver Valley",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470502,
+    "Name": "Ski Master",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 137707,
+    "Name": "Sky Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 146603,
+    "Name": "Sky Jaguar",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3011,
+    "Name": "Slap Shot",
+    "AlternateName": [
+      "Slap Shoot"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472209,
+    "Name": "SMS Capture GO",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 93919,
+    "Name": "Snail Maze",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452287,
+    "Name": "Snappy Snörg and the Seven Silver Stones",
+    "AlternateName": [
+      "Snappy Snorg and the Seven Silver Stones"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 3012,
+    "Name": "Solomon no Kagi: Oujo Rihita no Namida",
+    "AlternateName": [
+      "Solomon's Key",
+      "Solomon's Key: Tears of Princess Lihita"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3013,
+    "Name": "Sonic Blast",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 215678,
+    "Name": "Sonic Genesis for Master System",
+    "AlternateName": [
+      "Sonic Genesis",
+      "Sonic the Hedgehog: Genesis",
+      "Sonic the Hedgehog: Genesis Mod"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 466602,
+    "Name": "Sonic Labyrinth",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3016,
+    "Name": "Sonic the Hedgehog",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3017,
+    "Name": "Sonic the Hedgehog 2",
+    "AlternateName": [
+      "Sonic 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452083,
+    "Name": "Sonic the Hedgehog 2 Remastered",
+    "AlternateName": [
+      "Sonic 2 Remastered",
+      "Sonic the Hedgehog 2 - Re-Mastered"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 452058,
+    "Name": "Sonic the Hedgehog 2: Frenzy",
+    "AlternateName": [
+      "Sonic the Hedgehog 2 - Frenzy - Mod"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 3014,
+    "Name": "Sonic the Hedgehog Chaos",
+    "AlternateName": [
+      "Sonic Chaos"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 466601,
+    "Name": "Sonic The Hedgehog GG2SMS",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3015,
+    "Name": "Sonic the Hedgehog Spinball",
+    "AlternateName": [
+      "Sonic Spinball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464936,
+    "Name": "Sonic the Hedgehog: Perfect System",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 176930,
+    "Name": "Sonic the Hedgehog: Triple Trouble",
+    "AlternateName": [
+      "Sonic 1: Triple Trouble",
+      "Sonic Triple Trouble"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 3018,
+    "Name": "Sonic's Edusoft",
+    "AlternateName": [
+      "Sonic Edusoft"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 3019,
+    "Name": "Space Gun",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3020,
+    "Name": "Space Harrier",
+    "AlternateName": [
+      "스페이스 해리어",
+      "スペースハリアー"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3021,
+    "Name": "Space Harrier 3D",
+    "AlternateName": [
+      "Space Harrier 3-D",
+      "スペースハリアー３Ｄ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465651,
+    "Name": "Space Tonbow",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3022,
+    "Name": "Special Criminal Investigation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3023,
+    "Name": "Speedball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3024,
+    "Name": "Speedball 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3025,
+    "Name": "SpellCaster",
+    "AlternateName": [
+      "Kujaku Ou"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5248,
+    "Name": "Spider-Man",
+    "AlternateName": [
+      "Spider-Man vs. The Kingpin"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3026,
+    "Name": "Spider-Man: Return of the Sinister Six",
+    "AlternateName": [
+      "Spiderman: Return of the Sinister Six"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3028,
+    "Name": "Sports Pad Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3029,
+    "Name": "Spy vs Spy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472217,
+    "Name": "Stalactites",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3030,
+    "Name": "Star Wars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3031,
+    "Name": "Street Fighter II'",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 26745,
+    "Name": "Street Master",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3032,
+    "Name": "Streets of Rage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3033,
+    "Name": "Streets of Rage II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3034,
+    "Name": "Strider",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3035,
+    "Name": "Strider II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459829,
+    "Name": "Stygian Quest",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3036,
+    "Name": "Submarine Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464262,
+    "Name": "Sudoku (2007)",
+    "AlternateName": [
+      "Sudoku"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 465904,
+    "Name": "Sudoku (2015)",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 146566,
+    "Name": "Suho Cheonsa",
+    "AlternateName": [
+      "Power Block",
+      "Suho Jeonsa"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3037,
+    "Name": "Sukeban Deka II: Shoujo Tekkamen Densetsu",
+    "AlternateName": [
+      "Delinquent Girl Detective",
+      "Sukeban Deka II: Legend of the Iron-Masked Girl"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3038,
+    "Name": "Summer Games",
+    "AlternateName": [
+      "Jogos Olímpicos",
+      "Summer Games: Jogos Olimpicos"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192835,
+    "Name": "Super Basketball",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 26752,
+    "Name": "Super Bioman I",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 26747,
+    "Name": "Super Boy I",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 26748,
+    "Name": "Super Boy II",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 26749,
+    "Name": "Super Boy III",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 26750,
+    "Name": "Super Boy IV",
+    "AlternateName": [
+      "Super Boy 4"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 146607,
+    "Name": "Super Bubble Bobble",
+    "AlternateName": [
+      "超级泡泡龙"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 146601,
+    "Name": "Super Columns & Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3039,
+    "Name": "Super Kick Off",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471262,
+    "Name": "Super Mario Bros.",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3040,
+    "Name": "Super Monaco GP",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3041,
+    "Name": "Super Off Road",
+    "AlternateName": [
+      "Ivan 'Ironman' Stewart's Super Off Road"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3042,
+    "Name": "Super Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3043,
+    "Name": "Super Smash T.V.",
+    "AlternateName": [
+      "Smash TV"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3044,
+    "Name": "Super Space Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3045,
+    "Name": "Super Tennis",
+    "AlternateName": [
+      "Great Tennis"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457045,
+    "Name": "Super Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3046,
+    "Name": "Superman: The Man of Steel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470535,
+    "Name": "Sushi Nights",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 472238,
+    "Name": "SwordWork",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 480772,
+    "Name": "Sydney Hunter and the Caverns of Death",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 178085,
+    "Name": "Sydney Hunter: The Sacred Tribe",
+    "AlternateName": [
+      "Sydney Hunter and the Sacred Tribe"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3010,
+    "Name": "Sítio do Picapau Amarelo",
+    "AlternateName": [
+      "Sitio do Picapau Amarelo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3132,
+    "Name": "T2: The Arcade Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3047,
+    "Name": "Taito Chase H.Q.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464264,
+    "Name": "Tangram",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3048,
+    "Name": "Taz in Escape from Mars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3049,
+    "Name": "Taz-Mania",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3051,
+    "Name": "Tecmo World Cup '93",
+    "AlternateName": [
+      "World Cup '93 by Tecmo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3052,
+    "Name": "Teddy Boy",
+    "AlternateName": [
+      "Geraldinho",
+      "Teddy Boy",
+      "Teddyboy-Blues",
+      "Teddy Boy Blues"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3053,
+    "Name": "Tennis Ace",
+    "AlternateName": [
+      "Super Tennis",
+      "Tennis Ace ~ Super Tennis",
+      "Tennis Ace: Super Tennis"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3054,
+    "Name": "Tensai Bakabon",
+    "AlternateName": [
+      "The Genius Bakabon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3055,
+    "Name": "Terminator 2: Judgment Day",
+    "AlternateName": [
+      "T2: The Arcade Game"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472234,
+    "Name": "The 3D Maze in 3D",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3056,
+    "Name": "The Addams Family",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3057,
+    "Name": "The Cyber Shinobi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134736,
+    "Name": "The Excellent Dizzy Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 3059,
+    "Name": "The Flash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3060,
+    "Name": "The Flintstones",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3061,
+    "Name": "The Incredible Crash Dummies",
+    "AlternateName": [
+      "Crash Dummies"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3062,
+    "Name": "The Incredible Hulk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3063,
+    "Name": "The Jungle Book",
+    "AlternateName": [
+      "Walt Disney's The Jungle Book"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 480115,
+    "Name": "The Legend of Zelda",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3064,
+    "Name": "The Lion King",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3065,
+    "Name": "The Lucky Dime Caper starring Donald Duck",
+    "AlternateName": [
+      "Donald Duck In The Lucky Dime Caper",
+      "Donald Duck no Lucky Dime",
+      "The Lucky Dime Caper Estralando Pato Donald"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151707,
+    "Name": "The Micro Xevious",
+    "AlternateName": [
+      "Xevious"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3066,
+    "Name": "The Newzealand Story",
+    "AlternateName": [
+      "The New Zealand Story"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3076,
+    "Name": "The Ninja",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3067,
+    "Name": "The Ottifants",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3068,
+    "Name": "The Pro Yakyuu: Pennant Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472083,
+    "Name": "The Simpsons Trivia",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3069,
+    "Name": "The Simpsons: Bart vs. the Space Mutants",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3070,
+    "Name": "The Simpsons: Bart vs. the World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3071,
+    "Name": "The Smurfs",
+    "AlternateName": [
+      "Los Pitufos"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 26432,
+    "Name": "The Smurfs Travel the World",
+    "AlternateName": [
+      "Les Schtroumpfs Autour du Monde",
+      "Los Pitufos: Travel The World",
+      "Schtroumpfs Autour du Monde, Les",
+      "Smurfs 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203236,
+    "Name": "The Speccies 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3074,
+    "Name": "The Terminator",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27357,
+    "Name": "The Three Dragon Story",
+    "AlternateName": [
+      "Yong-ui Jeonseol"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3077,
+    "Name": "Thunder Blade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3078,
+    "Name": "Time Soldiers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3081,
+    "Name": "Tom and Jerry: The Movie",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3082,
+    "Name": "Toto World 3",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 219741,
+    "Name": "Tower of Sorrow",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3083,
+    "Name": "TransBot",
+    "AlternateName": [
+      "Astro Flash",
+      "Nuclear Creature"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 198870,
+    "Name": "Treinamento Do Mymo",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 3090,
+    "Name": "Trivial Pursuit: Genus Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472571,
+    "Name": "Turma da Mónica em o Resgate",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 3091,
+    "Name": "Ultima IV: Quest of the Avatar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3093,
+    "Name": "Ultimate Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456215,
+    "Name": "Van Halen",
+    "AlternateName": [
+      "Van Halen Demo"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 464417,
+    "Name": "Vexed",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3094,
+    "Name": "Vigilante",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3096,
+    "Name": "Virtua Fighter Animation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 443986,
+    "Name": "Voyage: A Sorceress' Vacation",
+    "AlternateName": [
+      "Alex Kidd in Miracle World: Voyage: A Sorceress' Vacation"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 178084,
+    "Name": "Waimanu: Scary Monsters Saga",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 20619,
+    "Name": "Walter Payton Football",
+    "AlternateName": [
+      "American Pro Football"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3098,
+    "Name": "Wanted",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 178083,
+    "Name": "Weka Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3099,
+    "Name": "Where in the World Is Carmen Sandiego?",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453528,
+    "Name": "Where Is It",
+    "AlternateName": [
+      "Where Is It? The Quest For The 13th Island"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3101,
+    "Name": "Wimbledon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3103,
+    "Name": "Wimbledon II",
+    "AlternateName": [
+      "Wimbledon II ~ Wimbledon",
+      "Wimbledon II: Wimbledon",
+      "Wimbledon (Tec Toy)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177819,
+    "Name": "Wing Warriors",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3104,
+    "Name": "Winter Olympics: Lillehammer '94",
+    "AlternateName": [
+      "Winter Olympics",
+      "Winter Olympics '94"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3105,
+    "Name": "Wolfchild",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134741,
+    "Name": "Won-Si-In",
+    "AlternateName": [
+      "Adventures of Dino Riki",
+      "Shin Jinrui: The New Type"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3106,
+    "Name": "Wonder Boy",
+    "AlternateName": [
+      "Super Wonder Boy",
+      "Super Wonder Boy ~ Wonder Boy",
+      "Super Wonder Boy: Wonder Boy"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3108,
+    "Name": "Wonder Boy III: The Dragon's Trap",
+    "AlternateName": [
+      "Monster World II: Dragon no Wana",
+      "Turma da Monica em O Resgate",
+      "Turma da Mônica em: O Resgate"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3109,
+    "Name": "Wonder Boy in Monster Land",
+    "AlternateName": [
+      "Monica no Castelo do Dragao",
+      "Mônica no Castelo do Dragão",
+      "Super Wonder Boy: Monster World "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3110,
+    "Name": "Wonder Boy in Monster World",
+    "AlternateName": [
+      "Wonder Boy 5: Wonder Boy in Monster World"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3111,
+    "Name": "Woody Pop: Shinjinrui no Block Kuzushi",
+    "AlternateName": [
+      "Super Arkanoid"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3113,
+    "Name": "World Class Leader Board",
+    "AlternateName": [
+      "World Class Leaderboard"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3115,
+    "Name": "World Cup Italia '90",
+    "AlternateName": [
+      "Super Futebol II",
+      "World Cup Italia '90 ~ Super Futebol II",
+      "World Cup Italia '90: Super Futebol II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3116,
+    "Name": "World Cup USA '94",
+    "AlternateName": [
+      "World Cup '94"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3117,
+    "Name": "World Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3118,
+    "Name": "World Grand Prix",
+    "AlternateName": [
+      "The Circuit",
+      "ザ・サーキット"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3120,
+    "Name": "WWF WrestleMania: Steel Cage Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3123,
+    "Name": "X-Men: Mojo World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3121,
+    "Name": "Xenon 2: Megablast",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146604,
+    "Name": "Xyzolog",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 5501,
+    "Name": "Ys: The Vanished Omens",
+    "AlternateName": [
+      "Ancient Ys Vanished Omen",
+      "Y's",
+      "Ys"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470540,
+    "Name": "Yōkai Ninja",
+    "AlternateName": [
+      "Yokai Ninja"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 3124,
+    "Name": "Zaxxon 3-D",
+    "AlternateName": [
+      "Zaxxon 3D"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452091,
+    "Name": "Ze Legende of Oliv",
+    "AlternateName": [
+      "The Legend of Oliv"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 472210,
+    "Name": "Ziggurat 3D",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3125,
+    "Name": "Zillion",
+    "AlternateName": [
+      "Akai Koudan Zillion",
+      "Akai Koudan Zillion: Zillion"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3126,
+    "Name": "Zillion II: The Tri Formation",
+    "AlternateName": [
+      "Tri Formation",
+      "Zillion II",
+      "トライフォーメーション"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 7510,
+    "Name": "Zool: Ninja of the 'Nth' Dimension",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

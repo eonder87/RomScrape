@@ -1,0 +1,57 @@
+[
+  {
+    "DatabaseID": 157476,
+    "Name": "Corpse Killer",
+    "AlternateName": [
+      "コープス・キラー"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462305,
+    "Name": "DOOM CD32X Fusion",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 116100,
+    "Name": "Fahrenheit",
+    "AlternateName": [
+      "ファーレンハイト"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 116101,
+    "Name": "Night Trap",
+    "AlternateName": [
+      "ナイト トラップ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 116102,
+    "Name": "Slam City with Scottie Pippen",
+    "AlternateName": [
+      "スラム・シティ・ウィズ・スコッティ・ピッペン"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 116103,
+    "Name": "Supreme Warrior",
+    "AlternateName": [
+      "Supreme Warrior: Ying Heung",
+      "サプリーム・ウォリアー"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138259,
+    "Name": "Surgical Strike",
+    "AlternateName": [
+      "サージカルストライク"
+    ],
+    "ReleaseType": "Released"
+  }
+]

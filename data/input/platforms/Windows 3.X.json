@@ -1,0 +1,8058 @@
+[
+  {
+    "DatabaseID": 141803,
+    "Name": "101 Dalmatians: Escape From DeVil Manor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169287,
+    "Name": "12 Wanders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142152,
+    "Name": "1942: The Pacific Air War Gold",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147272,
+    "Name": "20,000 Leagues Under The Sea",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147275,
+    "Name": "3-D Dinosaur Adventure: Anniversary Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147276,
+    "Name": "3-D Ultra Minigolf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146932,
+    "Name": "3-D Ultra Pinball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146933,
+    "Name": "3-D Ultra Pinball: Creep Night",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142154,
+    "Name": "3-D Ultra Pinball: The Lost Continent",
+    "AlternateName": [
+      "3-D Ultra Pinball: Der Vergessene Kontinent",
+      "3D Ultra Pinball: Le Continent Perdu",
+      "3-D Ultra Pinball: O Continente Perdido",
+      "3D Ultra Pinball: The Lost Continent"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420673,
+    "Name": "3001: A Reading & Math Odyssey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142153,
+    "Name": "3D Atlas 98",
+    "AlternateName": [
+      "3D Atlas '98"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147277,
+    "Name": "3D Maze",
+    "AlternateName": [
+      "3D-Maze"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147278,
+    "Name": "3D Pumpkin Puzzles",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 138504,
+    "Name": "3D Thinking Lab",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447841,
+    "Name": "3D Xmas Adventure: Santa's Rescue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167209,
+    "Name": "4 Play",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 180478,
+    "Name": "4-Play",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440170,
+    "Name": "500 Nations",
+    "AlternateName": [
+      "Microsoft 500 Nations"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142155,
+    "Name": "9: The Last Resort",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146934,
+    "Name": "A Case for Cap & Co.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 180489,
+    "Name": "A Color Clown Comes to Town",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 139909,
+    "Name": "A Day at the Beach With the Fuzzooly Family",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147280,
+    "Name": "A Day at the Races",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447823,
+    "Name": "A Hard Day's Night",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147281,
+    "Name": "A to Zap!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147283,
+    "Name": "Abalone",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 142156,
+    "Name": "Ace Ventura",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146961,
+    "Name": "Achtung Spitfire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147285,
+    "Name": "Activision's Atari 2600 Action Pack 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147284,
+    "Name": "Activision's Atari 2600 Action Pack for Windows",
+    "AlternateName": [
+      "Atari 2600 Action Pack for Windows"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147286,
+    "Name": "Adventures With Oslo: Tools and Gadgets",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425637,
+    "Name": "Adventures With Oslo: World of Water",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202594,
+    "Name": "Aesop's Fable: The Tortoise and the Hare",
+    "AlternateName": [
+      "The Tortoise And The Hare"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137696,
+    "Name": "AFL Finals Fever",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146962,
+    "Name": "Africa Trail",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149244,
+    "Name": "After Dark",
+    "AlternateName": [
+      "After Dark 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146963,
+    "Name": "Age of Sail",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147282,
+    "Name": "AI v2",
+    "AlternateName": [
+      "Alien Invaders"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 149246,
+    "Name": "Air Havoc Controller",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149247,
+    "Name": "Al Unser, Jr. Arcade Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154308,
+    "Name": "Aladdin Activity Center",
+    "AlternateName": [
+      "Activity Center: Aladdin"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150234,
+    "Name": "Alge-Blaster 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425669,
+    "Name": "Alice's Adventures in Wonderland",
+    "AlternateName": [
+      "Alice in Wonderland",
+      "Alicia en el País de las Maravillas"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150235,
+    "Name": "Alice: An Interactive Museum",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150236,
+    "Name": "Alien Arcade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150237,
+    "Name": "Alien Force",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 150238,
+    "Name": "Alien Tales",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150240,
+    "Name": "Aliens",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150239,
+    "Name": "AlienTic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150241,
+    "Name": "Allied General",
+    "AlternateName": [
+      "Panzer General II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455852,
+    "Name": "Alphabet Blocks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150242,
+    "Name": "AlphaBonk Farm",
+    "AlternateName": [
+      "The Gigglebone Gang: AlphaBonk Farm"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150243,
+    "Name": "Amanda Stories",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425665,
+    "Name": "Amazing Animals: Activity Center",
+    "AlternateName": [
+      "Amazing Animals: Activity Pack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150244,
+    "Name": "Amazing Mazez to Amaze",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150245,
+    "Name": "Amazon Skulls",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150984,
+    "Name": "American Civil War: From Sumter to Appomattox",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150985,
+    "Name": "Anastasia: Adventures with Pooka and Bartok!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151127,
+    "Name": "Animation Hangman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457438,
+    "Name": "Animorphs: The Yeerk Pool",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151120,
+    "Name": "AnnaTommy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132844,
+    "Name": "Anyone for Cards?",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425663,
+    "Name": "APBA presents: Baseball for Windows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146926,
+    "Name": "Aquaman: War of the Water Worlds",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146930,
+    "Name": "Arc of Doom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132852,
+    "Name": "Arcade America",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151128,
+    "Name": "Arcade Mania",
+    "AlternateName": [
+      "Corel Arcade Mania"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151129,
+    "Name": "Area D",
+    "AlternateName": [
+      "Area D (Danger Island)",
+      "Danger Island",
+      "Dinosaurs: Danger Island"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149492,
+    "Name": "Arthur's Birthday",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149491,
+    "Name": "Arthur's Reading Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151130,
+    "Name": "ArtRageous!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462754,
+    "Name": "As Aventuras de Puffy e Seus Amigos",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425654,
+    "Name": "Asstroids",
+    "AlternateName": [
+      "Ass Troids"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151131,
+    "Name": "Astronomica: The Quest for the Edge of the Universe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151132,
+    "Name": "Atmoids",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 146928,
+    "Name": "Atmosfear: The Third Dimension",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151133,
+    "Name": "Atomic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 151134,
+    "Name": "Atomic Chill",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151168,
+    "Name": "Avalon Casinos",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 425662,
+    "Name": "Aviation Adventure",
+    "AlternateName": [
+      "L'Aviation"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151171,
+    "Name": "AweSome Animated Monster Maker: Ultra Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 180497,
+    "Name": "Axium Adventures",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151461,
+    "Name": "Babes in Toyland",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151462,
+    "Name": "Babylon 5: Shadow Wars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151463,
+    "Name": "Backgammon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151466,
+    "Name": "Backpacker: The Lost Florence Gold Mine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151504,
+    "Name": "Backstreet Boys: Puzzles in Motion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142966,
+    "Name": "Backyard Baseball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 24894,
+    "Name": "Backyard Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151807,
+    "Name": "Bad Mojo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151518,
+    "Name": "Bad Toys",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151519,
+    "Name": "Bailey's Book House",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91140,
+    "Name": "Balance of Power: Geopolitics in the Nuclear Age",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14449,
+    "Name": "Ballance",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157977,
+    "Name": "Ballistic",
+    "AlternateName": [
+      "Windows Breakout"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151520,
+    "Name": "Bally",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 151521,
+    "Name": "Bang! Bang!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151522,
+    "Name": "Barbie and Her Magical House",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149494,
+    "Name": "Barbie Fashion Designer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150246,
+    "Name": "Barbie Storymaker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151524,
+    "Name": "Barkanoid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151527,
+    "Name": "Barry the Bear",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149493,
+    "Name": "Baseball's Greatest Hits",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151581,
+    "Name": "Batman: Partners in Peril",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151922,
+    "Name": "Battle Beast",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151583,
+    "Name": "Battle Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151584,
+    "Name": "Battle Chess: Enhanced CD ROM",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151585,
+    "Name": "Battle Hamster",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 151790,
+    "Name": "Battle Isle 2220: Shadow of the Emperor",
+    "AlternateName": [
+      "Battle Isle 3",
+      "Battle Isle 3: L'ombre de l'Empereur",
+      "Battle Isle 3: Schatten des Imperators",
+      "Battle Isle 3: Shadow of the Emperor"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472389,
+    "Name": "Battle Painters",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151791,
+    "Name": "Battle Sat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 467009,
+    "Name": "Battleground 2: Gettysburg",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151796,
+    "Name": "Battleground 3: Waterloo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151797,
+    "Name": "Battleground 4: Shiloh",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 467020,
+    "Name": "Battleground 5: Antietam",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151800,
+    "Name": "Battleground 6: Napoleon in Russia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151801,
+    "Name": "Battleground 7: Bull Run",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151802,
+    "Name": "Battleground 8: Prelude to Waterloo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151792,
+    "Name": "Battleground: Ardennes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151803,
+    "Name": "Battleship",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 151811,
+    "Name": "BattleStar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151805,
+    "Name": "Beat the House",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151812,
+    "Name": "Beauty and the Beast: Memorex Children's Series",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151814,
+    "Name": "Beetle Run",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 180498,
+    "Name": "BeeTris",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 151819,
+    "Name": "Bermuda Syndrome",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142407,
+    "Name": "Betrayal in Antara",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151855,
+    "Name": "Between Earth and the End of Time",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151862,
+    "Name": "Beyond Planet Earth",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151672,
+    "Name": "Beyond the Wall of Stars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151671,
+    "Name": "Beyond Time",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151863,
+    "Name": "Bicycle Casino: Blackjack, Poker, Baccarat, Roulette",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151864,
+    "Name": "Bicycle Pinochle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151866,
+    "Name": "Bicycle Poker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151867,
+    "Name": "Bicycle Solitaire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151868,
+    "Name": "Big Job",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14667,
+    "Name": "Big Thinkers! 1st Grade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420677,
+    "Name": "Black Rein",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152220,
+    "Name": "Blades of Exile",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142157,
+    "Name": "Blinky Bill and the Magician",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142158,
+    "Name": "Blinky Bill's Ghost Cave",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152221,
+    "Name": "Blitzer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152256,
+    "Name": "Blob Factory",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 152257,
+    "Name": "Block Breaker",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 151673,
+    "Name": "Blown Away",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 449287,
+    "Name": "Blue Eyes",
+    "AlternateName": [
+      "ブルーアイズ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151674,
+    "Name": "Blue Heat",
+    "AlternateName": [
+      "Blue Heat: The Case of the Cover Girl Murders"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152262,
+    "Name": "Blue Ice",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425676,
+    "Name": "Bobby's World: One Clump or Two?",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152263,
+    "Name": "BogOut",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152265,
+    "Name": "Bow & Arrow",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 152266,
+    "Name": "Brain Games For Windows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152267,
+    "Name": "Brainiacs: 3-D Baffle and Hex",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152268,
+    "Name": "BrainWave",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152278,
+    "Name": "BrainWave 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152269,
+    "Name": "Breakout 3000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151675,
+    "Name": "BreakThru!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152270,
+    "Name": "Brer Rabbit and the Wonderful Tar Baby",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152271,
+    "Name": "Brick Breaker II Turbo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152272,
+    "Name": "Brickbuster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146931,
+    "Name": "Bricks: the Ultimate Construction Toy!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152273,
+    "Name": "Bug Explorers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152274,
+    "Name": "Bug!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152275,
+    "Name": "Buichi Terasawa's Takeru: Letter of the Law",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152276,
+    "Name": "Burn:Cycle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152331,
+    "Name": "Candy Land Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152680,
+    "Name": "Capitali$t Pig",
+    "AlternateName": [
+      "Capitalist Pig"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152682,
+    "Name": "Capitol Hill",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425809,
+    "Name": "Captain Kangaroo: Life's First Lessons",
+    "AlternateName": [
+      "Captain Kangaroo: Life's First Lessons: Adventure #1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425679,
+    "Name": "Caribbean Stud Poker",
+    "AlternateName": [
+      "Casino Caribbean Stud Poker"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152686,
+    "Name": "Caribbean Treasure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142159,
+    "Name": "Carmen Sandiego Word Detective",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142160,
+    "Name": "Carmen Sandiego: Junior Detective Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447707,
+    "Name": "Cartopedia: The Ultimate World Reference Atlas",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152688,
+    "Name": "Casino De Luxe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152725,
+    "Name": "Casino Deluxe 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152726,
+    "Name": "Casino Master",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152727,
+    "Name": "Casper Brainy Book",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151676,
+    "Name": "Castle Explorer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 95663,
+    "Name": "Castle of the Winds II: Lifthransir's Bane",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19784,
+    "Name": "Castle of the Winds: A Question of Vengeance",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151744,
+    "Name": "CatFight: The Ultimate Female Fighting Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151745,
+    "Name": "Catz: Your Computer Petz",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152729,
+    "Name": "Chaos: A Fantasy Adventure Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152730,
+    "Name": "Checkers",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 485537,
+    "Name": "Chess",
+    "AlternateName": [
+      "WinChess"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147290,
+    "Name": "Chess Mates",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152731,
+    "Name": "Chess Net",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447704,
+    "Name": "Chinese Cooking for the Family",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152732,
+    "Name": "Chinese Solitaire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152734,
+    "Name": "Chip's Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152735,
+    "Name": "Chomp",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151748,
+    "Name": "Chop Suey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152736,
+    "Name": "Cinema Volta",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154231,
+    "Name": "Circus!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151749,
+    "Name": "ClockWerx",
+    "AlternateName": [
+      "Ultimate Spin Doctor"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152737,
+    "Name": "Clue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152989,
+    "Name": "Clueless: CD-ROM",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152990,
+    "Name": "Cogito",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152991,
+    "Name": "Combat Tanks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152992,
+    "Name": "Comet Busters!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152993,
+    "Name": "Comic Book Confidential",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152994,
+    "Name": "Comix Zone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151750,
+    "Name": "Congo: The Movie: Descent into Zinj",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151751,
+    "Name": "Connections",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439089,
+    "Name": "Cool Crafts",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152996,
+    "Name": "Corporate Pursuit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154233,
+    "Name": "Cosmology of Kyoto",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439098,
+    "Name": "Count Down",
+    "AlternateName": [
+      "Countdown"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464450,
+    "Name": "Counting On Frank: Magic Numbers Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152997,
+    "Name": "Country Vid Grid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152998,
+    "Name": "Cow V: The Great Egg Quest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135554,
+    "Name": "Crayola Art Studio",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152999,
+    "Name": "Crayola Magic Princess: Paper Doll Maker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458290,
+    "Name": "Crayon Shin Chan 1",
+    "AlternateName": [
+      "짱구는 못말려"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154234,
+    "Name": "Creative Mosaic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154235,
+    "Name": "Creatures",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153000,
+    "Name": "Cribbage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153037,
+    "Name": "Cribbage Master",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151752,
+    "Name": "Critical Path",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153038,
+    "Name": "Crosswords & More",
+    "AlternateName": [
+      "Crosswords & More for Windows"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153039,
+    "Name": "Crosswords & Word Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485535,
+    "Name": "Cruel",
+    "AlternateName": [
+      "Cruel Solitaire"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133055,
+    "Name": "Crusader: Adventure Out of Time",
+    "AlternateName": [
+      "Croisades : Conspiration au royaume d'Orient"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154236,
+    "Name": "Crystal Caliburn",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150247,
+    "Name": "Curious George Learns Phonics",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420190,
+    "Name": "Curious George Reads, Writes, & Spells for Grades 1 & 2",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 153042,
+    "Name": "CyberSpace Crossword",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 425810,
+    "Name": "Cyberstrip Blackjack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153043,
+    "Name": "Cyberstrip Poker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154237,
+    "Name": "D/Generation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151754,
+    "Name": "Dagger's Rage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153288,
+    "Name": "Daleks",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 425863,
+    "Name": "Dally Doo You Can Too! Animals",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153800,
+    "Name": "Dally Doo You Can Too! Numbers",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 420675,
+    "Name": "Dan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425710,
+    "Name": "Dandy Dinosaurs: A Max the Dragon Adventure",
+    "AlternateName": [
+      "Dandy Dinosaurs"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140225,
+    "Name": "Dare to Dream 2",
+    "AlternateName": [
+      "Dare to Dream Part Two: In Search of the Beast"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140226,
+    "Name": "Dare to Dream 3",
+    "AlternateName": [
+      "Dare to Dream Part Three: Christian's Lair"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140183,
+    "Name": "Dare to Dream Part One: In a Darkened Room",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20174,
+    "Name": "Dark Seed II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147480,
+    "Name": "Darryl F. Gates Police Quest: SWAT",
+    "AlternateName": [
+      "Politce Quest: SWAT"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 163164,
+    "Name": "Daryl F. Gates Police Quest: Open Season",
+    "AlternateName": [
+      "Police Quest 4",
+      "Police Quest IV: Open Season"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153291,
+    "Name": "Dazzeloids",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177255,
+    "Name": "De ZuivelFabriek",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154239,
+    "Name": "Deadlock: Planetary Conquest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153292,
+    "Name": "Deflektor PC",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 151764,
+    "Name": "Deja Vu I & II: The Casebooks of Ace Harding",
+    "AlternateName": [
+      "Déjà Vu I & II: The Casebooks of Ace Harding"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153293,
+    "Name": "Deluxe Scrabble for Windows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151756,
+    "Name": "Devo Presents: Adventures of the Smart Patrol",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151761,
+    "Name": "Diamonds 3D",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153417,
+    "Name": "Die phantastische Reise nach Terra-Gon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159122,
+    "Name": "Digby's Adventures",
+    "AlternateName": [
+      "Digby's Adventures: Tales of a 1-Pound Dog"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175611,
+    "Name": "Digitala Sandlådan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167763,
+    "Name": "Dilbert Screen Saver Collection",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153418,
+    "Name": "Dilbert: Not Just A Calendar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153440,
+    "Name": "Dino Slot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153441,
+    "Name": "Dinonauts: Adventures in Space",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143131,
+    "Name": "Dinosaur Safari",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439928,
+    "Name": "Dinosuar Hunter",
+    "AlternateName": [
+      "Eyewitness Virtual Reality: Dinosaur Hunter"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425698,
+    "Name": "Discover History and Wonders of the World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425699,
+    "Name": "Disney presents Ariel's Story Studio",
+    "AlternateName": [
+      "Disney La Petite Sirène",
+      "Disney La Petite Sirène: Fais ton Histoire!",
+      "Disney's Interaktive Abenteuer: Arielle Die Meerjungfrau",
+      "Disney's Story Studio: The Little Mermaid",
+      "La Sirenita: Aventura Interactiva"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167729,
+    "Name": "Disney's Animated Storybook: The Lion King",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425700,
+    "Name": "Disney's Animated Storybook: Toy Story",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425697,
+    "Name": "Disney's Animated Storybook: Winnie the Pooh and the Honey Tree",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153475,
+    "Name": "Disney's Hercules Animated Story Book",
+    "AlternateName": [
+      "Disney's Animated Storybook: Hercules"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154310,
+    "Name": "Disney's Hunchback of Notre Dame Animated Storybook",
+    "AlternateName": [
+      "Disney's Animated Storybook: The Hunchback of Notre Dame"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154311,
+    "Name": "Disney's Pocahontas Animated Storybook",
+    "AlternateName": [
+      "Disney's Animated Storybook: Pocahontas",
+      "Disney's Interaktives Filmbuch: Pocahontas",
+      "Disney's Libro Animato Interattivo: Pocahontas",
+      "Disney's Livre Animé Interactif: Pocahontas"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167731,
+    "Name": "Disney's The Hunchback of Notre Dame: Topsy Turvy Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154312,
+    "Name": "Disney's The Jungle Book",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167730,
+    "Name": "Disney's The Lion King Activity Center",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147951,
+    "Name": "Disney's Timon & Pumbaa's Jungle Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425763,
+    "Name": "Disney's Toy Story",
+    "AlternateName": [
+      "Toy Story"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425704,
+    "Name": "Disney's Toy Story Activity Center",
+    "AlternateName": [
+      "Disney Atelier de Jeux, Toy Story"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153514,
+    "Name": "Diva X: Ariana",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153515,
+    "Name": "Diversions Slots",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153522,
+    "Name": "Dodger",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 151762,
+    "Name": "Dogz: Your Computer Pet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167733,
+    "Name": "Dole: 5 A Day Adventures",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 180499,
+    "Name": "Dominate",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439099,
+    "Name": "Don Quixote: A Multimedia Storybook",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153524,
+    "Name": "Dopefish Forever!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 153525,
+    "Name": "Dopefish Lives!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 153526,
+    "Name": "Double Feature Solitaire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485533,
+    "Name": "Dr. Black Jack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153527,
+    "Name": "Dr. Ditto",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152661,
+    "Name": "Dr. Drago's Madcap Chase",
+    "AlternateName": [
+      "Die total verrückte Rallye"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439126,
+    "Name": "Dr. T's Sing-A-Long Kid's Classics",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153528,
+    "Name": "Dracula in London",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151763,
+    "Name": "Dracula's Secret",
+    "AlternateName": [
+      "Dracula: Le Mystere du Chateau",
+      "Drakulas Hemlighet",
+      "El Secreto de Dracula",
+      "Het Geheim van Dracula"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153529,
+    "Name": "Dragon in a Wagon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153530,
+    "Name": "Drain Storm",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 153531,
+    "Name": "Drivin' Route 66",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153532,
+    "Name": "Duck City",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167735,
+    "Name": "Dust: A Tale of the Wired West",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153534,
+    "Name": "Earth Invasion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167737,
+    "Name": "EarthSiege 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445908,
+    "Name": "Earthworm Jim: Special Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151771,
+    "Name": "Eastern Mind: The Lost Souls of Tong Nou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153535,
+    "Name": "Ecco the Dolphin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153559,
+    "Name": "Econ's Arena",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153560,
+    "Name": "Eek!Stravaganza: The EeX Files",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153542,
+    "Name": "Elroy Goes Bugzerk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153543,
+    "Name": "Elroy Hits the Pavement",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149495,
+    "Name": "Elroy's Costume Closet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153544,
+    "Name": "Emlith",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153545,
+    "Name": "EmPipe",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 97614,
+    "Name": "Endorfun",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 168005,
+    "Name": "Enemy Nations",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457026,
+    "Name": "Enigma: Rising Tide",
+    "AlternateName": [
+      "Enigma: Rising Tide Gold Edition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151772,
+    "Name": "Entombed",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154187,
+    "Name": "Escher Interactive: Exploring the Art of the Infinite",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154189,
+    "Name": "Evocation 2: The Dream",
+    "AlternateName": [
+      "Evocation 2: Il Sogno"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154190,
+    "Name": "Evocation: Beyond the Dream",
+    "AlternateName": [
+      "Evocation: Oltre il Sogno",
+      "Evocation: Zwischen Traum und Wirklichkeit"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154192,
+    "Name": "Exile II: Crystal Souls",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 30002,
+    "Name": "Exile III: Ruined World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154191,
+    "Name": "Exile: Escape from the Pit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155766,
+    "Name": "EXO Squad Interactive Moviebook",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440021,
+    "Name": "Exotic Japan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151773,
+    "Name": "Expect No Mercy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154193,
+    "Name": "Expert Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154194,
+    "Name": "Explorers of the New World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439976,
+    "Name": "Exploring Ancient Cities",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439916,
+    "Name": "Eyewitness Virtual Reality: Bird",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439920,
+    "Name": "Eyewitness Virtual Reality: Earth Quest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425703,
+    "Name": "F!Zone for Fury 3",
+    "AlternateName": [
+      "F!Zone for Fury³"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 154196,
+    "Name": "F-18: No Fly Zone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154199,
+    "Name": "Fast Action Paq",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154200,
+    "Name": "Fate of the Starlords",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154201,
+    "Name": "Felix the Cat's Cartoon Toolbox",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154202,
+    "Name": "Fields of Battle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154204,
+    "Name": "Fisher-Price Dream Doll House: Where Dreams Come To Life",
+    "AlternateName": [
+      "Fisher-Price Dream Doll House"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154205,
+    "Name": "Fisher-Price Great Adventures: Castle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154206,
+    "Name": "Fisher-Price Great Adventures: Pirate Ship",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203594,
+    "Name": "Fisher-Price: Learning in Toyland",
+    "AlternateName": [
+      "Fisher-Price: Au Pays des Jouets"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154203,
+    "Name": "Fisherman's Delight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154195,
+    "Name": "Fleet Defender Gold",
+    "AlternateName": [
+      "F-14 Fleet Defender Gold"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154207,
+    "Name": "Flight Commander 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154402,
+    "Name": "Flight Sim Toolkit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439096,
+    "Name": "Focus Essential Senior Word Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154404,
+    "Name": "Follow That Sleigh!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154405,
+    "Name": "Forever Growing Garden",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154407,
+    "Name": "Foul Play: Mystery at Awkward Manor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154409,
+    "Name": "Four Footed Friends",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154882,
+    "Name": "Four-Sight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 123453,
+    "Name": "Fox Hunt",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151779,
+    "Name": "Frankenstein: Through the Eyes of the Monster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138562,
+    "Name": "Franklin's Activity Center",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425784,
+    "Name": "Freddi Fish 2: The Case of the Haunted Schoolhouse",
+    "AlternateName": [
+      "Freddi Fish: El caso de la Escuela embrujada",
+      "Freddi Fish: Il caso della scuola infestata",
+      "Fritzi Fisch 2 und das Flossengespenst",
+      "Het mysterie van de spoken op school",
+      "Marine Malice 2 - Le Mystère de l'école Hantée",
+      "Rybka Freddi - Delo o Shkolnom Prizrake"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425740,
+    "Name": "Freddi Fish 3: The Case of the Stolen Conch Shell",
+    "AlternateName": [
+      "De zaak van de gestolen Trompetschelp",
+      "Marine Malice 3: le Mystère du Coquillage Volé",
+      "Rybka Freddi - Delo o Pohischennoj Rakovine"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425832,
+    "Name": "Freddi Fish and Luther's Maze Madness",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425732,
+    "Name": "Freddi Fish and Luther's Water Worries",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425733,
+    "Name": "Freddi Fish and the Case of the Missing Kelp Seeds",
+    "AlternateName": [
+      "Freddi Fisk och fallet med de försvunna sjögräsfröna",
+      "Freddi Fisk og de forvunne sjøgressfrøene",
+      "Fritzi Fisch und der verschwundene Schatz",
+      "Het verhaal van de Verdwenen Zeewierzaadjes",
+      "Marine Malice et Le Mystère Des Graines d'Algues",
+      "Rybka Freddi - Delo o Morskoj Kapuste"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154883,
+    "Name": "Freddy Pharkas: Frontier Pharmacist",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 206985,
+    "Name": "Free Willy Activity Center",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485545,
+    "Name": "FreeCell",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154884,
+    "Name": "FreeCell Plus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 467029,
+    "Name": "Front Page Sports: Baseball Pro '96 Season",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425735,
+    "Name": "Front Page Sports: Trophy Bass 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425806,
+    "Name": "Front Page Sports: Trophy Bass 2: Northern Lakes",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 425827,
+    "Name": "Front Page Sports: Trophy Rivers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154890,
+    "Name": "Fructus",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 154891,
+    "Name": "Fruit-Picker",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 485532,
+    "Name": "Fuji Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425771,
+    "Name": "Full Tilt! 2 Pinball",
+    "AlternateName": [
+      "Pinball 97"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425739,
+    "Name": "Full Tilt! Pinball",
+    "AlternateName": [
+      "Pinball 95"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154906,
+    "Name": "Fun Pack 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154912,
+    "Name": "FunPack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151780,
+    "Name": "Fury 3",
+    "AlternateName": [
+      "Fury³"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155113,
+    "Name": "G-Netix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199568,
+    "Name": "Gabriel Knight: Sins of the Fathers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151781,
+    "Name": "Gadget: Invention, Travel & Adventure",
+    "AlternateName": [
+      "Gadget: Past as Future"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151782,
+    "Name": "Gahan Wilson's The Ultimate Haunted House",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425775,
+    "Name": "GayBlade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154958,
+    "Name": "Gazillionaire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154428,
+    "Name": "Gazillionaire Deluxe ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154426,
+    "Name": "Gearheads",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155102,
+    "Name": "Gecko Shuffle",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 155075,
+    "Name": "GemStorm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155104,
+    "Name": "GeoSafari: Animals",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155103,
+    "Name": "GeoSafari: Geography, History, & Science",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425760,
+    "Name": "Get Ready for School, Charlie Brown!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155105,
+    "Name": "Get the Girl!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 155107,
+    "Name": "Gettysburg: Multimedia Battle Simulation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154429,
+    "Name": "Ghostly Desires",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151815,
+    "Name": "Ghosts",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 98446,
+    "Name": "Glider 4.0",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485540,
+    "Name": "Go Figure!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485543,
+    "Name": "Golf",
+    "AlternateName": [
+      "Golf Solitaire"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155115,
+    "Name": "Golf Pro 2000 Downunder",
+    "AlternateName": [
+      "Golf-Pro 2000",
+      "Golf Pro 3D"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151816,
+    "Name": "Gord@k",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151817,
+    "Name": "Grackon's Curse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155141,
+    "Name": "Grand Prix Manager",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 438395,
+    "Name": "Grand Prix Manager 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 438418,
+    "Name": "Grant-Lee-Sherman: Civil War 2: Generals",
+    "AlternateName": [
+      "Grant, Lee, Sherman: Civil War Generals 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425758,
+    "Name": "Great Adventures by Fisher-Price: Wild Western Town",
+    "AlternateName": [
+      "Fisher-Price Great Adventures: Wild Western Town",
+      "Les Grandes Aventures de Fisher-Price: La Ville des Cow-boys"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155076,
+    "Name": "Great Myths & Legends Volume 1: Monsters & Mythical Creatures",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155149,
+    "Name": "Green Thumb Cards",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155198,
+    "Name": "Greg Norman Ultimate Challenge Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151818,
+    "Name": "Grossology",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155200,
+    "Name": "Gulliver's Voyage To Lilliput",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155201,
+    "Name": "Gus And The Cyberbuds: Sing, Play, and Paint A Long",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155202,
+    "Name": "Gus and the Cyberbuds: Stellar Game Cellar!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155372,
+    "Name": "Gus and the Cyberbuds: Write On!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155373,
+    "Name": "Gus Goes to Cyberopolis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155374,
+    "Name": "Gus Goes to Cyberstone Park",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 139183,
+    "Name": "Gus Goes to Cybertown",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155378,
+    "Name": "Gus Goes to the Kooky Carnival: In Search of Rant",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155488,
+    "Name": "Hanna-Barbera Cartoon Carnival",
+    "AlternateName": [
+      "Hanna-Barbera's Cartoon Carnival"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146110,
+    "Name": "Hard Evidence: The Marilyn Monroe Files",
+    "AlternateName": [
+      "Hard Evidence: Die Akte Marilyn Monroe"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155489,
+    "Name": "Harpoon Classic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155490,
+    "Name": "Harpoon Classic '97",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155614,
+    "Name": "Hawaii High: The Mystery of the Tiki",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155615,
+    "Name": "Head Coach: NFL Math",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155617,
+    "Name": "Head Coach: NFL Reading",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155618,
+    "Name": "Hearts for Windows",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 154537,
+    "Name": "Hell Cab",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155619,
+    "Name": "Hello Kitty: Big Fun Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155620,
+    "Name": "Hero Defiant",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155621,
+    "Name": "Hero's Adventure: Save the Princess",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 155622,
+    "Name": "High Command",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155623,
+    "Name": "History of the World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154538,
+    "Name": "Hodj 'n' Podj ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154539,
+    "Name": "Holiday Island",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155077,
+    "Name": "Hollywood",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155078,
+    "Name": "Hollywood Mogul",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155625,
+    "Name": "Hooves of Thunder!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153032,
+    "Name": "Hop-Skip Jump-A-Roo Zoo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155626,
+    "Name": "How the Leopard Got His Spots",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155079,
+    "Name": "How To Be Perfect",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155080,
+    "Name": "How Would You Survive",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155628,
+    "Name": "Hoyle Battling Ships and War",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155629,
+    "Name": "Hoyle Bridge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155630,
+    "Name": "Hoyle Children's Collection",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 194718,
+    "Name": "Hoyle Classic Card Games (1993)",
+    "AlternateName": [
+      "Hoyle Classic Card Games"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155639,
+    "Name": "Hoyle Classic Card Games (1997)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155633,
+    "Name": "Hoyle Classic Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155634,
+    "Name": "Hoyle Poker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150669,
+    "Name": "Hoyle Solitaire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151679,
+    "Name": "Hunchback of Notre Dame",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 154541,
+    "Name": "Huygen's Disclosure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155636,
+    "Name": "Hyperoid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 438428,
+    "Name": "I Can Be an Animal Doctor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154543,
+    "Name": "Ice & Fire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154545,
+    "Name": "Icebreaker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155747,
+    "Name": "ID4 Mission Disk 01: Alien Supreme Commander",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 155750,
+    "Name": "ID4 Mission Disk 02: Alien Science Officer",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 155751,
+    "Name": "ID4 Mission Disk 03: Alien Warrior",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155752,
+    "Name": "ID4 Mission Disk 04: Alien Navigator",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155753,
+    "Name": "ID4 Mission Disk 05: Captain Steve Hiller",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155754,
+    "Name": "ID4 Mission Disk 06: Technical Expert David Levinson",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155755,
+    "Name": "ID4 Mission Disk 07: President Whitmore",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155756,
+    "Name": "ID4 Mission Disk 08: Alien Attack Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155757,
+    "Name": "ID4 Mission Disk 09: FA-18 Fighter Jet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155748,
+    "Name": "ID4 Mission Disk 10: Alien Bomber",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155749,
+    "Name": "ID4 Mission Disk 11: Area 51",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154549,
+    "Name": "In Grandma's Attic",
+    "AlternateName": [
+      "Brincando no Sótao da Vovó",
+      "El Desvan de la Abuela",
+      "Le Grenier de Grand-Mère",
+      "Omas geheimnisvoller Speicher"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152249,
+    "Name": "In Search of the Lost Words",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 154550,
+    "Name": "In the 1st Degree",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154555,
+    "Name": "Indiana Jones and his Desktop Adventures",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155759,
+    "Name": "Infinite Patience",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155760,
+    "Name": "Infinity City",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155762,
+    "Name": "Interactive History of Frankenstein",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138404,
+    "Name": "Interactive Math Journey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154557,
+    "Name": "Invention Studio",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154559,
+    "Name": "Iron Helix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155763,
+    "Name": "Isaac Asimov's: The Ultimate Robot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154560,
+    "Name": "Isis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155764,
+    "Name": "Island Casino",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155765,
+    "Name": "It's a Funny Old Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155838,
+    "Name": "Jack's Attic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155839,
+    "Name": "Jan Pienkowski: Haunted House",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155840,
+    "Name": "Jeopardy! TV & Movie Pack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155841,
+    "Name": "Jewel Master",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 155842,
+    "Name": "Jewel Thief",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154749,
+    "Name": "Jewels II: The Ultimate Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154748,
+    "Name": "Jewels of the Oracle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155843,
+    "Name": "JezzBall",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485542,
+    "Name": "JigSawed",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155844,
+    "Name": "Jixxa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137310,
+    "Name": "Johnny Castaway",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154750,
+    "Name": "Johnny Mnemonic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156007,
+    "Name": "Jones in the Fast Lane: CD-ROM",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155136,
+    "Name": "Jonny Quest: The Real Adventures: Cover-Up at Roswell",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154751,
+    "Name": "Journey to the Centre of the Earth",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156003,
+    "Name": "Juilliard Music Adventure",
+    "AlternateName": [
+      "Al Rescate de la Música"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155137,
+    "Name": "Jumanji",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154753,
+    "Name": "Jump Raven",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156004,
+    "Name": "Jump: The David Bowie Interactive CD-ROM",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151303,
+    "Name": "JumpStart 1st Grade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203653,
+    "Name": "JumpStart 2nd Grade",
+    "AlternateName": [
+      "Jump Ahead Year 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203595,
+    "Name": "JumpStart Adventures 3rd Grade: Mystery Mountain",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203596,
+    "Name": "JumpStart Adventures: 4th Grade: Haunted Island",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203597,
+    "Name": "JumpStart Adventures: 5th Grade: Jo Hammet, Kid Detective",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203598,
+    "Name": "JumpStart Baby",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203601,
+    "Name": "JumpStart Kindergarten Reading",
+    "AlternateName": [
+      "Jump Ahead Starting Reading",
+      "JumpStart Reading for Kindergartners"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203599,
+    "Name": "JumpStart Pre-K",
+    "AlternateName": [
+      "Jump Ahead Nursery"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156430,
+    "Name": "JumpStart Preschool Year 2: Trucks N Things",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203600,
+    "Name": "JumpStart Toddlers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154754,
+    "Name": "Jungle Book",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156433,
+    "Name": "Jurassic Art",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154755,
+    "Name": "Karma: Curse of the 12 Caves",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156457,
+    "Name": "Keroppi Day Hopper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439097,
+    "Name": "Kewala's Typing Adventure",
+    "AlternateName": [
+      "Guaranteed Success with Typing for Students"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156458,
+    "Name": "Kid Riffs",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156459,
+    "Name": "Kid Vid Grid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156460,
+    "Name": "Kid's Pumpkin Puzzles",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 425701,
+    "Name": "Kid's Typing",
+    "AlternateName": [
+      "Dream Team: Kid's Typing"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149219,
+    "Name": "Kids Can Read! Aesop's Fables",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470858,
+    "Name": "Kids Phonics",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156461,
+    "Name": "KidWorks 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156462,
+    "Name": "King's Quest V",
+    "AlternateName": [
+      "King's Quest V: Absence Makes the Heart Go Yonder!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156465,
+    "Name": "King's Quest VI: Heir Today, Gone Tomorrow",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147491,
+    "Name": "King's Quest VII: The Princeless Bride",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439090,
+    "Name": "Kiyeko and the Lost Night",
+    "AlternateName": [
+      "Kiyeko e i Ladri della Notte",
+      "Kiyeko en de Dieven van de Nacht",
+      "Kiyeko et Les Voleurs de Nuit",
+      "Kiyeko un die Diebe der Nacht",
+      "Kiyeko y los Ladrones de la Noche"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154756,
+    "Name": "Klik & Play",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485531,
+    "Name": "Klotski",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154757,
+    "Name": "Koala Lumpur: Journey to the Edge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439113,
+    "Name": "Kye",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447659,
+    "Name": "Kyle and Tyler's Reindeer Mazes",
+    "AlternateName": [
+      "Reindeer Mazes"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 196862,
+    "Name": "Kyodai Mahjongg",
+    "AlternateName": [
+      "Kyodai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154759,
+    "Name": "L'affaire Morlov",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154821,
+    "Name": "L-Zone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154823,
+    "Name": "Labyrinth of Crete",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 220507,
+    "Name": "Lander",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439903,
+    "Name": "Las Vegas Super Casino",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439867,
+    "Name": "Laserstrike",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439868,
+    "Name": "Lassie",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439884,
+    "Name": "Last Chance to See",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 200771,
+    "Name": "Legions",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 32615,
+    "Name": "Leisure Suit Larry 6: Shape Up or Slip Out!",
+    "AlternateName": [
+      " Leisure Suit Larry 6 (Hi-Res)",
+      "Leisure Suit Larry 6 SVGA"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439107,
+    "Name": "Leisure Suit Larry: Love for Sail!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425642,
+    "Name": "Lemmings for Windows",
+    "AlternateName": [
+      "Lemmings"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164491,
+    "Name": "Lenny's Music Toons",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 150088,
+    "Name": "Les Guignols De L'Info...Le Jeu !",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150089,
+    "Name": "Les Guignols de l'Info: Le Cauchemar de PPD",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154826,
+    "Name": "Let's Explore The Airport",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154827,
+    "Name": "Let's Explore The Farm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154830,
+    "Name": "Let's Explore the Jungle with Buzzy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439897,
+    "Name": "Let's Talk About Me",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439877,
+    "Name": "Life with Louie: Lake Winnibigoshish",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485526,
+    "Name": "LifeGenesis",
+    "AlternateName": [
+      "Life Genesis"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 11926,
+    "Name": "Lighthouse: The Dark Being",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154834,
+    "Name": "Lights Out 3D",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 438424,
+    "Name": "Lil' Howie's Fun House: The Great Word Adventure 1",
+    "AlternateName": [
+      "Die Abenteuerwelt Der Wörter",
+      "Great Word Adventure 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439900,
+    "Name": "Literati",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151125,
+    "Name": "Live Action Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 32819,
+    "Name": "Living Books: Harry and the Haunted House",
+    "AlternateName": [
+      "Harry and the Haunted House"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156434,
+    "Name": "Living Books: Just Grandma and Me",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202595,
+    "Name": "Living Books: Little Monster At School",
+    "AlternateName": [
+      "Little Monster At School"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202591,
+    "Name": "Living Books: Ruff's Bone",
+    "AlternateName": [
+      "Ruff's Bone"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202592,
+    "Name": "Living Books: Sheila Rae, the Brave",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151108,
+    "Name": "Living Puzzles: Triazzle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91544,
+    "Name": "Lode Runner: The Legend Returns",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155059,
+    "Name": "Logical Journey of the Zoombinis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155138,
+    "Name": "Loony Labyrinth",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14144,
+    "Name": "Lost Secret of the Rainforest",
+    "AlternateName": [
+      "EcoQuest II: El Secreto Perdido de la Selva Amazónica",
+      "EcoQuest II: Lost Secret of the Rainforest"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155139,
+    "Name": "Louis Cat Orze: The Mystery of the Queen's Necklace",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439879,
+    "Name": "Lucas's Problem",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439922,
+    "Name": "Lunacy for Windows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155140,
+    "Name": "Lunicus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 215180,
+    "Name": "Löwenzahn 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159518,
+    "Name": "Maabus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447695,
+    "Name": "Macbeth",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439921,
+    "Name": "MacBlaster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203592,
+    "Name": "Madeline and the Magnificent Puppet Show",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190508,
+    "Name": "Madeline Thinking Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203593,
+    "Name": "Madeline's Rainy Day Activities",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 203628,
+    "Name": "Madeline: European Adventures",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 439934,
+    "Name": "Magic Fairy Tales: Barbie as Rapunzel",
+    "AlternateName": [
+      "Contes de Fées Magique: Barbie Princesse",
+      "Cuentos Mágicos: Barbie Rapunzel"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425670,
+    "Name": "Magic Tales: Baba Yaga and the Magic Geese",
+    "AlternateName": [
+      "Los Cuentos del Abuelo Ratón: Babá Yagá y los Gansos Mágicos",
+      "Papy Souris Présente: Baba Yaga et les Oies Magiques"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155758,
+    "Name": "Magic Tales: Imo & the King",
+    "AlternateName": [
+      "Imo & the King",
+      "Les Contes Magiques: Imo et Le Roi",
+      "Los Cuentos del Abuelo Ratón: Imo y el Rey",
+      "Magic Tales: Stories that Magically Come to Life: Grandpa Mouse Presents: Imo & the King: An African Folk Tale"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439888,
+    "Name": "Magic Tales: Liam Finds a Story",
+    "AlternateName": [
+      "Los Cuentos del Abuelo Ratón: Liam y el Cuento Nunca Contado"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447642,
+    "Name": "Magic Tales: Sleeping Cub's Test of Courage",
+    "AlternateName": [
+      "Los Cuentos del Abuelo Ratón: Osezno Perezoso demuestra su valor"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439872,
+    "Name": "Magic Tales: The Little Samurai",
+    "AlternateName": [
+      "Los Cuentos del Abuelo Ratón: El Pequeño Samurai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440472,
+    "Name": "Magic Tales: The Princess and the Crab",
+    "AlternateName": [
+      "Los Cuentos del Abuelo Ratón: La Princesa y el Cangrejo Encantado",
+      "The Princess and the Crab"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447702,
+    "Name": "Magic Theatre",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447720,
+    "Name": "Magic Theatre: Haunted House",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439930,
+    "Name": "MagnaFlux Runner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 207279,
+    "Name": "Magnetic Planet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159521,
+    "Name": "Majestic Part 1: Alien Encounter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151658,
+    "Name": "Maniac Sports",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159525,
+    "Name": "Marble Drop",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159623,
+    "Name": "Mario Teaches Typing 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439986,
+    "Name": "Marty and the Trouble with Cheese",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439927,
+    "Name": "Masque Blackjack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439917,
+    "Name": "Masque ChessNet 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439944,
+    "Name": "Masque Solitaire Antics",
+    "AlternateName": [
+      "Réussites"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439936,
+    "Name": "Masque Video Poker",
+    "AlternateName": [
+      "Masque Casino Video Poker"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151804,
+    "Name": "Mastermind",
+    "AlternateName": [
+      "BBC Mastermind"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159624,
+    "Name": "Masterpiece Mansion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439958,
+    "Name": "Math Blaster 2",
+    "AlternateName": [
+      "Mates Blaster 2: El Secreto de la Ciudad Perdida",
+      "Math Blaster 2: Secret of the Lost City",
+      "Math Blaster: Episode 2: Secret of the Lost City",
+      "Mathe Blaster II: Das Geheimnis der verlassenen Stadt",
+      "Matteraketen: Den försvunna staden"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164392,
+    "Name": "Math Blaster Episode 1: In Search of Spot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164465,
+    "Name": "Math Blaster Mystery: The Great Brain Robbery",
+    "AlternateName": [
+      "Mattemysteriet: Jakten på den försvunna hjärnan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166657,
+    "Name": "Math Grade 3: The Mission Masters: Defeat Dirty D!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159625,
+    "Name": "Math Heads",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447710,
+    "Name": "Math Master",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151669,
+    "Name": "Math Munchers Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138405,
+    "Name": "Math Rabbit Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159626,
+    "Name": "Maui Mallard in Cold Shadow",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439925,
+    "Name": "Maven",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439926,
+    "Name": "Mavis Beacon Teaches Typing! for Kids",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167605,
+    "Name": "Max and Marie Go Shopping",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167619,
+    "Name": "Maxwell's Maniac",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159634,
+    "Name": "MayaQuest Trail ",
+    "AlternateName": [
+      "MayaQuest: The Mystery Trail"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439932,
+    "Name": "Mazemaker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159637,
+    "Name": "McKenzie & Co.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447491,
+    "Name": "Mein Freund der Hase",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151661,
+    "Name": "Merlin's Apprentice",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159650,
+    "Name": "Metal Marines Master Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439924,
+    "Name": "Meteor Mash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166764,
+    "Name": "MetroGnomes' Music",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 143917,
+    "Name": "Michael Ninn's Latex: The Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179060,
+    "Name": "MicroProse Entertainment Pack Vol #1: Dr Floyd's Desktop Toys",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440175,
+    "Name": "Microsoft Ancient Lands",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 116690,
+    "Name": "Microsoft Arcade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203647,
+    "Name": "Microsoft Art Gallery",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440149,
+    "Name": "Microsoft BOB",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447706,
+    "Name": "Microsoft Bookshelf '95",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447813,
+    "Name": "Microsoft Cinemania '94",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447822,
+    "Name": "Microsoft Cinemania '95",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151919,
+    "Name": "Microsoft Complete Baseball: 1994 Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151920,
+    "Name": "Microsoft Complete Interactive Guide to Baseball: 1995 Edition",
+    "AlternateName": [
+      "Microsoft Complete Baseball: 1995 Edition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151921,
+    "Name": "Microsoft Complete NBA Basketball Guide '94-'95",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440022,
+    "Name": "Microsoft Dangerous Creatures",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179379,
+    "Name": "Microsoft Dinosaurs",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440146,
+    "Name": "Microsoft Dogs",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 123078,
+    "Name": "Microsoft Entertainment Pack 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 123193,
+    "Name": "Microsoft Entertainment Pack 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 17542,
+    "Name": "Microsoft Entertainment Pack 4",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125834,
+    "Name": "Microsoft Entertainment Pack for Windows",
+    "AlternateName": [
+      "Microsoft Entertainment Pack 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149620,
+    "Name": "Microsoft Explorapedia: The World of Nature",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447678,
+    "Name": "Microsoft Explorapedia: The World of People",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179368,
+    "Name": "Microsoft Golf 2.0",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439977,
+    "Name": "Microsoft Golf: Multimedia Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476708,
+    "Name": "Microsoft Hearts",
+    "AlternateName": [
+      "Hearts"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447708,
+    "Name": "Microsoft Multimedia Mozart",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447683,
+    "Name": "Microsoft Multimedia Schubert",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440150,
+    "Name": "Microsoft Musical Instruments",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440005,
+    "Name": "Microsoft Oceans",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439933,
+    "Name": "Microsoft Solitaire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440043,
+    "Name": "Microsoft World of Flight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440017,
+    "Name": "Midnight Stranger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440042,
+    "Name": "Mike Mulligan and His Steam Shovel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440074,
+    "Name": "Mile Bones",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440050,
+    "Name": "Millennium Auction",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440011,
+    "Name": "Millie Meter's Nutrition Adventure",
+    "AlternateName": [
+      "Millie Metre and Her Adventures in the Giant's Belly"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440039,
+    "Name": "Millie's Math House",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159651,
+    "Name": "Milo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199569,
+    "Name": "Mind Games Entertainment Pack for Windows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159692,
+    "Name": "Mind Grind",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440008,
+    "Name": "Mind of a Killer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440045,
+    "Name": "Mines",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440031,
+    "Name": "Minesweeper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159693,
+    "Name": "Mirage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 180252,
+    "Name": "Missile Attack!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 159708,
+    "Name": "Mission 9",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 180387,
+    "Name": "Mission to McDonaldland",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 440012,
+    "Name": "Mission: Caduceus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159709,
+    "Name": "Mixed-Up Mother Goose Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159716,
+    "Name": "Monopoly",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440055,
+    "Name": "Monopoly Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440033,
+    "Name": "Monster in the Park",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159710,
+    "Name": "Monty Python & the Quest for the Holy Grail",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159713,
+    "Name": "Monty Python's Complete Waste of Time",
+    "AlternateName": [
+      "Monty Python's Reine Zeitverschwendung"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425638,
+    "Name": "Mordor: The Depths of Dejenol",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159711,
+    "Name": "MorphMan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440035,
+    "Name": "Mortuum",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440015,
+    "Name": "Moving Puzzle: Action Flights",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440053,
+    "Name": "Moving Puzzle: Cats",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440038,
+    "Name": "Moving Puzzle: Fun Sports",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440056,
+    "Name": "Moving Puzzle: Jungle World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440007,
+    "Name": "Moving Puzzle: Motor Sports",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440000,
+    "Name": "Moving Puzzle: Nature Events",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440018,
+    "Name": "Moving Puzzle: Sea World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440027,
+    "Name": "Moving Puzzle: Wild Life",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440014,
+    "Name": "Mr. Drumstix' Music Studio",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485544,
+    "Name": "Mr. Matt",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 440023,
+    "Name": "Mr. Potato Head Activity Pack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440010,
+    "Name": "Mr. Potato Head Saves Veggie Valley",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440049,
+    "Name": "Mr. Wonder's Greatest Toyshop on Earth: Science Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440047,
+    "Name": "Ms. Chomp",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159715,
+    "Name": "Ms. Metaverse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199572,
+    "Name": "Multimedia Celebrity Poker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440075,
+    "Name": "Multimedia Dinosaurs",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440006,
+    "Name": "Multimedia IQ Test",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165756,
+    "Name": "Mummy: Tomb of the Pharaoh",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440026,
+    "Name": "Mungo: The Only Pirate Left",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164394,
+    "Name": "Muppet Treasure Island",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440029,
+    "Name": "Murder, She Wrote: Mystery Jigsaw Puzzles",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164397,
+    "Name": "Museum of Anything Goes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164398,
+    "Name": "Music Chase 1: The Music in Me",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137308,
+    "Name": "Myst",
+    "AlternateName": [
+      "Myst"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164399,
+    "Name": "Mysterious Island: A Race Against Time and Hot Lava!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164401,
+    "Name": "Mythology",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440072,
+    "Name": "Nanotank",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144548,
+    "Name": "National Lampoon's Blind Date",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155771,
+    "Name": "Nautical Number Hunt",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 440051,
+    "Name": "NCC-1701",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440062,
+    "Name": "Neko",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440058,
+    "Name": "Nelda Nockbladder's Anatomy Lesson",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440065,
+    "Name": "NeuroDancer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440063,
+    "Name": "Night Before Christmas",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456159,
+    "Name": "Night Light",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164407,
+    "Name": "Nile: Passage to Egypt",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440030,
+    "Name": "Nine Worlds",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440016,
+    "Name": "Nisus Missile Master",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 30020,
+    "Name": "Nitemare-3D",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151680,
+    "Name": "Noddy: The Magic of Toytown on a CD-ROM",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 199573,
+    "Name": "Noir: A Shadowy Thriller",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440025,
+    "Name": "Noisy Video Poker and Blackjack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440032,
+    "Name": "Noughts and Crosses",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440019,
+    "Name": "NumberMaze Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151219,
+    "Name": "Oddballz: Your Wacky Computer Petz",
+    "AlternateName": [
+      "Oddballz"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147904,
+    "Name": "Odell Down Under",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 440155,
+    "Name": "Off the Tracks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440147,
+    "Name": "Office Darts 301",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 150874,
+    "Name": "One Armed Bandit",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 440159,
+    "Name": "One Small Square: Backyard",
+    "AlternateName": [
+      "One Small Square"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 440198,
+    "Name": "OOG: The Object Orientation Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201414,
+    "Name": "Opening Night",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440200,
+    "Name": "Opera Fatal",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440144,
+    "Name": "Operation Neptune",
+    "AlternateName": [
+      "Operação Netuno",
+      "Operación Neptuno"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440165,
+    "Name": "Operation Odin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164408,
+    "Name": "Operation: Eco-Nightmare",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199574,
+    "Name": "Operation: Inner Space",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 34989,
+    "Name": "Oregon Trail II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179369,
+    "Name": "Oregon Trail II: 25th Anniversary Limited Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156989,
+    "Name": "Oscar the Balloonist and the Secrets of the Forest",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 440166,
+    "Name": "Oscar the Balloonist Discovers the Farm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440151,
+    "Name": "Oscar the Balloonist Dives into the Lake",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440160,
+    "Name": "Oscar the Balloonist Drops into the Countryside",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440161,
+    "Name": "Oscar the Balloonist Flies into the Mountains",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199575,
+    "Name": "Out of This World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20576,
+    "Name": "Outpost",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440164,
+    "Name": "Outpost 69: Lust in Space",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 199576,
+    "Name": "Over the Reich",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 145254,
+    "Name": "P.A.W.S.: Personal Automated Wagging System",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199577,
+    "Name": "P.T.O.: Pacific Theater of Operations II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440490,
+    "Name": "Pajama Sam 2: Thunder and Lightning aren't so Frightening",
+    "AlternateName": [
+      "Pajama Sam 2: Doe niet onder voor Bliksem en Donder",
+      "Pyjama Sam 2: Donner Und Blitz Machen Mir Nix",
+      "Pyjama Sam 2: Héros Méteo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440467,
+    "Name": "Pajama Sam's Lost & Found",
+    "AlternateName": [
+      "Pajama Sam: Verloren voorwerpen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440458,
+    "Name": "Pajama Sam's Sock Works",
+    "AlternateName": [
+      "Pajama Sam's SockWorks"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169639,
+    "Name": "Pajama Sam: No Need to Hide When It's Dark Outside",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482684,
+    "Name": "Pampuch",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164411,
+    "Name": "Panic in the Park",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164412,
+    "Name": "Paparazzi! Tales of Tinseltown",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440460,
+    "Name": "Paperopolis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 197931,
+    "Name": "Paulie Python",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440485,
+    "Name": "PBA Bowling",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485529,
+    "Name": "Pegged",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199578,
+    "Name": "Pepper's Adventures in Time",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150248,
+    "Name": "Perfect Partner Bridge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 139786,
+    "Name": "Peter and the Wolf",
+    "AlternateName": [
+      "Chuck Jones' Peter and the Wolf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440463,
+    "Name": "Peter's Alphabet Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440486,
+    "Name": "Peter's Colors Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440488,
+    "Name": "Peter's Magic Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147377,
+    "Name": "Phantasmagoria",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440496,
+    "Name": "Pharoah's Curse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 275404,
+    "Name": "Pia Carrot e Youkoso!! 2",
+    "AlternateName": [
+      "Pia 캐롯에 어서 오세요!! 2",
+      "Pia♥キャロットへようこそ!!2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164456,
+    "Name": "Pilgrim: Faith as a Weapon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164457,
+    "Name": "Pinball Builder: A Construction Kit for Windows",
+    "AlternateName": [
+      "Pinball Builder",
+      "Pinball Construction Kit"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128028,
+    "Name": "Pinball for Windows",
+    "AlternateName": [
+      "Dynamix Pinball",
+      "Take a Break! Pinball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440489,
+    "Name": "Pipe Dream",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440487,
+    "Name": "Pipe Dream (1991)",
+    "AlternateName": [
+      "Pipe Mania!!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440466,
+    "Name": "Pippi",
+    "AlternateName": [
+      "Fifi",
+      "Peppi Pitkätossu",
+      "Pippi Calzaslargas",
+      "Pippi Calzelunghe",
+      "Pippi LangKous",
+      "Pippi Långstrump",
+      "Pippi Langstrumpf",
+      "Pippi Longstocking"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164460,
+    "Name": "Pirates! Gold",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164461,
+    "Name": "Pirates: Captain's Quest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440492,
+    "Name": "Pixie Dust",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440454,
+    "Name": "Planetary Taxi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440494,
+    "Name": "Play To Win Casino",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440461,
+    "Name": "Play-Doh Creations",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150873,
+    "Name": "Playskool Puzzles",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440462,
+    "Name": "Playtoons: Vol 1-4",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164462,
+    "Name": "Plot of the Cyberheads",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199534,
+    "Name": "Plumbers Don't Wear Ties",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164463,
+    "Name": "Pool Champion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151302,
+    "Name": "Power Politics",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164464,
+    "Name": "Power Rangers Zeo Versus The Machine Empire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447657,
+    "Name": "Power: The Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216874,
+    "Name": "Powerhouse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440464,
+    "Name": "Prairie Dog Hunt 2: Judgement Day",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440465,
+    "Name": "Prairie Dog Hunt for Windows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440455,
+    "Name": "Prairie Dog Hunt Pro",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440456,
+    "Name": "Prairie Dog Hunt Pro '97",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440457,
+    "Name": "Prehistoric Animals",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164466,
+    "Name": "Prince Interactive",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164413,
+    "Name": "Private Eye",
+    "AlternateName": [
+      "Philip Marlowe Private Eye"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440474,
+    "Name": "Professor Iris' Fun Field Trip: Animal Safari",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440459,
+    "Name": "Professor Iris' Fun Field Trip: Seaside Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 200589,
+    "Name": "Profitania",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440476,
+    "Name": "Profitania Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440477,
+    "Name": "Proliferation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440479,
+    "Name": "Putt-Putt and Fatty Bear's Activity Pack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440481,
+    "Name": "Putt-Putt and Pep's Balloon-o-Rama",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440468,
+    "Name": "Putt-Putt and Pep's Dog on a Stick",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440469,
+    "Name": "Putt-Putt Enters the Race",
+    "AlternateName": [
+      "Bip-Bip Uchastvuet v Gonke",
+      "Gas-Gas Entra in Gara",
+      "Pouce-Pouce 3: Entre dans la Course",
+      "Putt-Putt 3: Autostad 500",
+      "Töff-Töff und das große Rennen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440470,
+    "Name": "Putt-Putt Goes to the Moon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440471,
+    "Name": "Putt-Putt Joins the Parade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447631,
+    "Name": "Putt-Putt Saves the Zoo",
+    "AlternateName": [
+      "Pouce-Pouce Sauve le Zoo",
+      "Putt-Putt redt de Zoo: De Dierentuin van AutoStad",
+      "Putt-Putt salva el Zoo",
+      "Töff-Töff rettet den Zoo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440478,
+    "Name": "Putt-Putt Travels Through Time",
+    "AlternateName": [
+      "Bip-Bip Puteshestvuet vo Vremeni",
+      "De Reis door de Tijd",
+      "Pouce-Pouce 2 - Voyage Dans Le Temps",
+      "Töff-Töff Reist Durch Die Zeit"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 427806,
+    "Name": "Puzzle 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440495,
+    "Name": "Puzzle Power: Crosswords and More",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165955,
+    "Name": "Pyramid: Challenge of the Pharaoh's Dream",
+    "AlternateName": [
+      "Pirámide: El Sueño del Faraon",
+      "Pyramide: Le défi de Pharaon",
+      "Pyramiden: Gåtan vid Nilens strand"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440473,
+    "Name": "Pyst",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146921,
+    "Name": "Qin: Tomb of the Middle Kingdom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142333,
+    "Name": "Quantum Gate",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440475,
+    "Name": "Quatra Command",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421267,
+    "Name": "Queensrÿche's Promised Land",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421787,
+    "Name": "Quenzar's Caverns",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199570,
+    "Name": "Quest for Glory: Shadows of Darkness",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146922,
+    "Name": "Qwirks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447662,
+    "Name": "Radio Active: A Music Trivia Game",
+    "AlternateName": [
+      "Radio Active"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 469785,
+    "Name": "Randal's Tuesday",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149925,
+    "Name": "Rats!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 197934,
+    "Name": "Rattler Race",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447629,
+    "Name": "Rave Shuttle: The Cosmic Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165915,
+    "Name": "Ray Bradbury's The Martian Chronicles Adventure Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146446,
+    "Name": "Rayman Activity Centre",
+    "AlternateName": [
+      "Rayman Centro de Atividades"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 178434,
+    "Name": "Read-A-Rama",
+    "AlternateName": [
+      "READRAMA"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 139060,
+    "Name": "Reader Rabbit 1 Deluxe!",
+    "AlternateName": [
+      "Deluxe! Reader Rabbit 1: Ages 3-6",
+      "Reader Rabbit 1 Deluxe"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153616,
+    "Name": "Reader Rabbit 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153618,
+    "Name": "Reader Rabbit 3",
+    "AlternateName": [
+      "Reader Rabbit 3 Deluxe!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189906,
+    "Name": "Reader Rabbit and Friends: Let's Start Learning!",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 139025,
+    "Name": "Reader Rabbit's Interactive Reading Journey",
+    "AlternateName": [
+      "Reader Rabbit's Interactive Reading Journey 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420573,
+    "Name": "Reader Rabbit's Interactive Reading Journey 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153627,
+    "Name": "Reader Rabbit's Kindergarten",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203654,
+    "Name": "Reader Rabbit's Preschool",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 153638,
+    "Name": "Reader Rabbit's Reading 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164092,
+    "Name": "Reader Rabbit's Reading Development Library 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164094,
+    "Name": "Reader Rabbit's Reading Development Library 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162084,
+    "Name": "Reader Rabbit's Reading Development Library 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164093,
+    "Name": "Reader Rabbit's Reading Development Library 4",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153626,
+    "Name": "Reader Rabbit's Toddler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153557,
+    "Name": "Reader Rabbit's: 1st Grade",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 447639,
+    "Name": "Real Video Blackjack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447640,
+    "Name": "Real Video Poker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165916,
+    "Name": "Reelect JFK",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165920,
+    "Name": "Reflux: Issue.01: The Becoming",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 200932,
+    "Name": "Reflux: Issue.02: 'The Threshold'",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456730,
+    "Name": "Rema the Truth",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447636,
+    "Name": "Renju",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 163435,
+    "Name": "Rescue the Scientists",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485528,
+    "Name": "Reversi",
+    "AlternateName": [
+      "Microsoft Reversi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447660,
+    "Name": "Robert E. Lee: Civil War General",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199579,
+    "Name": "Roberta Williams' Mixed-Up Mother Goose",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447641,
+    "Name": "Robinhood & Marian",
+    "AlternateName": [
+      "Robin & Marian"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179370,
+    "Name": "RoboSport",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199580,
+    "Name": "Robot City",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 438453,
+    "Name": "Rodent's Revenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447684,
+    "Name": "Rodney's Funscreen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165953,
+    "Name": "Rolling Stones Voodoo Lounge CD-ROM",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447663,
+    "Name": "RollOver",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456400,
+    "Name": "Rolypolys no Nanakorobi Yaoki",
+    "AlternateName": [
+      "Roly-Polys no Nanakorobi Yaoki",
+      "ローリーポーリーズの七転び八起き"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 163945,
+    "Name": "Romance of the Three Kingdoms IV: Wall of Fire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425970,
+    "Name": "Räkna med Alfons",
+    "AlternateName": [
+      "Rakna med Alfons"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147459,
+    "Name": "S.T.O.R.M.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149278,
+    "Name": "Safety Monkey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203656,
+    "Name": "Safety Scavenger Hunt",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 203655,
+    "Name": "Sammy's Science House",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166524,
+    "Name": "San Diego Zoo Presents: The Animals!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165943,
+    "Name": "Savage: The Ultimate Quest for Survival",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151742,
+    "Name": "Scholastic's The Magic School Bus Explores Inside the Earth\t",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 138918,
+    "Name": "Scholastic's The Magic School Bus Explores the Human Body",
+    "AlternateName": [
+      "Scholastic's El Autobús Mágico Explora el Cuerpo Humano",
+      "Scholastic's Le Bus Magique Explore Le Corps Humain"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189905,
+    "Name": "Scholastic's The Magic School Bus Explores the Ocean",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138920,
+    "Name": "Scholastic's The Magic School Bus Explores the Solar System",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156334,
+    "Name": "School-Mom for Windows: Volume 1: ColorBook",
+    "AlternateName": [
+      "School-Mom for Windows: Volume 1 - ColorBook"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 166765,
+    "Name": "Schoolhouse Rock! Grammar Rock",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447656,
+    "Name": "Schoolyard Slaughter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151830,
+    "Name": "Science Shop with Monker",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 201584,
+    "Name": "Scrabble",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447644,
+    "Name": "Scrutiny in the Great Round",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447679,
+    "Name": "Second Conflict",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165942,
+    "Name": "Secrets of the Luxor",
+    "AlternateName": [
+      "Les Mystères de Louxor"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151831,
+    "Name": "Secrets of the Pyramids",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 179371,
+    "Name": "Sensible Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147475,
+    "Name": "Sesame Street Elmo's Preschool",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136634,
+    "Name": "Sesame Street: Art Workshop",
+    "AlternateName": [
+      "Elmo's Art Workshop"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147670,
+    "Name": "Sesame Street: Get Set To Learn!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136636,
+    "Name": "Sesame Street: Let's Make a Word!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136666,
+    "Name": "Sesame Street: Letters",
+    "AlternateName": [
+      "Sesamstrasse: Buchstaben"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136668,
+    "Name": "Sesame Street: Numbers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159124,
+    "Name": "Seymore Butts Interactive 2: In Pursuit of Pleasure",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 447649,
+    "Name": "SFCave",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165952,
+    "Name": "SFPD Homicide: Case File: The Body in the Bay",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179372,
+    "Name": "Shadowgate",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147822,
+    "Name": "Shadows of Cairn",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447628,
+    "Name": "Shanghai II: Dragon's Eye",
+    "AlternateName": [
+      "Shanghai II: Drachenauge"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199581,
+    "Name": "Shanghai: Great Moments",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447664,
+    "Name": "Shark!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447652,
+    "Name": "Shine",
+    "AlternateName": [
+      "Shine: Die Angst hat einen Namen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164395,
+    "Name": "Shivers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164396,
+    "Name": "Shivers Two: Harvest of Souls",
+    "AlternateName": [
+      "Shivers II: Harvest of Souls"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179373,
+    "Name": "Sid Meier's Civilization",
+    "AlternateName": [
+      "Civilization"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199183,
+    "Name": "Sid Meier's Civilization II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447661,
+    "Name": "Sid Meier's Civilization II: The Collector's Edition",
+    "AlternateName": [
+      "Civilization II: Edition Spéciale"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447674,
+    "Name": "Sid Meier's CivNet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199582,
+    "Name": "Sid Meier's Colonization",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420617,
+    "Name": "Silent Möbius: Alice Ridell: Digital Motion Picture",
+    "AlternateName": [
+      "Silent Möbius: Alice Ridell"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147477,
+    "Name": "Silent Steel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165918,
+    "Name": "Silent Thunder: A-10 Tank Killer II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 467798,
+    "Name": "Silver Battle God Guyna-rock",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 195885,
+    "Name": "Sim Farm",
+    "AlternateName": [
+      "SimFarm"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 195867,
+    "Name": "SimAnt: The Electronic Ant Colony",
+    "AlternateName": [
+      "SimAnt"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151662,
+    "Name": "SimCity",
+    "AlternateName": [
+      "SimCity Classic"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91477,
+    "Name": "SimCity 2000: CD Collection",
+    "AlternateName": [
+      "SimCity 2000 Special Edition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107210,
+    "Name": "SimCity 2000: Scenarios Volume 1: Great Disasters ",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 179374,
+    "Name": "SimEarth: The Living Planet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199583,
+    "Name": "SimLife: The Genetic Playground",
+    "AlternateName": [
+      "SimLife"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447666,
+    "Name": "Simon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 195910,
+    "Name": "SimPark",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 16754,
+    "Name": "SimTower: The Vertical Empire",
+    "AlternateName": [
+      "SimTower",
+      "SimTower: Das vertikale Imperium",
+      "SimTower: El Imperial Vertical",
+      "SimTower: L'Empire Vertical",
+      "The Tower"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447658,
+    "Name": "SimTown",
+    "AlternateName": [
+      "SimTown: The town you build yourself"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165875,
+    "Name": "SimTunes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447650,
+    "Name": "Sink Sub Pro",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447648,
+    "Name": "Sinkha: The 3D Multimedia Novel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447685,
+    "Name": "Six Feet Under",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 447680,
+    "Name": "Skat 2010",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447681,
+    "Name": "Skat 2095",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447647,
+    "Name": "Skat 3000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 11473,
+    "Name": "SkiFree",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447671,
+    "Name": "Skipper & Skeeto: Paradise Park",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165874,
+    "Name": "Skull Cracker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165872,
+    "Name": "SkyBorg: Into the Vortex",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447686,
+    "Name": "Slam!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447655,
+    "Name": "Slay",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447668,
+    "Name": "Slots of Trivia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125835,
+    "Name": "Smart Games Challenge #1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125836,
+    "Name": "Smart Games Puzzle Challenge 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125837,
+    "Name": "Smart Games Puzzle Challenge 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165900,
+    "Name": "Smart Games Stratajams",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 12026,
+    "Name": "Smart Games Word Puzzles #1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153442,
+    "Name": "Smithsonian Institution: Dinosaur Museum",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147366,
+    "Name": "Snoopy's Campfire Stories",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447646,
+    "Name": "Snow White and the Magic Mirror Interactive Storybook",
+    "AlternateName": [
+      "Snow White and the Magic Mirror"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165871,
+    "Name": "Soft Kill",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447676,
+    "Name": "Solitaire Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447722,
+    "Name": "Solitaire Twin Pack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447719,
+    "Name": "Solitaire XXL",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447675,
+    "Name": "Solitaire XXX",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447687,
+    "Name": "Solitaire's Journey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14464,
+    "Name": "Sonic & Knuckles Collection",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 17071,
+    "Name": "Sonic 3D Blast",
+    "AlternateName": [
+      "Sonic 3D Blast: Flickies Island",
+      "Sonic 3D: Flickies Island "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447682,
+    "Name": "Sonic KNP Collection",
+    "AlternateName": [
+      "Sonic the Hedgehog: KNP Collection"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 447715,
+    "Name": "Sonic's Schoolhouse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447677,
+    "Name": "Sophie's World",
+    "AlternateName": [
+      "El Mundo de Sofia",
+      "Le monde de Sophie",
+      "Le monde de Sophie: Le jeu d'aventure de la philosophie",
+      "Sofies Varld"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447696,
+    "Name": "Space Bastards",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179061,
+    "Name": "Space Bucks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447714,
+    "Name": "Space Doubt",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193118,
+    "Name": "Space Empires II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187265,
+    "Name": "Space Quest 6: Roger Wilco in the Spinal Frontier",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447688,
+    "Name": "Space Quest IV: Roger Wilco and the Time Rippers",
+    "AlternateName": [
+      "Space Quest 4",
+      "Space Quest IV",
+      "Space Quest IV: Roger Wilco e i Viaggiatori del Tempo",
+      "Space Quest IV: Roger Wilco und die Zeitspringer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447703,
+    "Name": "Space Sirens",
+    "AlternateName": [
+      "Space Sirens: The Ultimate Cyber Sex Simulator"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447699,
+    "Name": "Space Sirens 2: Megababes from Ajia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165870,
+    "Name": "Space Station Alpha: The Encounter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164315,
+    "Name": "Spaceship Warlock",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199584,
+    "Name": "Spaceward Ho!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165869,
+    "Name": "Spectre VR",
+    "AlternateName": [
+      "Spectre VR CD"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447689,
+    "Name": "Speedway",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 178435,
+    "Name": "Spell-A-Rama",
+    "AlternateName": [
+      "SPELLRMA"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157176,
+    "Name": "Spelling Blizzard",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 148135,
+    "Name": "Spelling Jungle",
+    "AlternateName": [
+      "Spelling Jungle: Yobi's Basic Spelling Tricks",
+      "Yobi's Magic Spelling Tricks"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147671,
+    "Name": "Spider-Man Cartoon Maker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165868,
+    "Name": "Spider-Man: Interactive CD-ROM Comic Book!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447690,
+    "Name": "Sportsman's Paradise",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165951,
+    "Name": "SPQR: The Empire's Darkest Hour",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447700,
+    "Name": "Spy Fox in 'Dry Cereal'",
+    "AlternateName": [
+      "Agent LIS: Operacija \"Suhoe Moloko\"",
+      "SPY Fox 1: Operatie Melk Weg",
+      "SPY Fox 1: Opération \"Milkshake\"",
+      "Spy Fox: Dry Cereal",
+      "SPY Fox in \"Das Milchkartell\"",
+      "Spy Fox in \"Dry Cereal\""
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447701,
+    "Name": "Spy Fox in Cheese Chase",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447724,
+    "Name": "Squash!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447691,
+    "Name": "Squirmer The Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148348,
+    "Name": "Stanley's Sticker Stories",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447716,
+    "Name": "Star Merc",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447709,
+    "Name": "Star Trek Omnipedia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447725,
+    "Name": "Star Trek: Klingon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 116691,
+    "Name": "Star Trek: The Game Show",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 194541,
+    "Name": "Star Warped",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447718,
+    "Name": "Stardate 2140.2: Crusade in Space",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165858,
+    "Name": "Stars!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154396,
+    "Name": "Stay Tooned!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165857,
+    "Name": "Steven Spielberg's Director's Chair",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485536,
+    "Name": "Stones",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138499,
+    "Name": "Storybook Weaver Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165856,
+    "Name": "Stowaway! Stephen Biesty's Incredible Cross-Sections",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151829,
+    "Name": "Strategy Challenges Collection 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150924,
+    "Name": "Strategy Challenges Collection 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165855,
+    "Name": "Strategy Heads",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218317,
+    "Name": "Strip Poker! International",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447692,
+    "Name": "Super Solvers Mission: T.H.I.N.K.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447717,
+    "Name": "Super Solvers: Gizmos & Gadgets!",
+    "AlternateName": [
+      "Gizmos & Gadgets! A Super Solvers Science Adventure"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 447698,
+    "Name": "Super Solvers: Midnight Rescue!",
+    "AlternateName": [
+      "Midnight Rescue! A Super Solvers Reading Adventure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447721,
+    "Name": "Super Solvers: OutNumbered!",
+    "AlternateName": [
+      "OutNumbered! A Super Solvers Math Adventure",
+      "Super Genios: ¡NumEruditos!",
+      "Super Solver : Operation Maths!",
+      "Super Solver : Opération Maths!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155194,
+    "Name": "Super Solvers: Spellbound!",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 447697,
+    "Name": "Super Spy",
+    "AlternateName": [
+      "Superspy: Das Omega-Projekt"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165941,
+    "Name": "Super Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447723,
+    "Name": "Superboy: Spies from Outer Space",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165678,
+    "Name": "Superman Activity Center",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447711,
+    "Name": "Superman: The Mysterious Mr. Mist",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165854,
+    "Name": "Symantec Game Pack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447742,
+    "Name": "Taipei",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179375,
+    "Name": "Take a Break! Crosswords",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165853,
+    "Name": "Take Your Best Shot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447740,
+    "Name": "Tales of the Wild Zeep",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422262,
+    "Name": "TC Choplifter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 447758,
+    "Name": "TDK Pinball Machine",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165852,
+    "Name": "Team Xtreme: Operation Weather Disaster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447737,
+    "Name": "Terrace",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132655,
+    "Name": "Terror T.R.A.X: Track of the Vampire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447744,
+    "Name": "Tesserae",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420755,
+    "Name": "TetraVex",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482809,
+    "Name": "Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165851,
+    "Name": "Tetris Classic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165850,
+    "Name": "Tetris Gold",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147271,
+    "Name": "The 'Jongg CD!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147287,
+    "Name": "The Adventures of Batman & Robin Cartoon Maker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199559,
+    "Name": "The Adventures of Batman & Robin: Activity Center",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147288,
+    "Name": "The Adventures of Busy Billy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146960,
+    "Name": "The Adventures of Hyperman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149214,
+    "Name": "The Adventures of MicroMan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149215,
+    "Name": "The Adventures of Ninja Nanny & Sherrloch Sheltie: No. 11 Downing Street",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149217,
+    "Name": "The Adventures of Pinocchio",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149218,
+    "Name": "The Adventures of Valdo & Marie",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150983,
+    "Name": "The Amazon Trail",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147289,
+    "Name": "The American Girls Premiere",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151083,
+    "Name": "The Animals Of Farthing Wood",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143429,
+    "Name": "The Awesome Adventures of Victor Vector & Yondo: The Cyberplasm Formula",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 141792,
+    "Name": "The Awesome Adventures of Victor Vector & Yondo: The Hypnotic Harp",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151169,
+    "Name": "The Awesome Adventures of Victor Vector & Yondo: The Last Dinosaur Egg",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151170,
+    "Name": "The Awesome Adventures of Victor Vector & Yondo: The Vampire's Coffin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10993,
+    "Name": "The Beast Within: A Gabriel Knight Mystery",
+    "AlternateName": [
+      "Gabriel Knight 2: The Beast Within"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425694,
+    "Name": "The Berenstain Bears Get in a Fight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151806,
+    "Name": "The Berenstain Bears: In The Dark",
+    "AlternateName": [
+      "The Berenstain Bears in the Dark"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151870,
+    "Name": "The Big One",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152219,
+    "Name": "The Bizarre Adventures of Woodruff and the Schnibble",
+    "AlternateName": [
+      "Woodruff and The Schnibble of Azimuth"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152264,
+    "Name": "The Book of Shadowboxes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140175,
+    "Name": "The C.H.A.O.S. Continuum",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151743,
+    "Name": "The Cassandra Galleries",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151746,
+    "Name": "The Chessmaster 3000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151747,
+    "Name": "The Chessmaster 4000 Turbo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152995,
+    "Name": "The Complete MAUS",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199585,
+    "Name": "The Computer Edition of Risk: The World Conquest Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153040,
+    "Name": "The Crow: The Complete Interactive Collection",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151753,
+    "Name": "The Crystal Skull",
+    "AlternateName": [
+      "The Crystal Skull: A Mythic Aztec Adventure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153287,
+    "Name": "The Daedalus Encounter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 158891,
+    "Name": "The Dagger of Amon Ra",
+    "AlternateName": [
+      "Laura Bow 2: The Dagger of Amon Ra"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154238,
+    "Name": "The Dark Eye",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153290,
+    "Name": "The Day The World Broke",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153523,
+    "Name": "The Doonesbury Election Game Campaign '96",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 427759,
+    "Name": "The Essential Frankenstein",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154188,
+    "Name": "The Even More! Incredible Machine",
+    "AlternateName": [
+      "The Even More Incredible Machine"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154197,
+    "Name": "The Fall of the House of Usher",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155110,
+    "Name": "The Gigglebone Gang World Tour",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 438435,
+    "Name": "The Gigglebone Gang: Infinity City",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 438399,
+    "Name": "The Gigglebone Gang: Pantsylvania",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155145,
+    "Name": "The Great War: 1914-1918",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 155147,
+    "Name": "The Great Word and Great Math Adventure 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 437598,
+    "Name": "The Greatest Paper Airplanes",
+    "AlternateName": [
+      "The Greatest Paper Airplanes"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 155151,
+    "Name": "The Greens",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155635,
+    "Name": "The Hunchback of Notre Dame",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 154547,
+    "Name": "The Improv Presents: Don't Quit Your Day Job ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151682,
+    "Name": "The Incredible Machine 2",
+    "AlternateName": [
+      "The Incredible Machine Version 3.0"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151665,
+    "Name": "The Incredible Toon Machine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154556,
+    "Name": "The Interactive Adventures of Blake and Mortimer: The Time Trap",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155761,
+    "Name": "The Interactive Adventures of Seymore Butts",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 438389,
+    "Name": "The Jolly Postman's Party",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 30012,
+    "Name": "The Journeyman Project",
+    "AlternateName": [
+      "The Journeyman Project: Pegasus Prime"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154752,
+    "Name": "The Journeyman Project 2: Buried in Time",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 139519,
+    "Name": "The Journeyman Project: Turbo!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151387,
+    "Name": "The Jungle Book: The Legend Of Mowgli",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154441,
+    "Name": "The Junior Science Series Volume #2: Shadows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154443,
+    "Name": "The Junior Science Series Volume #4: Distance",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 154442,
+    "Name": "The Junior Science Series Volume 3: Directions",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 154444,
+    "Name": "The Junior Science Series Volume 5: Light",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 140503,
+    "Name": "The Last Dynasty",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439869,
+    "Name": "The Legends of Oz: One Hundred Years of Oz",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439904,
+    "Name": "The Liberation of Kuwait",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156290,
+    "Name": "The Lie",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 181709,
+    "Name": "The Lords of Tantrazz",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151663,
+    "Name": "The Lost Mind of Dr. Brain",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439937,
+    "Name": "The Madness of Roland",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159519,
+    "Name": "The Magic Death: Virtual Murder 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 480300,
+    "Name": "the Magic School Bus  Explores the Ocean",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159522,
+    "Name": "The Manhole: CD-ROM Masterpiece Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159523,
+    "Name": "The Manhole: New and Enhanced",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 439923,
+    "Name": "The Mask: The Origin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440009,
+    "Name": "The Mystery at Greveholm",
+    "AlternateName": [
+      "Het geheim van Gravenstein",
+      "Mysteriet på Greveholm"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440013,
+    "Name": "The Mystery Egg",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202593,
+    "Name": "The New Kid on the Block",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199586,
+    "Name": "The Oregon Trail",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189966,
+    "Name": "The Otter's Adventure",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 164409,
+    "Name": "The Pagemaster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164410,
+    "Name": "The Palace of Deceit",
+    "AlternateName": [
+      "The Palace of Deceit: The Dragon's Plight"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164458,
+    "Name": "The Pink Panther: Hokus Pokus Pink",
+    "AlternateName": [
+      "La Pantera Rosa: Abracadabra Rosa",
+      "La Pantera Rosa en Abracadabra Rosa"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164459,
+    "Name": "The Pink Panther: Passport to Peril",
+    "AlternateName": [
+      "La Pantera Rosa: Misión Peligrosa",
+      " La Pantera Rosa: Misión PeligRosa",
+      "הפנתר הורוד: משימה בינלאומית"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146924,
+    "Name": "The Psychotron",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165917,
+    "Name": "The Residents' Bad Day on the Midway",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167723,
+    "Name": "The Residents: Freak Show",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447654,
+    "Name": "The Residents: Gingerbread Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176884,
+    "Name": "The Rise & Rule of Ancient Empires",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165944,
+    "Name": "The Sacred Mirror of Kofun",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447638,
+    "Name": "The Secret of Easter Island",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447643,
+    "Name": "The Secret of the Hunchback",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 151693,
+    "Name": "The Simpsons Cartoon Studio",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447712,
+    "Name": "The Software Toolworks' Star Wars Chess",
+    "AlternateName": [
+      "Star Wars Chess"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455621,
+    "Name": "The Suit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447738,
+    "Name": "The Tick: The Tick vs. The Uncommon Cold",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447750,
+    "Name": "The Time Warp Of Dr. Brain",
+    "AlternateName": [
+      "Dr. Brain reist durch die Zeit",
+      "Dr. Brain voyage dans le temps"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447756,
+    "Name": "The Treasure Hunt",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447809,
+    "Name": "The Ultimate Frank Lloyd Wright: America's Architect",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447828,
+    "Name": "The Ultimate Human Body 2.0",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447834,
+    "Name": "The Ultimate Solitaire Collection",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164391,
+    "Name": "The Umbra Conspiracy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447825,
+    "Name": "The Universe According to Virgil Reality",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164385,
+    "Name": "The Vortex: Quantum Gate II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164384,
+    "Name": "The Way Things Work",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165759,
+    "Name": "The Wild World of Madison Jaxx",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152335,
+    "Name": "The Wolf and the Seven Little Goats",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151602,
+    "Name": "The X-Fools: The Spoof is out There",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150611,
+    "Name": "The Yukon Trail",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165849,
+    "Name": "They Call Me... The Skul",
+    "AlternateName": [
+      "Virtual Comics: They Call Me... the Skul"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447741,
+    "Name": "THiNK-X",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156331,
+    "Name": "Thinkin' Things Collection 1",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 156400,
+    "Name": "Thinkin' Things Collection 2",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 156399,
+    "Name": "Thinkin' Things Collection 3",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 447735,
+    "Name": "Thinkin' Things: Sky Island Mysteries",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447743,
+    "Name": "This is Spinal Tap",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179062,
+    "Name": "This Means War!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485539,
+    "Name": "Tic Tac Drop",
+    "AlternateName": [
+      "Tic-Tac-Drop"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485538,
+    "Name": "TicTactics",
+    "AlternateName": [
+      "Tic Tactics"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447754,
+    "Name": "Tiles and Tribulations",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149661,
+    "Name": "Time Out Sports: Baseball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149662,
+    "Name": "Time Out Sports: Basketball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421276,
+    "Name": "Time Warrior: The Armageddon Device",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199566,
+    "Name": "Timelapse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447746,
+    "Name": "Timmy and the Magic Pictures",
+    "AlternateName": [
+      "Niels: Das Tiereabenteuer",
+      "Timmy et les tableaux magiques"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447747,
+    "Name": "Timmy the Dream Hunter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165940,
+    "Name": "Titanic: A Mysterious Undersea Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179376,
+    "Name": "Titanic: Adventure Out of Time",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 158203,
+    "Name": "Tommy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136941,
+    "Name": "Tonka Construction",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136940,
+    "Name": "Tonka Search & Rescue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199587,
+    "Name": "Torin's Passage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165772,
+    "Name": "Total Distortion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165771,
+    "Name": "Total Mayhem",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148612,
+    "Name": "Tower",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 158199,
+    "Name": "Tracon for Windows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447831,
+    "Name": "Trap Shooting",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447752,
+    "Name": "Travel the World with Timmy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447749,
+    "Name": "Treasure Cove!",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 138458,
+    "Name": "Treasure Galaxy!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165770,
+    "Name": "Treasure Island Interactive",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447816,
+    "Name": "Treasure MathStorm!",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 155196,
+    "Name": "Treasure Mountain!",
+    "AlternateName": [
+      "Super Solvers: Treasure Mountain!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165769,
+    "Name": "Treasure Quest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485530,
+    "Name": "TriPeaks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165757,
+    "Name": "Triple Threat: An Arcade Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447837,
+    "Name": "Trivia Worx",
+    "AlternateName": [
+      "The Ultimate Trivia CD"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 199588,
+    "Name": "Trivial Pursuit Interactive Multimedia Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149653,
+    "Name": "Troggle Trouble Math",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179377,
+    "Name": "Trophy Bass",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179378,
+    "Name": "Trophy Bass 2 Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149654,
+    "Name": "Trudy's Time and Place House",
+    "AlternateName": [
+      "Lisa: La maison du temps et de l'espace"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447757,
+    "Name": "Tuneland",
+    "AlternateName": [
+      "Tuneland Starring Howie Mandel"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485534,
+    "Name": "Tut's Tomb",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165767,
+    "Name": "Twisted Mini Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447818,
+    "Name": "TZ-Breakout",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447832,
+    "Name": "TZ-Minigolf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165766,
+    "Name": "Ultimate Yahtzee",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447835,
+    "Name": "UltraVixen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164390,
+    "Name": "Uninvited",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447745,
+    "Name": "Urban Runner",
+    "AlternateName": [
+      "Urban Runner: Lost in Town..."
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151599,
+    "Name": "Valentine Puzzles",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 158204,
+    "Name": "Vampire",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 447839,
+    "Name": "Vampire's Kiss",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447814,
+    "Name": "Victory or Defeat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165764,
+    "Name": "Vid Grid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447830,
+    "Name": "Video Casino Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447817,
+    "Name": "Video Cube: Space",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216875,
+    "Name": "Vikings: The Strategy of Ultimate Conquest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164389,
+    "Name": "Virtual Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150872,
+    "Name": "Virtual K'Nex",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447815,
+    "Name": "Virtual Nightclub: A Game About Time",
+    "AlternateName": [
+      "VNC: Virtual Nightclub: A Game About Time"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142242,
+    "Name": "Virtual Surgeon: Open Heart",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 482688,
+    "Name": "Virtual Valerie 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447748,
+    "Name": "Virtual Vegas: Turbo Blackjack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457565,
+    "Name": "Vitsie Visits Dinosaurs",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164386,
+    "Name": "VooDoo Kid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164388,
+    "Name": "Wallace & Gromit Fun Pack",
+    "AlternateName": [
+      "Wallace & Gromit: Colecção de Bolso",
+      "Wallace & Gromit: en handfull hyss"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138261,
+    "Name": "Wallobee Jack: The Bingi Burra Stone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447826,
+    "Name": "WanderLust",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165765,
+    "Name": "Warhammer: Shadow of the Horned Rat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 196748,
+    "Name": "Warhead",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165470,
+    "Name": "Warpath",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447810,
+    "Name": "We are Angels",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164317,
+    "Name": "Weird: Truth is Stranger than Fiction",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447755,
+    "Name": "Welcome to Bodyland",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164382,
+    "Name": "Welcome to the Future",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164383,
+    "Name": "Whac-A-Mole",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447827,
+    "Name": "Wheel of Fortune Featuring Vanna White",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164381,
+    "Name": "Wheel of Fortune: Deluxe Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164376,
+    "Name": "Where in the USA is Carmen Sandiego?",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210113,
+    "Name": "Where in the World is Carmen Sandiego",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164377,
+    "Name": "Where in the World is Carmen Sandiego?",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447838,
+    "Name": "Where in the World Is Carmen Sandiego?: Junior Detective Edition",
+    "AlternateName": [
+      "Mais où se cache Carmen Sandiego ? Edition Junior",
+      "Where in the World Is Carmen Sandiego?: Junior Detective Edition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164375,
+    "Name": "Where in Time is Carmen Sandiego?",
+    "AlternateName": [
+      "Carmen Sandiego's Great Chase Through Time"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 141723,
+    "Name": "Where's Waldo? At the Circus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165763,
+    "Name": "Who is Oscar Lake?",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164379,
+    "Name": "Who Killed Brett Penance?: The Environmental Surfer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164380,
+    "Name": "Who Killed Sam Rupert: Virtual Murder 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164314,
+    "Name": "Who Killed Taylor French?: The Case of the Undressed Reporter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164313,
+    "Name": "Who's Fat Lou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165762,
+    "Name": "Widget Workshop: The Mad Scientist's Laboratory",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165760,
+    "Name": "Wiggins in Storyland",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447824,
+    "Name": "WinAdv",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447819,
+    "Name": "Winblocker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202137,
+    "Name": "WinBridge",
+    "AlternateName": [
+      "WinBri"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447811,
+    "Name": "WinFight",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 447833,
+    "Name": "WinGenius",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447812,
+    "Name": "Wings: Saigon to Persian Gulf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447829,
+    "Name": "WinRisk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447836,
+    "Name": "WinRoids",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447820,
+    "Name": "WinTrek",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447821,
+    "Name": "WinTrek 2.0",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 154240,
+    "Name": "Wishbone and the Amazing Odyssey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152327,
+    "Name": "Wizardry Gold",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 152333,
+    "Name": "Word Heads",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 485541,
+    "Name": "WordZap",
+    "AlternateName": [
+      "Word Zap"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151809,
+    "Name": "World Empire II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151808,
+    "Name": "World Empire III",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151628,
+    "Name": "World Empire IV",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151626,
+    "Name": "World of Aden: Entomorph: Plague of the Darkfall",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151627,
+    "Name": "World Series of Poker Deluxe Casino Pak",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151625,
+    "Name": "Wrath of the Gods",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151624,
+    "Name": "Wyatt Earp's Old West",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151601,
+    "Name": "X-Men: Interactive CD-ROM Comic Book!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151600,
+    "Name": "Xplora 1: Peter Gabriel's Secret World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151598,
+    "Name": "Yacht",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 425351,
+    "Name": "Yearn2Learn: Master Snoopy's Spelling",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 150622,
+    "Name": "Yearn2Learn: Master Snoopy's World Geography",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151597,
+    "Name": "Yearn2Learn: Peanuts",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447840,
+    "Name": "Yearn2Learn: Snoopy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151596,
+    "Name": "Yellow Brick Road",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151594,
+    "Name": "You Don't Know Jack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151591,
+    "Name": "You Don't Know Jack XL: X-Tra Large",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151593,
+    "Name": "You Don't Know Jack: Movies",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151592,
+    "Name": "You Don't Know Jack: Sports",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151590,
+    "Name": "You Don't Know Jack: Television",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151589,
+    "Name": "You Don't Know Jack: Volume 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151588,
+    "Name": "You Don't Know Jack: Volume 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151587,
+    "Name": "Young Dilbert Hi-Tech Hijinks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151586,
+    "Name": "Young Pocahontas Interactive Storybook",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151225,
+    "Name": "ZAARK and the Night Team: The Quest for Patterns",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151224,
+    "Name": "Zap!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151223,
+    "Name": "Zapitalism",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146965,
+    "Name": "Zeddas: Servant of Sheol",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151222,
+    "Name": "Zig-Zag",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151221,
+    "Name": "Zombie Castle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146964,
+    "Name": "Zombie Wars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150870,
+    "Name": "Zurk's Alaskan Trek",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150671,
+    "Name": "Zurk's Learning Safari",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 150871,
+    "Name": "Zurk's Rainforest Lab",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

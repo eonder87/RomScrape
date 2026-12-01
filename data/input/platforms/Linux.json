@@ -1,0 +1,129 @@
+[
+  {
+    "DatabaseID": 179390,
+    "Name": "1942: The Pacific Air War",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425920,
+    "Name": "8-Bit Panda",
+    "AlternateName": [
+      "8 Bit Panda"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 438289,
+    "Name": "Balmung",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179391,
+    "Name": "Call of Cthulhu: Shadow of the Comet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 438175,
+    "Name": "Cauliflower Power",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188078,
+    "Name": "DOOM 3: Resurrection of Evil",
+    "AlternateName": [
+      "DOOM³: Resurrection of Evil"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 206252,
+    "Name": "Doom, the Roguelike",
+    "AlternateName": [
+      "Doom the Roguelike",
+      "DRL"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 437472,
+    "Name": "FPS80",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 475140,
+    "Name": "Kabuto Park",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 483230,
+    "Name": "Memory",
+    "AlternateName": [
+      "Memory: Fragments"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 217890,
+    "Name": "Punhos de Repúdio",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155725,
+    "Name": "Shroud of the Avatar: Forsaken Virtues ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 436993,
+    "Name": "Stele",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460362,
+    "Name": "Super Tux Kart",
+    "AlternateName": [
+      "Tux Kart"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 419122,
+    "Name": "SuperTux",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458023,
+    "Name": "TIME CRISIS 5",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 436876,
+    "Name": "Turns of War",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201235,
+    "Name": "Warzone 2100",
+    "AlternateName": [
+      "warzone2100"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 475226,
+    "Name": "Yars: Recharged",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

@@ -1,0 +1,7671 @@
+[
+  {
+    "DatabaseID": 184229,
+    "Name": "15 Puzzle",
+    "AlternateName": [
+      "15 Puzzles"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150138,
+    "Name": "2069 AD",
+    "AlternateName": [
+      "2069 A.D."
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 180358,
+    "Name": "3 Danhenkei Meka Fuzzy",
+    "AlternateName": [
+      "3-dan Henkei Mecha Fuzzy"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184252,
+    "Name": "3 Meekaa",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 150091,
+    "Name": "38-man Kilo no Kokuu",
+    "AlternateName": [
+      "38000 Kilo no Kokū"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150267,
+    "Name": "A Ressha de Ikou II",
+    "AlternateName": [
+      "A-Ressha de Ikou II",
+      "A-Train II",
+      "Take the A-Train II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150268,
+    "Name": "A Ressha de Ikou II: Gentei Okaidokuban",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150272,
+    "Name": "A Ressha de Ikou III",
+    "AlternateName": [
+      "A-Train III",
+      "Take the \"A\" Train III",
+      "Take the A-Train III"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156897,
+    "Name": "Aakushu Youen No Jidai Wo Koete",
+    "AlternateName": [
+      "Arcush"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150273,
+    "Name": "Abunai Tengu Densetsu",
+    "AlternateName": [
+      "Abunai Tengoku Densetsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184254,
+    "Name": "Access Heat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184256,
+    "Name": "Active Shoot",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 150540,
+    "Name": "Advanced Dungeons & Dragons: DragonStrike",
+    "AlternateName": [
+      "AD&D DragonStrike",
+      "DragonStrike"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184279,
+    "Name": "Advanced Ruumik Quiz",
+    "AlternateName": [
+      "Advanced Rumiquiz"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184277,
+    "Name": "Advanced Ruumik Quiz 2",
+    "AlternateName": [
+      "Advanced Rumiquiz 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184278,
+    "Name": "Adventure Land",
+    "AlternateName": [
+      "Adventure Land Hyoukaban"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184281,
+    "Name": "Adventure Land 2",
+    "AlternateName": [
+      "Adventure Land 2 Hyoukaban"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156966,
+    "Name": "After Burner",
+    "AlternateName": [
+      "Afterburner II",
+      "After Burner II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150554,
+    "Name": "Air Combat: Yuugekiou II",
+    "AlternateName": [
+      "Air Combat II",
+      "Air Combat II Yuugekiou II",
+      "Air Combat: Yūgekiō II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184283,
+    "Name": "Air Hork",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150555,
+    "Name": "Air Management: Oozora ni Kakeru",
+    "AlternateName": [
+      "Air Management: Ōzora ni Kakeru"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150139,
+    "Name": "Ajax",
+    "AlternateName": [
+      "A-Jax"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157415,
+    "Name": "Akazukin Chachacha",
+    "AlternateName": [
+      "Akazukin Chacha",
+      "Akazukin Cha Cha Cha",
+      "Red Riding Hood Cha Cha Cha"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184293,
+    "Name": "Akazukin Monogatari",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150574,
+    "Name": "Aki to Tsukasa no Fushigi no Kabe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150575,
+    "Name": "Akiko: Premium Version",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 123375,
+    "Name": "Akumajou Dracula",
+    "AlternateName": [
+      "Akumajō Dracula",
+      "Castlevania Chronicles"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150581,
+    "Name": "Albion: Hakua no Kishi Densetsu",
+    "AlternateName": [
+      "Albion Domino Soldier",
+      "Domino Soldier Albion"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150586,
+    "Name": "ALFAIM",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184294,
+    "Name": "Alfarne",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150587,
+    "Name": "Algarna",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150589,
+    "Name": "Alice no Yakata",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150590,
+    "Name": "Alice no Yakata II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132155,
+    "Name": "Alien Syndrome",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146780,
+    "Name": "Alshark",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156949,
+    "Name": "AmbivalenZ: Niritsu Haihan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184351,
+    "Name": "Ame Game",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 425257,
+    "Name": "American Heroes BF 92 Extra Version",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 184298,
+    "Name": "Angel Dive",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157430,
+    "Name": "Animahjong V3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 468925,
+    "Name": "Anmira Daihinmin",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 189183,
+    "Name": "Ano, Subarashii o Mou Ichido",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156950,
+    "Name": "Aoki Ookami To Shiroki Meshika Genchou Hishi",
+    "AlternateName": [
+      "Aoki Ōkami to Shiroki Mejika: Genchō Hishi",
+      "Genghis Khan II: Clan of the Gray Wolf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156952,
+    "Name": "Aoki Ookami To Shiroki Meshika Genghis Khan",
+    "AlternateName": [
+      "Aoki Ōkami to Shiroki Mejika: Genghis Khan",
+      "Genghis Khan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124940,
+    "Name": "Aquales",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156947,
+    "Name": "Arcus II: Silent Symphony",
+    "AlternateName": [
+      "Arcus II Silent Symphany"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146781,
+    "Name": "Arcus Odyssey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184302,
+    "Name": "Arcus Pro68k",
+    "AlternateName": [
+      "Arcus"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184353,
+    "Name": "Are You Happy Shiawase?",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184354,
+    "Name": "Arianshuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146782,
+    "Name": "Arkanoid: Revenge of Doh",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186439,
+    "Name": "Armist",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156955,
+    "Name": "Armored Trooper Votoms Dead Ash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184367,
+    "Name": "Arsia No Ki",
+    "AlternateName": [
+      "The Tree of Arsia"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156898,
+    "Name": "Artemis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472728,
+    "Name": "Artemis (Proceed)",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 184368,
+    "Name": "Asteroid Queen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184369,
+    "Name": "Asteroids",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 156956,
+    "Name": "Asuka 120% Burning Fest.",
+    "AlternateName": [
+      "Asuka 120 Percent Burning Fest"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146783,
+    "Name": "Atomic Robo-Kid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184370,
+    "Name": "Aya-chan Suplex II",
+    "AlternateName": [
+      "Ayachan Suupurekkusu II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193474,
+    "Name": "Ayumi-chan Monogatari",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189294,
+    "Name": "B-Point",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459677,
+    "Name": "B-System",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 184397,
+    "Name": "Babel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184398,
+    "Name": "Babel no Tou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184399,
+    "Name": "Bad Road",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184400,
+    "Name": "Bakamedesu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184475,
+    "Name": "Bakudan Yuugi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184472,
+    "Name": "Bakudanma",
+    "AlternateName": [
+      "Bakudanma (v1.00)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184474,
+    "Name": "Bakuretsu Aniki",
+    "AlternateName": [
+      "Bakuretsu Kukeidan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184476,
+    "Name": "Balloon Fight",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 185643,
+    "Name": "Bandit Kings of Ancient China",
+    "AlternateName": [
+      " Suikoden: Tenmei no Chikai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186196,
+    "Name": "Barcelona Fighter '92",
+    "AlternateName": [
+      "Barcelona Fighter 92"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189303,
+    "Name": "Barcelona Fighter 92: Bangaihen Sekaiichi wa Ore Da",
+    "AlternateName": [
+      "Barcelona Fighter 92 Bangaihen Sekaiichi Ha Ore Da"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 187142,
+    "Name": "Bari Bari Attack 3: Erice",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156958,
+    "Name": "Baruusa No Fukushuu",
+    "AlternateName": [
+      "Barusa no Fukushuu",
+      "The Vengeance of Barusa",
+      "Valusa no Fukushū"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125278,
+    "Name": "Battle Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189244,
+    "Name": "Battle City",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187143,
+    "Name": "Battle Unit",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187144,
+    "Name": "Battle Unit II",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157638,
+    "Name": "Battletech: Ubawareta Seihai",
+    "AlternateName": [
+      "MechWarrior"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456071,
+    "Name": "Be Rain",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156960,
+    "Name": "Beast",
+    "AlternateName": [
+      "Beast: Injū no Yakata",
+      "Beast: Injuu No Yakata"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193475,
+    "Name": "Beast 2",
+    "AlternateName": [
+      "Beast 2: Incubuster"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157431,
+    "Name": "Bell's Avenue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193476,
+    "Name": "Bell's Avenue 2",
+    "AlternateName": [
+      "Bell's Avenue: Vol. 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187145,
+    "Name": "Binbin Mahjong: Peach Angel",
+    "AlternateName": [
+      "Binbin Mahjongg Peach Angel"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187146,
+    "Name": "Birdy World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193477,
+    "Name": "Bishoujo CG Daihyakka",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193478,
+    "Name": "Bishoujo CG Daihyakka Vol. 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187147,
+    "Name": "Bishoujo Noriko",
+    "AlternateName": [
+      "Kobishoujo Noriko"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187148,
+    "Name": "Bishoujo Senshi Lady Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187151,
+    "Name": "Bishoujo Senshi Moon Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 421599,
+    "Name": "Bishoujo Senshi Sailor V",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187289,
+    "Name": "Bishoujo Senshi Super Moon Fighter X",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187335,
+    "Name": "Bleed Out Sakuretsu",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187336,
+    "Name": "Blind Spot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156961,
+    "Name": "Blitzkrieg: Toubu Sensen 1941-45",
+    "AlternateName": [
+      "Blitzkrieg"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187339,
+    "Name": "Blodia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 183461,
+    "Name": "Blue Knights: Blue Wings Part 2",
+    "AlternateName": [
+      "Blue Wings 2: Blue Knights"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187340,
+    "Name": "Blue Waver Special",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189292,
+    "Name": "Bodhidharma",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187343,
+    "Name": "Bodhidharma Mark 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 150612,
+    "Name": "Bomber Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125365,
+    "Name": "Bonanza Bros.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157432,
+    "Name": "Bonnou Yobikou 2",
+    "AlternateName": [
+      "Bonnō-Yobikō 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157433,
+    "Name": "Bonnou Yobikou 3",
+    "AlternateName": [
+      "Bonnō-Yobikō 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 149851,
+    "Name": "Bosconian",
+    "AlternateName": [
+      "Star Destroyer: Bosconian"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187399,
+    "Name": "Boyon Boyon",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189293,
+    "Name": "Boyoyon",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157434,
+    "Name": "Branmarker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187800,
+    "Name": "Break Down",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157435,
+    "Name": "Bretonne Lais",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187428,
+    "Name": "Bretonne Lais Scenario Editor",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 187429,
+    "Name": "Bretonne Lais: Scenario Shuu Vol. 1",
+    "AlternateName": [
+      "Bretonne Lais Scenario Shuu 1 Kaname"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 187430,
+    "Name": "Bretonne Lais: Scenario Shuu Vol. 2",
+    "AlternateName": [
+      "Bretonne Lais Scenario Shuu 2 Kaname"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 187431,
+    "Name": "Bretonne Lais: Scenario Shuu Vol. 3",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 125631,
+    "Name": "Bubble Bobble",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125825,
+    "Name": "Buster",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 185740,
+    "Name": "Byakuya Monogatari: Winchester Ke no Matsuei",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189843,
+    "Name": "C-ONZ",
+    "AlternateName": [
+      "C-On Z"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184318,
+    "Name": "Cal",
+    "AlternateName": [
+      "Cal Eien No Bishoujotachi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157436,
+    "Name": "Cal II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126918,
+    "Name": "Cameltry",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187432,
+    "Name": "Campaign Hen Daisenryaku II: Sakusen Betsu Map",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 157437,
+    "Name": "Can Can Bunny",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157438,
+    "Name": "Can Can Bunny Extra",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157441,
+    "Name": "Can Can Bunny Premiere",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157442,
+    "Name": "Can Can Bunny Superior",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185794,
+    "Name": "Carat",
+    "AlternateName": [
+      "Carat: Magical Block",
+      "Magical Block Carat"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157443,
+    "Name": "Caroll ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157445,
+    "Name": "Casablanca Ni Ai Wo Satsujinsha Ha Jikuu Wo Koete",
+    "AlternateName": [
+      "Casablanca ni Ai o"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157446,
+    "Name": "Castles",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157447,
+    "Name": "Cat's Part-1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189686,
+    "Name": "Caterpi",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189713,
+    "Name": "Celcion 68000",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189764,
+    "Name": "Celia",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189821,
+    "Name": "Cha Cha Fighter V",
+    "AlternateName": [
+      "Chacha Fighter V"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189822,
+    "Name": "Chaos Angels",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157416,
+    "Name": "Chase H.Q.",
+    "AlternateName": [
+      "Chase HQ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189823,
+    "Name": "Chijou Ikusa",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 186172,
+    "Name": "Chinmoku no Kantai",
+    "AlternateName": [
+      "Chinmoku no Kantai: The Silent Service",
+      "Silent Service: Silence of the Fleet"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129077,
+    "Name": "Cho Ren Sha 68K",
+    "AlternateName": [
+      "Chourensha 68K"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189825,
+    "Name": "Chotto H Na Daihinmin",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189826,
+    "Name": "Chotto Local Rule Na Mine Sweeper Hun De Oshimai!!",
+    "AlternateName": [
+      "Chotto Local Rule na Minesweeper: Funde Oshimai!!"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189829,
+    "Name": "Chou Bakudan Otoko Densetsu",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 185833,
+    "Name": "Chou Bangai Seifuku Zukan+",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189830,
+    "Name": "Choujin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157600,
+    "Name": "Chuka Taisen",
+    "AlternateName": [
+      "Cloud Master"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185873,
+    "Name": "Cinderella Perudue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189834,
+    "Name": "City Connection",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189840,
+    "Name": "Clear Lap",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 183462,
+    "Name": "Code-Zero",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185891,
+    "Name": "Collector D",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185892,
+    "Name": "Collector D: Bangaihen",
+    "AlternateName": [
+      "Collector D Bangai-hen",
+      "Collector D Bangai-hen - Gokuraku Dainishi Chiku Sales Daisakusen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157448,
+    "Name": "Columns",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189841,
+    "Name": "Command X Ray",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157449,
+    "Name": "Continental",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157450,
+    "Name": "Cosmic Psycho",
+    "AlternateName": [
+      "Cosmic Psyco"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189857,
+    "Name": "Cosmo Gang: The Puzzle",
+    "AlternateName": [
+      "Cosmo Gang The Puzzle Modoki"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 144219,
+    "Name": "Cotton",
+    "AlternateName": [
+      "Cotton: Fantastic Night Dreams",
+      "Fantastic Night Dreams: Cotton"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189896,
+    "Name": "Cranked Arrow",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157451,
+    "Name": "Crescent",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157452,
+    "Name": "Crescent Moon Girl",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189897,
+    "Name": "Cross Fire EX",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189907,
+    "Name": "Crystal Tower",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189908,
+    "Name": "Cuarto",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 151397,
+    "Name": "Cueb Runner",
+    "AlternateName": [
+      "Cube Runner"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144227,
+    "Name": "Cyber Core",
+    "AlternateName": [
+      "Cyber-Core"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189915,
+    "Name": "Cyber Field",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 183466,
+    "Name": "Cyberblock Metal Orange EX",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189922,
+    "Name": "Cybermission",
+    "AlternateName": [
+      "Cyber Mission"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189925,
+    "Name": "Cynthia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157500,
+    "Name": "D-Return",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187495,
+    "Name": "D.P.S. SG Set 2",
+    "AlternateName": [
+      "D.P.S. SG System Ver 2",
+      "Dream Program System SG Set 2"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 189817,
+    "Name": "D.P.S. SG Set 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157486,
+    "Name": "D.P.S: Dream Program System",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189935,
+    "Name": "Dai Fugou Gakuen",
+    "AlternateName": [
+      "Daifugo Gakuen"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 185737,
+    "Name": "Daikairei Nankai no Shitou Gentei Okaidokuban",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185611,
+    "Name": "Daikairei: Dai Nippon Teikoku Gentei Okaidokuban",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185907,
+    "Name": "Daikairei: Dai Nippon Teikoku Kaigun no Kiseki",
+    "AlternateName": [
+      "Daikairei: Dainippon Teikoku Kaigun no Kiseki",
+      "Taikairei Dainihon Teikoku Kaigun No Kisaki"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185921,
+    "Name": "Daikairei: Nankai no Shitou",
+    "AlternateName": [
+      "Taikairei Nankai No Shitou"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185925,
+    "Name": "Daikairei: Nankai no Shitou Tsuika Scenario",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 185927,
+    "Name": "Daikairei: Power Kit to Shin Scenario Make Kit",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 185940,
+    "Name": "Daikairei: Tsuika Scenario",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 186160,
+    "Name": "Daikoku Jidai",
+    "AlternateName": [
+      "Daikōkai Jidai: Gaiden",
+      "Daikoukai Jidai",
+      "Uncharted Waters"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186161,
+    "Name": "Daikoukai Jidai II",
+    "AlternateName": [
+      "New Horizons"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126917,
+    "Name": "Daimakaimura",
+    "AlternateName": [
+      "Daimakaimura",
+      "Dai Makai-Mura",
+      "Ghouls 'N Ghosts"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189936,
+    "Name": "Daisenryaku II Unit Editor",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 157457,
+    "Name": "Daisenryaku II: Campaign Version",
+    "AlternateName": [
+      "Campaign-ban Daisenryaku II",
+      " Campaign Hen Daisenryaku II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187580,
+    "Name": "Daisenryaku III '90",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187581,
+    "Name": "Daisenryaku III '90 Map Collection Vol. 1",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 187583,
+    "Name": "Daisenryaku III '90 Map Collection Vol. 2",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 157458,
+    "Name": "Dalk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189940,
+    "Name": "Damage Fight II+",
+    "AlternateName": [
+      "Damage Fight II"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189957,
+    "Name": "Dancing Express",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189958,
+    "Name": "Danger Area",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189959,
+    "Name": "Dariball",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189723,
+    "Name": "Darius",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189724,
+    "Name": "Darius Dokomade Tatakaemasuka",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189725,
+    "Name": "Darius Extra Version",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187584,
+    "Name": "Dark Odyssey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157459,
+    "Name": "Darwin's Dilemma",
+    "AlternateName": [
+      "ダーウィンズ ジレンマ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186878,
+    "Name": "Dash Yarou",
+    "AlternateName": [
+      "Rally Bike"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187585,
+    "Name": "Datenshi Kyouko",
+    "AlternateName": [
+      "Datenshi Kyouko Part I"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187588,
+    "Name": "Dead of the Brain",
+    "AlternateName": [
+      "Nightmare Collection: Dead of the Brain - Shiryō no Sakeb",
+      "Shiryō no Sakebi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157461,
+    "Name": "Death Bringer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189960,
+    "Name": "Death Fighter V2",
+    "AlternateName": [
+      "Death Fighter"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 151455,
+    "Name": "Deflektor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189963,
+    "Name": "Delta Arm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187661,
+    "Name": "Dennou Sakka",
+    "AlternateName": [
+      "Cyber Writer",
+      "Cyber Writer: An Adventure Game Interpreter"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189290,
+    "Name": "Desperado",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157464,
+    "Name": "Detana! Twin Bee",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189964,
+    "Name": "Devil Chain",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157462,
+    "Name": "DE・JA",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187587,
+    "Name": "De・Ja II",
+    "AlternateName": [
+      "De-Ja II",
+      "De-Ja II - Kizashi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 450597,
+    "Name": "Diamond Explorer II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144220,
+    "Name": "Die Bahnwelt",
+    "AlternateName": [
+      "Bahnwelt, Die"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157466,
+    "Name": "Dino Land",
+    "AlternateName": [
+      "Chō Tōryū Retsuden Dino Land",
+      "Chou Touryuu Retsuden Dino Land",
+      " Chou Tour Yuu Retsuden Dino Land"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186162,
+    "Name": "DIOS",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151464,
+    "Name": "Direct-X",
+    "AlternateName": [
+      "Direct X"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 183467,
+    "Name": "Dive On",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189967,
+    "Name": "Dive On 2",
+    "AlternateName": [
+      "Dive On II"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189969,
+    "Name": "Dog Fight!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187663,
+    "Name": "Doki Doki Card League",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157479,
+    "Name": "Dome",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189730,
+    "Name": "Door Door",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157480,
+    "Name": "DOR",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157484,
+    "Name": "DOR Special Edition: Sakigake",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157481,
+    "Name": "DOR: Part 2",
+    "AlternateName": [
+      "DOR 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157482,
+    "Name": "DOR: Part 3 ",
+    "AlternateName": [
+      "DOR 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157483,
+    "Name": "DOR: Special Edition '93",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189970,
+    "Name": "Dorix",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157485,
+    "Name": "Double Eagle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187672,
+    "Name": "Double Eagle: Tricky Hole",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 189971,
+    "Name": "Double Target",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157417,
+    "Name": "Downtown Nekketsu Monogatari",
+    "AlternateName": [
+      "River City Ransom"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157501,
+    "Name": "Dr. Stop!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157487,
+    "Name": "Dracula Hakushaku",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187674,
+    "Name": "Dragon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187696,
+    "Name": "Dragon City X Shitei",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189972,
+    "Name": "Dragon Cross",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157489,
+    "Name": "Dragon Eyes",
+    "AlternateName": [
+      "Dragon Eyes: The Space Opera"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157490,
+    "Name": "Dragon Knight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157491,
+    "Name": "Dragon Knight 4",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157492,
+    "Name": "Dragon Knight II",
+    "AlternateName": [
+      "Dragon Knight 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157591,
+    "Name": "Dragon Knight III",
+    "AlternateName": [
+      "Knights of Xentar"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189977,
+    "Name": "Dragon Province",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189978,
+    "Name": "Dragon Quest",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157493,
+    "Name": "Dragon Slayer: The Legend of Heroes",
+    "AlternateName": [
+      "Dragon Slayer: Eiyuu Densetsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157494,
+    "Name": "Dragon Spirit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157495,
+    "Name": "Dragon Wars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157499,
+    "Name": "Drakkhen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157496,
+    "Name": "Dream Program System SG",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157497,
+    "Name": "Dream Program System SG Set 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157498,
+    "Name": "Dream Program System SG set 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190024,
+    "Name": "Drinky & Smokey",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190026,
+    "Name": "Duel Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190031,
+    "Name": "Duel Fighter 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157502,
+    "Name": "Dungeon Master",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184321,
+    "Name": "Dungeon Master: Kaosu no Gyakushū",
+    "AlternateName": [
+      "Dungeon Master: Chaos Strikes Back Expansion Set #1"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 190035,
+    "Name": "Dungeon Seekers",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157503,
+    "Name": "Dynamite Duke",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157478,
+    "Name": "Dōkyūsei",
+    "AlternateName": [
+      "Doukyuusei"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187763,
+    "Name": "Eight Lakes G.C.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157504,
+    "Name": "Eikan Ha Kimi Ni Koukou Yakyuu Zenkokutaikai",
+    "AlternateName": [
+      "Eikan wa Kimi ni: Koukou Yakyuu Zenkoku Taikai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190039,
+    "Name": "Elrin Da! Magazine Vol. 2 Quiz Uchuu Tai Sakusen",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157505,
+    "Name": "Emerald Densetsu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157506,
+    "Name": "Emerald Dragon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187765,
+    "Name": "Endan Genpei Souranki: Irohanihoheto",
+    "AlternateName": [
+      "Endan Genpei Souranki: Irowanioedo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187767,
+    "Name": "Endan Rekishi Emaki: Nukata no Ookimi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187789,
+    "Name": "Endan Tokugawa Kouryuuki Gorakuin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187790,
+    "Name": "Entführer",
+    "AlternateName": [
+      "Entfuhrer: Yousei Yuukai Jiken",
+      "Entfuhrer: Yousei Yuuka Jikken"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187791,
+    "Name": "Europa Sensen",
+    "AlternateName": [
+      "Europe Sensen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187810,
+    "Name": "Evil Stone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190045,
+    "Name": "Excitebike",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187818,
+    "Name": "eXOn",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157507,
+    "Name": "Exterlien",
+    "AlternateName": [
+      "Exterlian"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190055,
+    "Name": "Ezoris",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190056,
+    "Name": "F-1 Fastest Lap",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157508,
+    "Name": "F-15 Strike Eagle II ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186620,
+    "Name": "F-15 Strike Eagle II: Operation Desert Storm Scenario Disk",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 190098,
+    "Name": "Fa-Mass",
+    "AlternateName": [
+      "Famass",
+      "Fa･Mass"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190099,
+    "Name": "Fancy Qix",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190100,
+    "Name": "Fantasy Shooting",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 156924,
+    "Name": "Fantasy Zone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187847,
+    "Name": "Far Side Moon: Chikyuu Boueigun 2",
+    "AlternateName": [
+      "Far Side Moon Chikyuu Boueidan 2",
+      "Far Side Moon: The Earth Self-Defense Force II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190101,
+    "Name": "Fevrie",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136257,
+    "Name": "Final Fight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190102,
+    "Name": "Firia",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190104,
+    "Name": "First Blow",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190105,
+    "Name": "First Crisis Ma Jin No Toubou",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190106,
+    "Name": "First Main Dish Pasta",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190107,
+    "Name": "First Mission II: Final Mission",
+    "AlternateName": [
+      "Final Mission: First Mission 2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157513,
+    "Name": "First Queen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157514,
+    "Name": "First Queen II",
+    "AlternateName": [
+      "First Queen II: Sabaku no Joō",
+      "First Queen II: Sabaku no Joou"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190108,
+    "Name": "Flame Wing",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190109,
+    "Name": "Flaming Dart",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157515,
+    "Name": "Flappy 2: The Resurrection of Blue Star",
+    "AlternateName": [
+      "Flappy 2 Blue Star Fukkatsu No Hi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190110,
+    "Name": "Flipull: An Exciting Cube Game",
+    "AlternateName": [
+      "Flipull"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190175,
+    "Name": "Fly",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190176,
+    "Name": "Fly Shooters",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190188,
+    "Name": "Formula X",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190189,
+    "Name": "Formula X Yosen Han",
+    "AlternateName": [
+      "Formula X Tokubetsu Han"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190190,
+    "Name": "Fortress Attack",
+    "AlternateName": [
+      "The World of X68000: Fortress Attack & GJ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190192,
+    "Name": "Forty-One",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190195,
+    "Name": "Four'll Fall",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157516,
+    "Name": "Foxy 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190197,
+    "Name": "Frisky Tom",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190202,
+    "Name": "Frog",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190232,
+    "Name": "Frogger",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187846,
+    "Name": "Fruits Field",
+    "AlternateName": [
+      "Fruits Fields"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190233,
+    "Name": "FSS Fantasy Saga System",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184712,
+    "Name": "Full Throttle",
+    "AlternateName": [
+      "Top Speed"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190235,
+    "Name": "Fushigi Densetsu",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157517,
+    "Name": "Fushigi no Umi no Nadia",
+    "AlternateName": [
+      "Fushigi no Umi no Nadia: The Secret of the Blue Water"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157518,
+    "Name": "Future Wars: Toki no Boukensha",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157512,
+    "Name": "FZ Senki Axis",
+    "AlternateName": [
+      "Final Zone"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187848,
+    "Name": "G.R.: Gravity Response",
+    "AlternateName": [
+      "G.R. Gravity Responce"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190237,
+    "Name": "Gaia Fighter",
+    "AlternateName": [
+      "Gaia Fighter (v2.5)"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190272,
+    "Name": "Gaiarm",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157519,
+    "Name": "Gakuen Bomber",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186621,
+    "Name": "Gakuen Toshi Z",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190273,
+    "Name": "Gal Mind 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 423846,
+    "Name": "Galaga",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157520,
+    "Name": "Galaga '88",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190275,
+    "Name": "Galaxian",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190276,
+    "Name": "Galaxian 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190295,
+    "Name": "Galaxian X68K",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190294,
+    "Name": "Galaxy Wars",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190296,
+    "Name": "Galseed",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187854,
+    "Name": "Game Jang",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190310,
+    "Name": "Game.x",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187855,
+    "Name": "Gamma Planet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190311,
+    "Name": "Ganbare! Paichan",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190277,
+    "Name": "Gardis Light",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157510,
+    "Name": "Garou Densetsu",
+    "AlternateName": [
+      "Fatal Fury",
+      "Garou Densetsu: Shukumei no Tatakai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 141507,
+    "Name": "Garou Densetsu 2",
+    "AlternateName": [
+      "Garou Densetsu 2: Aratanaru Tatakai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157511,
+    "Name": "Garou Densetsu Special",
+    "AlternateName": [
+      "Fatal Fury Special"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157521,
+    "Name": "Gaudi: Barcelona no Kaze",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190366,
+    "Name": "Gedou Densetsu",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190367,
+    "Name": "Gedou Retsuden",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190368,
+    "Name": "Gemdrop",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 156925,
+    "Name": "Gemini Wing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153472,
+    "Name": "Genocide",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136256,
+    "Name": "Genocide 2: Master of the Dark Communion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157523,
+    "Name": "Genpei Tōma Den",
+    "AlternateName": [
+      "Genpei Toumaden"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140404,
+    "Name": "Geograph Seal",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190380,
+    "Name": "Get Ready",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190381,
+    "Name": "Getsumen Nanchakuriku Game",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189184,
+    "Name": "Ginga Eiyuu Densetsu: Power-Up & Scenario Shuu",
+    "AlternateName": [
+      "Ginga Eiyū Densetsu: Power-Up & Scenario Shuu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157524,
+    "Name": "Ginga Eiyū Densetsu",
+    "AlternateName": [
+      "Ginga Eiyuu Densetsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157525,
+    "Name": "Ginga Eiyū Densetsu II ",
+    "AlternateName": [
+      "Ginga Eiyuu Densetsu II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187856,
+    "Name": "Ginga Eiyū Densetsu II DX+ Set",
+    "AlternateName": [
+      "Ginga Eiyuu Densetsu II DX+ Kit",
+      "Ginga Eiyuu Densetsu II DX+ Set"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187954,
+    "Name": "Ginga Eiyū Densetsu III",
+    "AlternateName": [
+      "Ginga Eiyuu Densetsu III",
+      "Legend of Galactic Heroes III"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187801,
+    "Name": "Girls Paradise: Rakuen no Tenshitachi",
+    "AlternateName": [
+      "Girls Paradise: Rakuen no Tenshi Tachi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157526,
+    "Name": "Gize! XIX",
+    "AlternateName": [
+      "Giza! XIX",
+      "XIX!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190447,
+    "Name": "Glacier",
+    "AlternateName": [
+      "Glacier (Otameshi Version)"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187956,
+    "Name": "Goddess' Blazon",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187957,
+    "Name": "Goku: Jouseki Shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157527,
+    "Name": "Gradius",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156888,
+    "Name": "Gradius II: GOFER no Yabō",
+    "AlternateName": [
+      "Gradius II Gofer no Yabou",
+      "Vulcan Venture"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 474235,
+    "Name": "Gradius: Spacial",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 187958,
+    "Name": "Gram Cats 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157528,
+    "Name": "Granada",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184742,
+    "Name": "Grandi Florum: Mischeif of Iveris",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190450,
+    "Name": "Grobda",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188064,
+    "Name": "Ground Master: Ushinawareta Takara Shu no Densetsu",
+    "AlternateName": [
+      "Ground Master: Ushinawareta Houju no Densetsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188067,
+    "Name": "Group X",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190460,
+    "Name": "Guardian",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190461,
+    "Name": "Guardians",
+    "AlternateName": [
+      "Guardians (Web Release Ver.)"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157529,
+    "Name": "Guerrière Lyewärd",
+    "AlternateName": [
+      "Guerriere Lyeward"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157530,
+    "Name": "Gunship: The Helicopter Simulation",
+    "AlternateName": [
+      "Gunship"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190462,
+    "Name": "Gyaos",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187803,
+    "Name": "Hacchake Ayayo-san",
+    "AlternateName": [
+      "Hacchake Ayayosan Pro68K",
+      "Hatchake Ayayo-san Pro-68K"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187802,
+    "Name": "Hacchake Ayayo-san 2: Ikenai Holiday",
+    "AlternateName": [
+      "Ayayo's Love Affair",
+      "Hacchake Ayatosan II Ikenai Holiday",
+      "Hacchake Ayayo-san II: Ikenai Holiday",
+      "Hacchake Ayayosan II: Ikenai Holiday",
+      "Hatchake Ayayo-san II: Ikenai Holiday"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187804,
+    "Name": "Hacchake Ayayo-san 3: Watashi, Icchatta n' desu",
+    "AlternateName": [
+      "Ayayo's After Life",
+      "Hacchake Ayayosan 3: Utashi, Icchatan Desu",
+      "Hacchake Ayayo-san III",
+      "Hatchake Ayayo-san III: Watashi, Itchattandesu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190463,
+    "Name": "Haita Tsuun Dash",
+    "AlternateName": [
+      "Haita Tsuun Dasshuu"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190464,
+    "Name": "Hakobune Ni Notte",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188075,
+    "Name": "Hana Yori Dango",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188076,
+    "Name": "Hana Yori Dango 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184817,
+    "Name": "Hanafuda Hourouki",
+    "AlternateName": [
+      "Hanafuda Hourou"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189185,
+    "Name": "Hanafuda Tengoku",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188082,
+    "Name": "Hare Nochi Oosawagi!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190465,
+    "Name": "Hatenkou",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188085,
+    "Name": "Heart of Saphilamun",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157539,
+    "Name": "Heavy Nova",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190466,
+    "Name": "Hellhound",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190505,
+    "Name": "Hetzer",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187805,
+    "Name": "Himitsu no Hanazono",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188087,
+    "Name": "Hiroshi II",
+    "AlternateName": [
+      "Hiroshi 2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190513,
+    "Name": "Hissatsu Yuusha Tsuitoshi",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188086,
+    "Name": "History of Elthlead",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190514,
+    "Name": "Hitomi Zaka",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190515,
+    "Name": "Hori Hori Ume Ume",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189186,
+    "Name": "Horror of Cridewell",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186622,
+    "Name": "Hoshi no Suna Monogatari",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186623,
+    "Name": "Hoshi no Suna Monogatari 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190516,
+    "Name": "Hot Jump",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 182381,
+    "Name": "Hotel Wars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186630,
+    "Name": "Houma Hunter Lime Dai-01-Wa",
+    "AlternateName": [
+      "Hōma Hunter Lime Dai-1-Wa",
+      "Houma Hunter Lime 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186689,
+    "Name": "Houma Hunter Lime Dai-02-Wa",
+    "AlternateName": [
+      "Hōma Hunter Lime Dai-2 Wa",
+      "Houma Hunter Lime 2",
+      "Jewel Bem Hunter Lime Vol. 02"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186692,
+    "Name": "Houma Hunter Lime Dai-03-Wa",
+    "AlternateName": [
+      "Hōma Hunter Lime Dai-3 Wa",
+      "Houma Hunter Lime 3",
+      "Jewel Bem Hunter Lime Vol. 03"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186694,
+    "Name": "Houma Hunter Lime Dai-04-Wa",
+    "AlternateName": [
+      "Hōma Hunter Lime Dai-4 Wa",
+      "Houma Hunter Lime 4"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186732,
+    "Name": "Houma Hunter Lime Dai-05-Wa",
+    "AlternateName": [
+      "Hōma Hunter Lime Dai-5 Wa",
+      "Houma Hunter Lime 5"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186733,
+    "Name": "Houma Hunter Lime Dai-06-Wa",
+    "AlternateName": [
+      "Hōma Hunter Lime Dai-6 Wa",
+      "Houma Hunter Lime 6"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186734,
+    "Name": "Houma Hunter Lime Dai-07-Wa",
+    "AlternateName": [
+      "Hōma Hunter Lime Dai-7 Wa",
+      "Houma Hunter Lime 7"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186743,
+    "Name": "Houma Hunter Lime Dai-08-Wa",
+    "AlternateName": [
+      "Hōma Hunter Lime Dai-8 Wa",
+      "Houma Hunter Lime 8"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186744,
+    "Name": "Houma Hunter Lime Dai-09-Wa",
+    "AlternateName": [
+      "Hōma Hunter Lime Dai-9 Wa",
+      "Houma Hunter Lime 9"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186629,
+    "Name": "Houma Hunter Lime Dai-10 Wa",
+    "AlternateName": [
+      "Hōma Hunter Lime Dai-10 Wa",
+      "Houma Hunter Lime 10"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186633,
+    "Name": "Houma Hunter Lime Dai-11-Wa",
+    "AlternateName": [
+      "Hōma Hunter Lime Dai-11 Wa",
+      "Houma Hunter Lime 11"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186687,
+    "Name": "Houma Hunter Lime Dai-12-Wa",
+    "AlternateName": [
+      "Hōma Hunter Lime Dai-12 Wa",
+      "Houma Hunter Lime 12"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190517,
+    "Name": "Houseki Tsukai Jewel Master",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 184713,
+    "Name": "How Many Robot",
+    "AlternateName": [
+      "HR: How Many Robot"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190521,
+    "Name": "Hydlide II: Shine of Darkness",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 186746,
+    "Name": "If",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186749,
+    "Name": "If 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186750,
+    "Name": "If 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190522,
+    "Name": "Iinoyama No Oishii",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190523,
+    "Name": "Ika Blade",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190524,
+    "Name": "Ikkaku Toushi Cecil",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157540,
+    "Name": "Illumina!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 163463,
+    "Name": "Illumination LASER",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 157541,
+    "Name": "Illusion City: Gen'ei Toshi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157542,
+    "Name": "Image",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157544,
+    "Name": "Image Fight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157543,
+    "Name": "Image II",
+    "AlternateName": [
+      "Image 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188091,
+    "Name": "Imitation wa Ai Senai",
+    "AlternateName": [
+      "Imitation Ha Ai Senai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188092,
+    "Name": "Imperial Force",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157545,
+    "Name": "Inindo: Way of the Ninja",
+    "AlternateName": [
+      "Inindou: Datou Nobunaga"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190525,
+    "Name": "Integral Arm",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157546,
+    "Name": "Ishidou",
+    "AlternateName": [
+      "Ishidō: The Way of Stones"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157547,
+    "Name": "Ishin no Arashi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187807,
+    "Name": "Jack Nicklaus Course Data Vol. 1: '89 Sandai Major Taikai Kaisai Course Hen",
+    "AlternateName": [
+      "Jack Nicklaus presents The Major Championship Courses of 1989"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 187808,
+    "Name": "Jack Nicklaus presents The International Course Disk",
+    "AlternateName": [
+      "Jack Nicklaus Course Data Vol. 2: International Hen"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 186751,
+    "Name": "Jack Nicklaus' Greatest 18 Holes of Major Championship Golf",
+    "AlternateName": [
+      "Jack Nicklaus' Championship Golf",
+      "Jack Nicklaus' Golf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190526,
+    "Name": "Jaleck Expert-68K",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190532,
+    "Name": "Jammes",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157561,
+    "Name": "Jan Jaka Jan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188093,
+    "Name": "Jane",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188139,
+    "Name": "Jangou 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188146,
+    "Name": "Jangou 2",
+    "AlternateName": [
+      "Jangou 2 Kyouchinouban",
+      "Jangou 2: Kyouchinou-ban"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188147,
+    "Name": "Janshin Quest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190533,
+    "Name": "Japan 2136 Nihon Gokei",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190534,
+    "Name": "Jastis",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190537,
+    "Name": "Jeena No Taibouken",
+    "AlternateName": [
+      "Jeena no Daibouken"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157562,
+    "Name": "Jesus II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188149,
+    "Name": "Jissen Billiards",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188153,
+    "Name": "Jissen Igo Taikyoku: Gokichi-Kun Shokyuu Jou",
+    "AlternateName": [
+      "GoKichikun"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157564,
+    "Name": "Joker II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188166,
+    "Name": "Joshi Kousei Idol: Osanadzuma Funsenki",
+    "AlternateName": [
+      "Joshi Kōsei Idol: Osanadzuma Funsenki",
+      "Joshikousei Idol Osanazuma Funsenki"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157565,
+    "Name": "Joshua",
+    "AlternateName": [
+      "Isekai Denshou Joshua"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190539,
+    "Name": "Jotei Senki 1: Queen Edition",
+    "AlternateName": [
+      "Jotei Senki: Queen Edition"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190540,
+    "Name": "Jotei Senki 2: Legend of Heroines",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190543,
+    "Name": "Jotei Senki 3: The Queen of Fighters",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190545,
+    "Name": "Jotei Senki 4: Heroines Forever",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190546,
+    "Name": "Jumping Simon",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190549,
+    "Name": "Kachoufuugetsu Gaiden",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188154,
+    "Name": "Kaerimichi wa Kiken ga Ippai",
+    "AlternateName": [
+      "Kaerimichi Ha Kiken Ga Ippai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190657,
+    "Name": "Kaisen Game Daa!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190659,
+    "Name": "Kaizoku",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157566,
+    "Name": "Karei naru Jinsei: Mina-san no okage desu",
+    "AlternateName": [
+      "Kareinaru Jinsei: Mina-San no Okage Desu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190660,
+    "Name": "Karou Densetsu",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190661,
+    "Name": "Karou Densetsu Honban",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190662,
+    "Name": "Karou Densetsu Special",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157567,
+    "Name": "Kawarazakike no Ichizoku",
+    "AlternateName": [
+      "Kawaharazaki Ie No Ichizoku",
+      "Kawarazaki Ke no Ichizoku"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157568,
+    "Name": "Keeper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188192,
+    "Name": "Kerakera Boshi",
+    "AlternateName": [
+      "Kera Kera Hoshi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188202,
+    "Name": "Kibun wa Pastel Touch!",
+    "AlternateName": [
+      "Kibun Ha Pastel Touch",
+      "Kibun wa Pastel Tacchi! Abu nai Gakuen Hen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157570,
+    "Name": "Kikou Shidan",
+    "AlternateName": [
+      "Kikō Shidan: Panzer Division"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157571,
+    "Name": "Kimi Dake ni Ai o... ",
+    "AlternateName": [
+      "Kimi Dake Ni Ai Wo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456680,
+    "Name": "Kindan no Paradise",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190663,
+    "Name": "King Ou II: The Kick Master",
+    "AlternateName": [
+      "Kick Ou II: The Kick Master"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188199,
+    "Name": "King's Dungeon",
+    "AlternateName": [
+      "King's Dungeon; The Story of Heroes"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190664,
+    "Name": "Kishikaisei Taiho Shichimauzo Hyoukahan",
+    "AlternateName": [
+      "Kishikaisei Taiho Shichimauzo Hyouka Ban"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188210,
+    "Name": "Kiss of Murder: Satsui no Seppun",
+    "AlternateName": [
+      "J.B. Harold Manhattan Requiem Kiss of Murder"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184743,
+    "Name": "Kitahei 68K",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187809,
+    "Name": "Kiwame",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157574,
+    "Name": "Klax",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190665,
+    "Name": "Knight Arena",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 155918,
+    "Name": "Knight Arms: The Hyblid Framer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188207,
+    "Name": "Kobe Renai Monogatari",
+    "AlternateName": [
+      "Koube Renai Monogatari",
+      "The Love Story in Kobe"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188211,
+    "Name": "Kohakuiro no Yuigon: Seiyou Karuta Renzoku Satsujin Jiken",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188217,
+    "Name": "Kokuren Uchuu Gun Shikan Gakkou: Saotome Gakuen Nyuugaku Annai",
+    "AlternateName": [
+      "Saotome Gakuen Nyuugaku Annai",
+      "Saotome Military Academy of U.N. Space Force"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188238,
+    "Name": "Konyamo Asama de Powerful Mahjong 2",
+    "AlternateName": [
+      "Kon'ya mo Asamade Powerful Mahjong 2",
+      "Konya Mo Asa Made Powerful Mahjongg 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190666,
+    "Name": "Kora Kora",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188241,
+    "Name": "Koroshi no Dress 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186919,
+    "Name": "Kouryuuki",
+    "AlternateName": [
+      "Rise of the Phoenix"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188243,
+    "Name": "Ku2",
+    "AlternateName": [
+      "Ku²"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190667,
+    "Name": "Ku2 Front Row",
+    "AlternateName": [
+      "Ku² Front Row"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190696,
+    "Name": "Kudoki Mataoshiemasu II: Kind Gal's",
+    "AlternateName": [
+      "Kind Gal's: Kudokikata Oshiemasu II",
+      "Kudokikata Oshiemasu II: Kind Gal's"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188259,
+    "Name": "Kudokikata Oshiemasu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188360,
+    "Name": "Kudokikata Oshiemasu Part II: Kind Gals",
+    "AlternateName": [
+      "Kudokikata Oshiemasu II: Kind Gal's"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190697,
+    "Name": "Kuru Kuru Puzzle",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157592,
+    "Name": "Kurutta Kajitsu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156926,
+    "Name": "Kyuukyoku Tiger",
+    "AlternateName": [
+      "Twin Cobra"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157593,
+    "Name": "Kyōran no Ginga: Schwarzschild",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157609,
+    "Name": "L Elle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157611,
+    "Name": "L'Empereur",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190698,
+    "Name": "La Princesse Croissant",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157594,
+    "Name": "Lagoon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188371,
+    "Name": "Lam-Mal",
+    "AlternateName": [
+      "Lam Mal"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190699,
+    "Name": "Lamp",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157595,
+    "Name": "Laplace no Ma ",
+    "AlternateName": [
+      "Diable de Laplace"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157608,
+    "Name": "Last Armageddon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132734,
+    "Name": "Last Battalion",
+    "AlternateName": [
+      "Last Batallion"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190700,
+    "Name": "Laydock",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188379,
+    "Name": "Leading Company",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157610,
+    "Name": "Lemmings",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188380,
+    "Name": "Lenam: Sword of Legend",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190578,
+    "Name": "Level Point",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190701,
+    "Name": "Lexus 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189210,
+    "Name": "Libido 7",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157613,
+    "Name": "Life & Death",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157615,
+    "Name": "Lightning Vaccus: The Knight of Iron",
+    "AlternateName": [
+      "Lightning Bacchus"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190702,
+    "Name": "Lime Light",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157616,
+    "Name": "Lipstick Adventure ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157617,
+    "Name": "Lipstick Adventure 2 ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157618,
+    "Name": "Lipstick Adventure 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190703,
+    "Name": "Little Chinese",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190704,
+    "Name": "Little Chinese Dash",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190705,
+    "Name": "Little Chinese Final Edition",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190706,
+    "Name": "Lock On 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190707,
+    "Name": "Lock On 3",
+    "AlternateName": [
+      "LOCK ON!3"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190708,
+    "Name": "Lode Runner",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188381,
+    "Name": "Lodoss Tou Senki II: Goshiki no Maryuu",
+    "AlternateName": [
+      "Lodoss-Tō Senki II: Goshiki no Maryuu",
+      "Record of Lodoss War II: Goshiki no Maryū"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157619,
+    "Name": "Lodoss Tou Senki: Fukujindzuke",
+    "AlternateName": [
+      "Lodoss-Tō Senki: Fukujinzuke",
+      "Record of Lodoss War: Fukujinzuke"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188382,
+    "Name": "Lodoss-Tō Senki: Haiiro no Majo",
+    "AlternateName": [
+      "Lodoss Tou Senki: Haiiro no Majo",
+      "Record of Lodoss War: Haiiro no Majo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157620,
+    "Name": "Loop Eraser",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157621,
+    "Name": "Loopz",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157622,
+    "Name": "Lords of the Rising Sun",
+    "AlternateName": [
+      "Rising Sun"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190733,
+    "Name": "Lot Lot Lot",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189187,
+    "Name": "Lovely Horror: Ochame Na Yuurei",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188383,
+    "Name": "Lua",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188411,
+    "Name": "Lucy Shot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190734,
+    "Name": "Lunatic Fantasy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190735,
+    "Name": "Lyrical Party",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190579,
+    "Name": "Macross",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190737,
+    "Name": "Mad Gear",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 144226,
+    "Name": "Mad Stalker: Full Metal Forth",
+    "AlternateName": [
+      "Mad Stalker Full Metal Worth"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157623,
+    "Name": "Magic Knight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190738,
+    "Name": "Magical Crash",
+    "AlternateName": [
+      "Magical Clash"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 450512,
+    "Name": "Magical Shooter Putchin Pudding",
+    "AlternateName": [
+      "Mahou No Shooter Puti'n Plin"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 184853,
+    "Name": "Magical Shot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190739,
+    "Name": "Magritte",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157624,
+    "Name": "Mahjong Clinic Zoukangou",
+    "AlternateName": [
+      "Mahjong Clinic: Zōkangō"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186784,
+    "Name": "Mahjong Gensoukyoku",
+    "AlternateName": [
+      "Mahjong Fantasia",
+      "Mahjongg Gensou Kyoku"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186785,
+    "Name": "Mahjong Gensoukyoku II",
+    "AlternateName": [
+      "Mahjong Fantasia: The 2nd Stage"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188413,
+    "Name": "Mahjong Kyou Jidai Special",
+    "AlternateName": [
+      "Mahjongg Kyou Jidai Special",
+      "Mahjong Kyo Jidai Special",
+      "Mahjong Kyō Jidai Special"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188412,
+    "Name": "Mahjong Saikyou Musashi",
+    "AlternateName": [
+      "Mahjongg Saikyou Musashi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190740,
+    "Name": "Mahjong Tengoku",
+    "AlternateName": [
+      "Mahjongg Tengoku"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157625,
+    "Name": "Mahjong Yuuenchi",
+    "AlternateName": [
+      "Mahjong Yūenchi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151025,
+    "Name": "Mahou Daisakusen",
+    "AlternateName": [
+      "Magical Armageddon",
+      "Mahō Daisakusen",
+      "Sorcer Striker"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190741,
+    "Name": "Mahou No Senshi Physical Melon",
+    "AlternateName": [
+      "Mahou No Senshi Fuzzical Melon"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157629,
+    "Name": "Mai",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157630,
+    "Name": "Maison Ikkoku: Kanketsuhen special",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188418,
+    "Name": "Majinkyuu",
+    "AlternateName": [
+      "Majinguu",
+      "Majinkyū",
+      "Majinkyuu Act 1: Time Tells No Lie"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188419,
+    "Name": "Makenshi Kumiko",
+    "AlternateName": [
+      "Maken Samurai KUMIKO"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157631,
+    "Name": "Manhattan Requiem",
+    "AlternateName": [
+      "J.B. Harold Series 2 Manhattan Requiem",
+      "J.B. Harold Series #2: Manhattan Requiem: Angels Flying in the Dark"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190742,
+    "Name": "Mappy",
+    "AlternateName": [
+      "Mappy Yopino"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 126601,
+    "Name": "Marble Madness",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190743,
+    "Name": "Marble Magic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190744,
+    "Name": "Marble Panic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190745,
+    "Name": "Marble Reverser",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190746,
+    "Name": "Marble Reverser 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188420,
+    "Name": "Marchen Paradise",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157628,
+    "Name": "Marine Buster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190747,
+    "Name": "Mario Bros.",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190809,
+    "Name": "Marss",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157636,
+    "Name": "Martial Age",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185575,
+    "Name": "Master of Monsters II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157637,
+    "Name": "Mayumi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190810,
+    "Name": "MCHA",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157639,
+    "Name": "Mega lo Mania",
+    "AlternateName": [
+      "Mega-Lo-Mania"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190811,
+    "Name": "Megami De Pon",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 185635,
+    "Name": "Meikantoku II",
+    "AlternateName": [
+      "Mei kantoku Ⅱ penanto e no michi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190813,
+    "Name": "Memory Broken",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157640,
+    "Name": "Mercury: The Prime Master",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157641,
+    "Name": "Metal Eye",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184836,
+    "Name": "Metal Sight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190815,
+    "Name": "Metal Unit",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190820,
+    "Name": "Metal Unit II: Power Unit",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187673,
+    "Name": "Meurtre d'un Clown: Dokeshi Satsujin Jiken",
+    "AlternateName": [
+      "Douke Shisatsujin Jiken"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157642,
+    "Name": "Mid-Garts",
+    "AlternateName": [
+      "Mid-Garts Gold"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184709,
+    "Name": "Might and Magic Book Two: Gates to Another World!",
+    "AlternateName": [
+      "Might and Magic II: Gates to Another World"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184710,
+    "Name": "Might and Magic: Book One: Secret of the Inner Sanctum",
+    "AlternateName": [
+      "Might and Magic"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190824,
+    "Name": "Mikkun Fly!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188421,
+    "Name": "Milk Time",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157644,
+    "Name": "Mirage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190826,
+    "Name": "Missile Command 68K v2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190821,
+    "Name": "Mission For Adult",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190906,
+    "Name": "Missle Command",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187903,
+    "Name": "Misty Vol.1",
+    "AlternateName": [
+      "Misty 68K 1 Kikai Na Zenra Shitai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187904,
+    "Name": "Misty Vol.2",
+    "AlternateName": [
+      "Misty 68K 2 Unmei No Akugi No Naka De"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186788,
+    "Name": "Misty Vol.3",
+    "AlternateName": [
+      "Misty 68K 3 Satsui No Haikei"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187907,
+    "Name": "Misty Vol.4",
+    "AlternateName": [
+      "Misty 68K 4 Sora He Kikan Mono"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187909,
+    "Name": "Misty Vol.5",
+    "AlternateName": [
+      "Misty 68K 5 Utsukushiki Akuma"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187910,
+    "Name": "Misty Vol.6",
+    "AlternateName": [
+      "Misty 68K 6 Nido Me No Organ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187911,
+    "Name": "Misty Vol.7",
+    "AlternateName": [
+      "Misty 68K 7 Yami No Naka No Shikisai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188454,
+    "Name": "Mobile Suit Gundam: Classic Operation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190907,
+    "Name": "Mogura Attacker",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190908,
+    "Name": "Mokona In Space",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190909,
+    "Name": "Molo-Q",
+    "AlternateName": [
+      "モロQ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156279,
+    "Name": "Momotarou Densetsu",
+    "AlternateName": [
+      "Momotarō Densetsu",
+      "Momotarou Densetsu: Peach Boy Legend"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190910,
+    "Name": "Momotarou II: Ohimesama Ga Ippai",
+    "AlternateName": [
+      "Momotaro II: Ohime-sama ga Ippai"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190947,
+    "Name": "Mon Mon Shinkei Suijaku",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190949,
+    "Name": "Mon Mon Shinkei Suijaku 2",
+    "AlternateName": [
+      "Mon Mon Shinkei Suijaku 2 v1.10"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190950,
+    "Name": "Mon Mon Shinkei Suijaku EX",
+    "AlternateName": [
+      "Mon Mon Shinkei Suijaku EX v1.00"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190951,
+    "Name": "Monster Panic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188455,
+    "Name": "Moon Crystal",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157645,
+    "Name": "Moonlight-chan Rinshan",
+    "AlternateName": [
+      "Moonlight-Chan Rin-Shan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188456,
+    "Name": "Morita Shogi II",
+    "AlternateName": [
+      "Morita Shougi II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190953,
+    "Name": "Moritan Othello",
+    "AlternateName": [
+      "Moritan Othello v6.1"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 156936,
+    "Name": "Motos",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157646,
+    "Name": "Mugen Senshi Valis II",
+    "AlternateName": [
+      "Valis II",
+      "Valis: The Fantasm Soldier II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157647,
+    "Name": "Murder Club DX",
+    "AlternateName": [
+      "J.B. Harold Murder Club DX",
+      "Satsujin Club DX"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157648,
+    "Name": "Mutant Fighters: Death Brade",
+    "AlternateName": [
+      "Death Brade",
+      "Mutant Fighters"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157649,
+    "Name": "My Eyes!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190955,
+    "Name": "Mystery House",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157627,
+    "Name": "Märchen Maze",
+    "AlternateName": [
+      "Marchen Maze"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190956,
+    "Name": "Nageyari Sensha Kassen",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 151467,
+    "Name": "Naious",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184714,
+    "Name": "Nama Baseball '68",
+    "AlternateName": [
+      "NAMACHUUKEI 68"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188457,
+    "Name": "Namco Video Game Music Library Vol. 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190957,
+    "Name": "Naniwa Do Konjou Series Nouten Chokudake!",
+    "AlternateName": [
+      "Naniwa Dokonjou Series: Nouten Chokugeki!"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 205557,
+    "Name": "Naniwa Do Konjou Series Nouten Chokudake! 2",
+    "AlternateName": [
+      "Naniwa Do Konjou Series Bangaihen Nouten Chokudake! 2",
+      "Naniwa Dokonjou Series Bangaihen: Nouten Chokugeki! 2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190580,
+    "Name": "Naniwa Do Konjou Series Nouten Chokudake! 3",
+    "AlternateName": [
+      "Naniwa Dokonjou Series: Nouten Chokugeki! 3 The Final Stage"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190959,
+    "Name": "Nasake Muyou Fire 2!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157643,
+    "Name": "Nectaris",
+    "AlternateName": [
+      "Military Madness"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188458,
+    "Name": "Neji Shiki",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 183520,
+    "Name": "Nekketsu Koukou Dodgeball Bu Soccer Hen",
+    "AlternateName": [
+      "Nekketsu High School Dodgeball Club: Soccer Story",
+      "Nekketsu Kōkō Dodgeball Bu: Soccer Hen​"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156967,
+    "Name": "Nekketsu Koukou Dodgeball-Bu",
+    "AlternateName": [
+      "Nekketsu Koko Dodgeball-Bu",
+      "Super Dodge Ball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132740,
+    "Name": "Nemesis '90 Kai",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190961,
+    "Name": "Nemesis '93 Gradius 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190962,
+    "Name": "Nemesis '94 Gradius 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 474087,
+    "Name": "Nemesis '95 Gradius 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190966,
+    "Name": "Nervous Black Jack",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157651,
+    "Name": "Neural Gear",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188083,
+    "Name": "New 3D Golf Simulation: Harukanaru Augusta",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190967,
+    "Name": "New Bokosuka Wars",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190968,
+    "Name": "Nicoll",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188460,
+    "Name": "Niko 2",
+    "AlternateName": [
+      "Niko^2",
+      "Niko Niko"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190969,
+    "Name": "Ninin Battle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190974,
+    "Name": "Nise Dragon Quest V",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190975,
+    "Name": "Nishisansou Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188461,
+    "Name": "Noah",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190970,
+    "Name": "Noble Mind",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186873,
+    "Name": "Nobunaga no Yabou: Bushou Fuuunroku",
+    "AlternateName": [
+      "Nobunaga's Ambition: Lord of Darkness",
+      "Nobunaga's Ambition: Record of Generals in Turbulent Times",
+      "Super Nobunaga no Yabō: Bushō Fūun Roku"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186869,
+    "Name": "Nobunaga's Ambition",
+    "AlternateName": [
+      "Nobunaga no Yabou: Zenkokuban",
+      "Nobunaga No Yabou Zenkokuhan",
+      "Nobunaga no Yabō: Zenkoku Ban"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186870,
+    "Name": "Nobunaga's Ambition II",
+    "AlternateName": [
+      "Nobunaga no Yabō: Sengoku Gun'yūden",
+      "Nobunaga No Yabou Sengoku Gunyuuden"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186866,
+    "Name": "Nobunaga's Ambition: Tale of the Conqueror",
+    "AlternateName": [
+      "Nobunaga no Yabō: Haōden",
+      "Nobunaga No Yabou Hanouden"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191189,
+    "Name": "Noriko Tobimasu",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157426,
+    "Name": "Nostalgia 1907",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190971,
+    "Name": "Nouten Densetsu",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190976,
+    "Name": "Nyanko Sweeper",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187912,
+    "Name": "Oh! Hajiki!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157652,
+    "Name": "Oh! Pai",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188462,
+    "Name": "Okuman Chouja",
+    "AlternateName": [
+      "Okumanchouja"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 207503,
+    "Name": "Olteus II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188463,
+    "Name": "Ooedo Hanjouki",
+    "AlternateName": [
+      "Ooedo Hanseiki"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190972,
+    "Name": "Ora Ora Ball",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190973,
+    "Name": "Ora-Shoot",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 213309,
+    "Name": "Orange Iro no Biyaku Part II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191032,
+    "Name": "Original Games",
+    "AlternateName": [
+      "TAU Software's Original Games"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 132756,
+    "Name": "Otoko Dama",
+    "AlternateName": [
+      "Otaku Dama"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191034,
+    "Name": "Ougon No Buta",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188465,
+    "Name": "Ougon no Rashinban: Shouyou Maru San Francisco Kouro Satsujin Jiken",
+    "AlternateName": [
+      "Toudou Ryunosuke Tantei Nikki: Ougon no Rashinban: Shouyoumaru San Francisco Kouro Satsujin Jiken"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157427,
+    "Name": "Overtake",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190582,
+    "Name": "Pac-Man (ROM Hack)",
+    "AlternateName": [
+      "Pac-Man Boot change from Pac-Mania"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 126919,
+    "Name": "Pac-Mania",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191035,
+    "Name": "Pac-Men",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189188,
+    "Name": "Pachinko World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190581,
+    "Name": "Pachisuro Divels XX",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191037,
+    "Name": "Pai Koukan Kyou Kou Kan Nakoruru Hen",
+    "AlternateName": [
+      "Pai Koukan: Nakoruru Hen"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 156905,
+    "Name": "Parodius Da!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190585,
+    "Name": "Paroran",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191038,
+    "Name": "Parsec",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191039,
+    "Name": "Paruru",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188473,
+    "Name": "PasoComic Purple Cat Vol. 1: Bunny Girl Tokushuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188514,
+    "Name": "PasoComic Purple Cat Vol. 2: Hospital Tokushuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188517,
+    "Name": "PasoComic Purple Cat Vol. 3: The Onna Kyoushi Tokushuu",
+    "AlternateName": [
+      "Pasocomic Purple Cat Volume. 3: The Jokyōshi Tokushū"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188518,
+    "Name": "PasoComic PuruPuru Paradise: Santa Claus Tokushuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191059,
+    "Name": "Patariro! Game",
+    "AlternateName": [
+      "Patalliro! Game"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191060,
+    "Name": "Pensan CD",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191061,
+    "Name": "Pentaris",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157633,
+    "Name": "Phalanx",
+    "AlternateName": [
+      "Phalanx: The Enforce Fighter A-144"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157654,
+    "Name": "Phantasie III: The Wrath of Nikademus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157655,
+    "Name": "Phantasie IV: The Birth of Heroes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157656,
+    "Name": "Pias",
+    "AlternateName": [
+      "Pias: Biki Sakareta Seishun"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188522,
+    "Name": "Pinball Pinball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157658,
+    "Name": "Pinky Ponky Dai-1 Shū: Beautiful Dream",
+    "AlternateName": [
+      "Pinky Ponky: Beautiful Dream",
+      "Pinky Ponky Dai-1-Shuu: Beautiful Dream",
+      "Pinky Ponky Part 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157659,
+    "Name": "Pinky Ponky Dai-2 Shū: Twilight Games",
+    "AlternateName": [
+      "Pinky Ponky 2: Twilight Games",
+      "Pinky Ponky Dai-2-Shuu: Twilight Games",
+      "Pinky Ponky Part 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157660,
+    "Name": "Pinky Ponky Dai-3 Shū: Battle Lovers ",
+    "AlternateName": [
+      "Pinky Ponky 3: Battle Lover",
+      "Pinky Ponky Dai-3-Shuu: Battle Lovers",
+      "Pinky Ponky Part 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157657,
+    "Name": "Pipe Dream",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191086,
+    "Name": "Pipyan",
+    "AlternateName": [
+      "パイピヤン"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188527,
+    "Name": "Pitapat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191172,
+    "Name": "Pizza Busters",
+    "AlternateName": [
+      "Pizza Busters: The Final Task"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191209,
+    "Name": "Planet Investor",
+    "AlternateName": [
+      "Planet Investor v1.0"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188528,
+    "Name": "Planetary Campaign 68K",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191213,
+    "Name": "Plesea",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191214,
+    "Name": "Poker Sisters Gold",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191194,
+    "Name": "Pole To Win",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188529,
+    "Name": "Ponyon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157661,
+    "Name": "Populous",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157662,
+    "Name": "Populous II: Trials of the Olympian Gods",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186877,
+    "Name": "Populous: The Promised Lands",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 191197,
+    "Name": "Porolith",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191201,
+    "Name": "Port Tower Monogatari",
+    "AlternateName": [
+      "The Port Tower Story"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191202,
+    "Name": "Potton",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191204,
+    "Name": "Power Racing",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157634,
+    "Name": "PowerMonger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189671,
+    "Name": "Poyo Poyo",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157663,
+    "Name": "Premium",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157664,
+    "Name": "Premium 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188535,
+    "Name": "Present 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188536,
+    "Name": "Pretty Doll",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157665,
+    "Name": "Prince of Persia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157666,
+    "Name": "Princess Maker",
+    "AlternateName": [
+      "Punincess Maker"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188537,
+    "Name": "Princess wa Street Girl?",
+    "AlternateName": [
+      "Princess Ha Street Girl"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188539,
+    "Name": "PRISM 68k",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157569,
+    "Name": "Pro Soccer 68",
+    "AlternateName": [
+      "Kick Off 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157667,
+    "Name": "Pro Student G",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157668,
+    "Name": "Pro Tennis: World Court",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184820,
+    "Name": "Pro Yakkyuu World Stadium",
+    "AlternateName": [
+      "Pro Yakyū World Stadium",
+      "World Stadium"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188547,
+    "Name": "Production Manager",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187913,
+    "Name": "Professional Mahjong Gokū",
+    "AlternateName": [
+      "Professional Mahjongg Gokuu",
+      "Professional Mahjong Gokuu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191417,
+    "Name": "Profit",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191421,
+    "Name": "Project D.H.N. Vol. 1",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 134064,
+    "Name": "Prostitute Maker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191418,
+    "Name": "Prototype Fighter Assault Buster",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191419,
+    "Name": "Psycho Harrier",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191420,
+    "Name": "Puchi Puchi Pro-68K",
+    "AlternateName": [
+      "Puchipuchi Pro-68k"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188551,
+    "Name": "Puppet Show Part 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191423,
+    "Name": "Push Bon!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157669,
+    "Name": "Puyo Puyo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151468,
+    "Name": "Puzznic",
+    "AlternateName": [
+      "Puzznick"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157670,
+    "Name": "Quarterstaff: The Tomb of Setmoth",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156968,
+    "Name": "Quarth",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191496,
+    "Name": "Quest Question",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191497,
+    "Name": "Questland Stories",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157672,
+    "Name": "Quintia Road",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186171,
+    "Name": "Quiz Banchou: 3-Takun 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188552,
+    "Name": "Quiz Torimonochou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151480,
+    "Name": "R+R",
+    "AlternateName": [
+      "R Plus R",
+      " R + R "
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 156969,
+    "Name": "R-Type",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191512,
+    "Name": "Raguna",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191513,
+    "Name": "Rally-X",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157674,
+    "Name": "Rance II: Hangyaku no Shōjotachi",
+    "AlternateName": [
+      "Rance 2 Hangyaku No Shoujotachi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188553,
+    "Name": "Rance III: Leazas Kanraku",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157673,
+    "Name": "Rance: Hikari o Motomete",
+    "AlternateName": [
+      "Rance Hikari Wo Motote"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157676,
+    "Name": "Ray Gun",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191517,
+    "Name": "Raydefox Full Metal Powerdsuits",
+    "AlternateName": [
+      "Raydefox Full Metal Powerdsuits v1995.05"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191518,
+    "Name": "Rayer Shoot",
+    "AlternateName": [
+      "Rayer Shoot v1.03"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191521,
+    "Name": "Red Arms",
+    "AlternateName": [
+      "Red Arms (Nishi Yoshitaka)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184825,
+    "Name": "Reichsritter",
+    "AlternateName": [
+      "Reichsritter: Teikoku Kishidan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188554,
+    "Name": "Reinforcer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157678,
+    "Name": "Relics",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191665,
+    "Name": "Relics: Ankoku Yousai",
+    "AlternateName": [
+      "Relics: Darkness Fort"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188555,
+    "Name": "Review: Jashin Fukkatsu",
+    "AlternateName": [
+      "Review Jashin Fukkastu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157681,
+    "Name": "Ring Master I: The Shadow of Filias",
+    "AlternateName": [
+      "Ring Master: The Shadow of Filias"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157680,
+    "Name": "Ring Master II: Forget You Not, Evermore",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189063,
+    "Name": "Rinne Tenshou Reversible Game: Tanba",
+    "AlternateName": [
+      "Rinne Tensei Reversible Game Tanba",
+      "Tanba"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186920,
+    "Name": "Road Blaster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188556,
+    "Name": "Robot Construction R.C.",
+    "AlternateName": [
+      "R.C. Robot Construction"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157428,
+    "Name": "Rogue Alliance",
+    "AlternateName": [
+      "Realms of Darkness"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186921,
+    "Name": "Romance of the Three Kingdoms",
+    "AlternateName": [
+      "Sangokushi",
+      "San Goku Shi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186933,
+    "Name": "Romance of the Three Kingdoms II",
+    "AlternateName": [
+      "Sangokushi II",
+      "San Goku Shi II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186934,
+    "Name": "Romance of the Three Kingdoms III: Dragon of Destiny",
+    "AlternateName": [
+      "Sangokushi III",
+      "San Goku Shi III"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191668,
+    "Name": "Rotate",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188663,
+    "Name": "Rouge: Manatsu no Kuchibeni",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157522,
+    "Name": "Royal Blood",
+    "AlternateName": [
+      "Gemfire"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185573,
+    "Name": "Rune Worth: Kokui no Kikōshi",
+    "AlternateName": [
+      "Rune Worth - Kokui no Kikoushi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188664,
+    "Name": "Ryu: Naki no Ryuu Yori",
+    "AlternateName": [
+      "Ryu: Naki no Ryu Yori"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185455,
+    "Name": "RyuKyu",
+    "AlternateName": [
+      "Ryu Kyu",
+      "Ryuukyuu",
+      "Solitaire Poker"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189189,
+    "Name": "Réserve",
+    "AlternateName": [
+      "Reserve"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191670,
+    "Name": "Sabao Dama Tonda",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188665,
+    "Name": "Sabnack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188666,
+    "Name": "Sailor Fuku Ikena: Itaiken Kokuhaku: Lost Virgin",
+    "AlternateName": [
+      "Sailor Fuku Ikenai Taiken Kokuhaku Shuu Vol. 1: Lost Virgin"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190586,
+    "Name": "Sailor Moon Shibaigoya",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191643,
+    "Name": "Sailormoon Chou Card Quiz Game Moon Quiz",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188667,
+    "Name": "Sakura no Mori",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157614,
+    "Name": "Salamander",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191677,
+    "Name": "Same Game",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 150116,
+    "Name": "Santa-kun",
+    "AlternateName": [
+      "3ta-kun",
+      "Quiz Banchou: 3-Takun"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157682,
+    "Name": "Saori: Bishōjo-tachi no Yakata",
+    "AlternateName": [
+      "Saori: Bishoujo-tachi no Yakata",
+      "Saori Bishoujotachi No Yakata"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188668,
+    "Name": "Saotome Gakuen Blue Wind Story 1",
+    "AlternateName": [
+      "Saotome Gakuen Nyuugaku Annai II - Blue Wind"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188671,
+    "Name": "SAP Tokushu Koudou Keisatsu 2nd File: Kids",
+    "AlternateName": [
+      "Kids Sap 2nd File"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188673,
+    "Name": "SAP Tokushu Koudou Keisatsu File: M661-51",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191688,
+    "Name": "Satellite Battle",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190601,
+    "Name": "Satori Shooting Practice Program",
+    "AlternateName": [
+      "Satori Shooting Practice Program v2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191690,
+    "Name": "Sazae A Isono's Family Crazy Story",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191691,
+    "Name": "Scarlet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188675,
+    "Name": "Schwarzschild: Kyouran no Ginga",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132773,
+    "Name": "Scorpius",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191708,
+    "Name": "Scrap",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191715,
+    "Name": "SD Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191716,
+    "Name": "SD Toki No Kagi",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191717,
+    "Name": "See Through v2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191719,
+    "Name": "See-Saw",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191720,
+    "Name": "Sei Runa Gakuen Chikoku Daisensou no Maki",
+    "AlternateName": [
+      "Sei Runa Gakuen Chikoku Taisen Sou No Maki"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188676,
+    "Name": "Sekai Deichiban Kimigasuki!",
+    "AlternateName": [
+      "Sekai de Ichiban Kimi ga Suki!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191721,
+    "Name": "Sekai Seifuku Set",
+    "AlternateName": [
+      "世界征服セット"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191722,
+    "Name": "Sekizui DX Sample",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191723,
+    "Name": "Sekizui Hansha De Acchoo",
+    "AlternateName": [
+      "Sekizui Hansha De Acchoo v613.51",
+      "Sekizui Hansha de Acchoo v613.61",
+      "Sekizui Hansha De Atchoo"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191724,
+    "Name": "Senegal",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191725,
+    "Name": "Sennin Game",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190587,
+    "Name": "Senshasen",
+    "AlternateName": [
+      "Senshasen v1.0"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191726,
+    "Name": "Senshasen III VS-Bowler",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188883,
+    "Name": "Setsujuu: Yuganda Kioku",
+    "AlternateName": [
+      "Setsujū: Yuganda Kioku"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157683,
+    "Name": "Shanghai",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157684,
+    "Name": "Shanghai II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187006,
+    "Name": "Shanghai: Banri no Choujou",
+    "AlternateName": [
+      "Shanghai: Banri no Chōjō",
+      "Shanghai: Triple-Threat"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157685,
+    "Name": "Shangrlia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157686,
+    "Name": "Shangrlia 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191727,
+    "Name": "Shangrlia 2 Special",
+    "AlternateName": [
+      "シャングリラ2 スペシャルディスク"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187017,
+    "Name": "Shikinjou",
+    "AlternateName": [
+      "Shi-Kin-Joh"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190588,
+    "Name": "Shimai Mahjong",
+    "AlternateName": [
+      "Shimai Mahjongg"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188872,
+    "Name": "Shinjuku Monogatari",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191728,
+    "Name": "Shinkeisuijaku Pro 68K",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188873,
+    "Name": "Shogi Seiten",
+    "AlternateName": [
+      "Shougi Seiten"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188880,
+    "Name": "Shoot Range",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191737,
+    "Name": "Shooting 68K",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188887,
+    "Name": "Shoujo Densetsu",
+    "AlternateName": [
+      "Shōjo Densetsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188885,
+    "Name": "Shoujo Densetsu Part-II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191738,
+    "Name": "Shouten",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 156970,
+    "Name": "Shufflepuck Cafe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188914,
+    "Name": "Signatory Chouinsha",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157694,
+    "Name": "Silent Möbius: Case: Titanic",
+    "AlternateName": [
+      "Silent Mobius Case Titanic",
+      "Silent Moebius"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190285,
+    "Name": "Silk Road 2",
+    "AlternateName": [
+      "Silkroad 2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190278,
+    "Name": "Silk Road: Legend of Gero",
+    "AlternateName": [
+      "Silk Road",
+      "Silkroad: Legend of Gero",
+      "Silkroad Legend of Gero v2.10r"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191740,
+    "Name": "SiLsteeL",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191756,
+    "Name": "Silver Ball",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191757,
+    "Name": "Silver Crystal",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157695,
+    "Name": "SimAnt: The Electronic Ant Colony",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157696,
+    "Name": "SimCity",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187018,
+    "Name": "SimCity: Terrain Editor",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 157697,
+    "Name": "SimEarth: The Living Planet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189190,
+    "Name": "Sion II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191759,
+    "Name": "Sion IV",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157698,
+    "Name": "Sky Shark",
+    "AlternateName": [
+      "Hishou Same",
+      "Hishouzame",
+      "Hishouzame Flying Shark"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157699,
+    "Name": "Slime Master",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188915,
+    "Name": "Slimyer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192089,
+    "Name": "SMSX Moon Soldier",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192090,
+    "Name": "Snow Na Kibun!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157700,
+    "Name": "Soft de Hard na Monogatari",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157701,
+    "Name": "Soft de Hard na Monogatari 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132778,
+    "Name": "Sol-Feace",
+    "AlternateName": [
+      "Sol Feace"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192091,
+    "Name": "Solitaire Tiny Ban",
+    "AlternateName": [
+      "Solitaire Tiny Han",
+      "Solitea",
+      "Solitea Tiny-ban"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188963,
+    "Name": "Sonic Linker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188970,
+    "Name": "Sora no Fudousan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188971,
+    "Name": "Sorakakeru Businessman",
+    "AlternateName": [
+      "Uchuu Kakeru Businessman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192097,
+    "Name": "Sorcerian (AQRS)",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192101,
+    "Name": "Sorcerian (Yasty-Serv)",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192099,
+    "Name": "Sorcerian Sugoroku",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157703,
+    "Name": "Sotsugyou Shashin / Miki",
+    "AlternateName": [
+      "Sotsugyō Shashin / Miki ",
+      "Sotsugyou Shashin: Miki",
+      "Sotsugyou Shashin with Biki"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187019,
+    "Name": "Sotsugyou: Graduation",
+    "AlternateName": [
+      "Sotsugyō"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190279,
+    "Name": "Souhou Blue Phoenix",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192102,
+    "Name": "Souhou Blue Phoenix Taste Version",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 188978,
+    "Name": "Soukoban Perfect",
+    "AlternateName": [
+      "Sokoban Perfect"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188979,
+    "Name": "Soukoban Revenge SX-68K: User no Gyakushuu-Hen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185741,
+    "Name": "Soukou Hohei Butai: Cannon Sight",
+    "AlternateName": [
+      "Cannon Sight"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126600,
+    "Name": "Space Harrier",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192104,
+    "Name": "Space Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192105,
+    "Name": "Space Landing S-Type Mission 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 159970,
+    "Name": "Space Rogue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153599,
+    "Name": "Space Soldier",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153536,
+    "Name": "Spanner X Endless Fire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192106,
+    "Name": "Special Tenanmon",
+    "AlternateName": [
+      "Special Tiananmen"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187020,
+    "Name": "Spindizzy II",
+    "AlternateName": [
+      "Spindizzy Worlds"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189025,
+    "Name": "Square Resort: Hyper Senshasen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190589,
+    "Name": "Star Blade",
+    "AlternateName": [
+      "Star Blade v1.00"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192108,
+    "Name": "Star Charge",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157704,
+    "Name": "Star Cruiser",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189535,
+    "Name": "Star Cruiser Sol Will 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192111,
+    "Name": "Star Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 143588,
+    "Name": "Star Luster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157706,
+    "Name": "Star Mobile",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 151485,
+    "Name": "Star Trader",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189547,
+    "Name": "Star Trek",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189548,
+    "Name": "Star War 1991 v2",
+    "AlternateName": [
+      "Star War"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 156090,
+    "Name": "Star Wars: Attack on the Death Star",
+    "AlternateName": [
+      "Star Wars: Attack on the Deathstar"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189026,
+    "Name": "Starship Rendezvous",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192113,
+    "Name": "Steel Gunman",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192114,
+    "Name": "Stox",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189191,
+    "Name": "Strawberry Daisenryaku Novu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157707,
+    "Name": "Street Fighter II': Champion Edition",
+    "AlternateName": [
+      "SF2:CE",
+      "Street Fighter 2",
+      "Street Fighter II: Champion Edition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190622,
+    "Name": "Street Haita 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 461504,
+    "Name": "Street Harrier",
+    "AlternateName": [
+      "Space Harrier (Street Harrier Mod)"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 157429,
+    "Name": "Strider Hiryu",
+    "AlternateName": [
+      "Strider"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189192,
+    "Name": "Strip Fighter II: Sutonyan Dash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192126,
+    "Name": "Sukaparojii",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190623,
+    "Name": "Super Artemis",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157709,
+    "Name": "Super D.P.S",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192127,
+    "Name": "Super Daikaiten",
+    "AlternateName": [
+      "Super Daikaiten: Super Giant Slalom"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157708,
+    "Name": "Super Daisenryaku 68K",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189027,
+    "Name": "Super Daisenryaku 68K: Map Collection",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 189028,
+    "Name": "Super Daisenryaku 68K: Pro Kyuu Map",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 153518,
+    "Name": "Super First Mission",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192128,
+    "Name": "Super FiSS Fighting Sailor Soldiers",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192129,
+    "Name": "Super Graphic Theater",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157710,
+    "Name": "Super Hang-On",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184711,
+    "Name": "Super Hydlide",
+    "AlternateName": [
+      "Hydlide 3",
+      "Hydlide 3: The Space Memories Special Version"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192130,
+    "Name": "Super Jack Pro 68K",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189953,
+    "Name": "Super Mario Bros.",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 192131,
+    "Name": "Super Meikou Ponjan",
+    "AlternateName": [
+      "Super Meikou Ponjan P-1"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192150,
+    "Name": "Super Pakris EX",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157712,
+    "Name": "Super Real Mahjong PIV",
+    "AlternateName": [
+      "Superior Mahjongg PIV"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157711,
+    "Name": "Super Real Mahjong: PII & PIII",
+    "AlternateName": [
+      "Superior Mahjongg PII & PIII"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187005,
+    "Name": "Super Shanghai: Dragon's Eye",
+    "AlternateName": [
+      "Shangai II: Dragon's Eye"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192151,
+    "Name": "Super Shinpi No Kyoseki",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192152,
+    "Name": "Super Star Shooter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192153,
+    "Name": "Super Street Bomber X",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 151017,
+    "Name": "Super Street Fighter II: The New Challengers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189549,
+    "Name": "Super Tiny Phalanx",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189054,
+    "Name": "Super Ultra Mutchin Puri Puri Cyborg: Maririn DX",
+    "AlternateName": [
+      "Super Ultra Machine Cyborg Marilyn DX",
+      "Super Ultra Mucchin Puripuri Cyborg Marilyn DX"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192154,
+    "Name": "Super X-Day X",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192156,
+    "Name": "Super X-Day X'95",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 184715,
+    "Name": "Super Xevious",
+    "AlternateName": [
+      "Xevious"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157713,
+    "Name": "Sweet Angel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189056,
+    "Name": "Sweet Emotion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192155,
+    "Name": "Sword Master",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192158,
+    "Name": "Sword Master 2 Shinigami No Tamashii",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192159,
+    "Name": "SX Chinhai v1.30c",
+    "AlternateName": [
+      "SX Aoumi v1.30c"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157714,
+    "Name": "Syvalion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192208,
+    "Name": "T-Dragon Quest Joshou",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192213,
+    "Name": "T-Dragon Quest Mazoku No Daichi",
+    "AlternateName": [
+      "T-Dragon Quest 2: Mazoku no Daichi"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157716,
+    "Name": "T.D.F. Kaijū daisensō kesshi no genshiro bōei sakusen",
+    "AlternateName": [
+      "T.D.F. Kaijuu Daisensou Kesshi no Genshiro Bouei Sakusen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192177,
+    "Name": "Tacolis",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189061,
+    "Name": "Taiheiyou no Arashi DX",
+    "AlternateName": [
+      "Taiheiyō no Arashi DX"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157715,
+    "Name": "Taiko Risshiden",
+    "AlternateName": [
+      "Taikō Risshiden",
+      "Taikou Risshiden"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192182,
+    "Name": "Tail Chaser",
+    "AlternateName": [
+      "Tail Chaser: Neko Mimi Shoujo Dan"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192184,
+    "Name": "Taisen Kakutou Karatedou",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192185,
+    "Name": "Take Out",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192186,
+    "Name": "Tako Game II",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192187,
+    "Name": "Tank Battalion (L.Sound)",
+    "AlternateName": [
+      "Tank Battalion"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192189,
+    "Name": "Tank-6",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192191,
+    "Name": "Tatakae! Dai 8 Kikou Shidan",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192195,
+    "Name": "Tatakae! Konyanko Comike 46",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192201,
+    "Name": "Tatakae! Konyanko Comike 47",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192207,
+    "Name": "Tatakae! Konyanko EX",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 186875,
+    "Name": "Teitoku no Ketsudan",
+    "AlternateName": [
+      "P.T.O.: Pacific Theater of Operations"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192215,
+    "Name": "Tekken Seisai",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189115,
+    "Name": "Telenet Music Box",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192217,
+    "Name": "Tenchi Muyou",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192218,
+    "Name": "Tenchi Muyou Puzzle De Pazurou",
+    "AlternateName": [
+      "Tenchi Muyou! no Puzzle de Pazurou!!"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157718,
+    "Name": "Tenka Touitsu",
+    "AlternateName": [
+      "Tenka Tōitsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189116,
+    "Name": "Tenkyuhai",
+    "AlternateName": [
+      "Tenkyuuhai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189117,
+    "Name": "Tenkyuuhai Special: Tougen no Utage",
+    "AlternateName": [
+      "Tenkyuhai Special: Tōgen no Utage"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189118,
+    "Name": "Tenshi-Tachi no Gogo Collection",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189119,
+    "Name": "Tenshi-Tachi no Gogo III: Ribbon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189120,
+    "Name": "Tenshi-Tachi no Gogo IV: Yuuko",
+    "AlternateName": [
+      "Tenshi-tachi no Gogo IV: Yuko"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189121,
+    "Name": "Tenshi-Tachi no Gogo VI: My Fair Teacher",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157719,
+    "Name": "Tenshin Ranma",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187920,
+    "Name": "Tenshitachi no Gogo III: Bangai-hen",
+    "AlternateName": [
+      "Tenshi-Tachi no Gogo III: Bangai-Hen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192219,
+    "Name": "Terra Drive",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189122,
+    "Name": "Tesera: Kimi wa, Yogoreta Tenshi ka Seinaru Majokka!?",
+    "AlternateName": [
+      "Tessera - Kimi wa Yogoreta Tenshi ka Seinaru Majo ka!?"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157720,
+    "Name": "Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192220,
+    "Name": "Tetris Semipro-68K",
+    "AlternateName": [
+      "Тетрис Semipro-68K"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192221,
+    "Name": "Tetris v1",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192301,
+    "Name": "Tetris v3",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192302,
+    "Name": "Tetris v5",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192303,
+    "Name": "Texceed",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192304,
+    "Name": "TF4G",
+    "AlternateName": [
+      "TF4G v0.3A09",
+      "TF4G v0.6426"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187086,
+    "Name": "Thanatos",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156894,
+    "Name": "The 4th Unit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156886,
+    "Name": "The 4th Unit 2",
+    "AlternateName": [
+      "The 4th Unit Act 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156887,
+    "Name": "The 4th Unit: Act 3 Dual Target",
+    "AlternateName": [
+      "Dual target: Dai-4 no unit 3",
+      "Dual Targets: The 4th Unit Act.3",
+      "The 4th Unit 3: Dual Targets"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156895,
+    "Name": "The 4th Unit: Act 4 Zero",
+    "AlternateName": [
+      "The 4th Unit 4: Zero",
+      "Zerø: The 4th Unit Act.4"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156896,
+    "Name": "The 4th Unit: Act 5 D-Again",
+    "AlternateName": [
+      "D-Again: The 4th Unit Five",
+      "The 4th Unit 5: D-Again",
+      "The 4th Unit Act 5 D-Again"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143601,
+    "Name": "The Cockpit",
+    "AlternateName": [
+      "The Cockpit X68000 Special"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189961,
+    "Name": "The Deep",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189968,
+    "Name": "The Diver",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157509,
+    "Name": "The Fairyland Story",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157563,
+    "Name": "The Joker",
+    "AlternateName": [
+      "Joker"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157573,
+    "Name": "The King of Chicago",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185367,
+    "Name": "The Las Vegas",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 424488,
+    "Name": "The Last Tempest",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 188414,
+    "Name": "The Man I Love",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157632,
+    "Name": "The NewZealand Story",
+    "AlternateName": [
+      "The New Zealand Story"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157671,
+    "Name": "The Queen of Duellist Gaiden α+",
+    "AlternateName": [
+      "Queen of Duelists Gaiden Alpha+",
+      "The Queen of Duellist Gaiden Alpha+"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157679,
+    "Name": "The Return of Ishtar",
+    "AlternateName": [
+      "The Return of Ishtar: Ishtar no Fukkatsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190600,
+    "Name": "The Sarumune of Tetris",
+    "AlternateName": [
+      "The S.A.R.U.M.A.N.E of Tetris"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191682,
+    "Name": "The Satellite",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 191684,
+    "Name": "The Satellite 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189030,
+    "Name": "The Super Las Vegas",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189029,
+    "Name": "The Super Las Vegas II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192343,
+    "Name": "The Tower of Druaga",
+    "AlternateName": [
+      "Tower of Druaga, The"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157721,
+    "Name": "Thrice",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157722,
+    "Name": "Thunder Blade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143589,
+    "Name": "Thunder Force II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184319,
+    "Name": "Thunder Storm LX-3",
+    "AlternateName": [
+      "Cobra Command"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192305,
+    "Name": "Till the Walls Come Tumblin' Down",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192306,
+    "Name": "Tim Country Club 1994",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192333,
+    "Name": "Time Pilot",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 153487,
+    "Name": "Tinna The Seven Crystals",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 192334,
+    "Name": "Tiny Columns X68000 Special",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192336,
+    "Name": "Tiny Hopping Mappy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189123,
+    "Name": "Tokimeki Cherry Box",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192337,
+    "Name": "Tokimeki Taisen",
+    "AlternateName": [
+      "Tokimeki Taisen v1.01"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192338,
+    "Name": "Tokkou! Kamikaze Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192339,
+    "Name": "Tokushu Koudou Keisatsu Sap",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192340,
+    "Name": "Tonkotsu Pro Roku Hachi Kei",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189124,
+    "Name": "Totsugeki! Bakkon Street II: Hunting Roulette",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189125,
+    "Name": "Totsugeki!! Bakkon Street",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192341,
+    "Name": "Toujo Densetsu",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157723,
+    "Name": "Toushin Toshi",
+    "AlternateName": [
+      "トウシントシ",
+      "闘神都市"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192342,
+    "Name": "Toushin Toshi Hint Disk",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 192344,
+    "Name": "Toy Pop",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189126,
+    "Name": "Trilogy: Kyuuki Youka Shinden",
+    "AlternateName": [
+      "Trilogy: Ayakashiden",
+      "Trilogy Kuki Ayakashiden",
+      "Trilogy Kukiyoukashinden"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189127,
+    "Name": "Tritorn Final",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189128,
+    "Name": "Tsuukai Gag Adventure: Narutomaki Hichou",
+    "AlternateName": [
+      "Tsūkai Gag Adventure: Narutomaki Hichō",
+      "Tsuukai Gag Aventure Narutomaki Hichou"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157724,
+    "Name": "Tunnels & Trolls: Crusaders of Khazan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189129,
+    "Name": "Twilight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157650,
+    "Name": "Twilight Zone III: Nagakute Amai Yoru",
+    "AlternateName": [
+      "Nagakute Amai Yoru: Twilight Zone III"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188105,
+    "Name": "Twilight Zone Vol. 4: Tokubetsu-hen",
+    "AlternateName": [
+      "Twilight Zone 4 Dreamy Alien Girls",
+      "Twilight Zone IV: Tokubetsuhen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192345,
+    "Name": "Twin Soul",
+    "AlternateName": [
+      "ツインソウル"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 213310,
+    "Name": "TwinBee",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192346,
+    "Name": "Twins",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189209,
+    "Name": "U-Jin Special Collection: Zen San Kan Goudou Hon!! Kounai Shasei 1, 2, 3",
+    "AlternateName": [
+      "Kounai Shasei"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 153482,
+    "Name": "U.S. Championship Beach Volley V'ball",
+    "AlternateName": [
+      "V'Ball: U.S. Championship Beach Volley"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157725,
+    "Name": "Uchuu Kaitou Funny Bee",
+    "AlternateName": [
+      "Uchū Kaitō Funny Bee"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 449464,
+    "Name": "Uha Uha 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 187022,
+    "Name": "Ultima IV: Quest of the Avatar",
+    "AlternateName": [
+      "Ultima IV: Avatar no Tankyu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126599,
+    "Name": "Ultima V: Warriors of Destiny",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157726,
+    "Name": "Ultima VI: The False Prophet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144234,
+    "Name": "Undeadline: Genjuuki",
+    "AlternateName": [
+      "Genjuuki: Undead Line",
+      "Undead Line",
+      "Undeadline Denjuuki"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157727,
+    "Name": "Urotsukidōji",
+    "AlternateName": [
+      "Urotsukidoji",
+      "Urotsuki Douji"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192360,
+    "Name": "Urusei Yatsura Lum Kikiippatsu",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192361,
+    "Name": "Usagi Jump",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192362,
+    "Name": "Vagrant Fighter FX",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 464380,
+    "Name": "Valist Leznalt",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 189133,
+    "Name": "Vampire High School",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187090,
+    "Name": "Video Game Anthology Vol. 01: Terra Cresta / Moon Cresta",
+    "AlternateName": [
+      "Moon Cresta & Terra Cresta",
+      "Video Game Anthology Vol. 1: Terra Cresta / Moon Cresta"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156957,
+    "Name": "Video Game Anthology Vol. 02: Atomic Runner Chelnov",
+    "AlternateName": [
+      "Atomic Runner Chelnov",
+      "Chelnov: Atomic Runner",
+      "Video Game Anthology Vol. 2: Atomic Runner Chelnov"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157705,
+    "Name": "Video Game Anthology Vol. 03: Star Force",
+    "AlternateName": [
+      "Star Force",
+      "Video Game Anthology Vol. 3: Star Force"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157612,
+    "Name": "Video Game Anthology Vol. 04: Libble Rabble",
+    "AlternateName": [
+      "Libble Rabble",
+      "Video Game Anthology Vol. 4: Libble Rabble"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185893,
+    "Name": "Video Game Anthology Vol. 05: Crazy Climber / Crazy Climber 2",
+    "AlternateName": [
+      "Crazy Climber & Crazy Climber 2",
+      "Crazy Climber I & II",
+      "Video Game Anthology Vol. 05: Crazy Climber & Crazy Climber 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185739,
+    "Name": "Video Game Anthology Vol. 06: Butasan",
+    "AlternateName": [
+      "Butasan",
+      "Psycho Pigs UXB",
+      " Video Game Anthology Vol. 6: Butasan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157488,
+    "Name": "Video Game Anthology Vol. 07: Dragon Buster",
+    "AlternateName": [
+      "Dragon Buster",
+      "Video Game Anthology Vol. 7: Dragon Buster"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187134,
+    "Name": "Video Game Anthology Vol. 08: Exciting Hour / Shusse Oozumou",
+    "AlternateName": [
+      "Video Game Anthology Vol. 8: Exciting Hour / Shusse Ōzumō"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156953,
+    "Name": "Video Game Anthology Vol. 09: Argos no Senshi",
+    "AlternateName": [
+      "Argos no Senshi",
+      "Rygar",
+      "Video Game Anthology Vol. 09: Argos no Senshi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187139,
+    "Name": "Video Game Anthology Vol. 10: Mr. Do! / Mr. Do! vs. Unicorns",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157653,
+    "Name": "Video Game Anthology Vol. 11: Pac-Land",
+    "AlternateName": [
+      "Pac-Land"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 185067,
+    "Name": "Video Game Anthology Vol. 12: Dig Dug/Dig Dug II",
+    "AlternateName": [
+      "Dig Dug & Dig Dug II",
+      "Dig Dug I & II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184540,
+    "Name": "Video Game Anthology Vol. 13: Baraduke",
+    "AlternateName": [
+      "Alien Sector",
+      "Baraduke"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157728,
+    "Name": "Viewpoint",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157729,
+    "Name": "Viper V6",
+    "AlternateName": [
+      "Viper-V6 Turbo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157736,
+    "Name": "Viper-V8 Twin Turbo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157737,
+    "Name": "Virgin Angel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157738,
+    "Name": "Vision",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192364,
+    "Name": "Vulquar",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192374,
+    "Name": "W-Tank",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 464383,
+    "Name": "W. Bullet",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 192366,
+    "Name": "Wakao-G",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 177626,
+    "Name": "Wanderers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189135,
+    "Name": "War Torn Versnag",
+    "AlternateName": [
+      "War Torn Versnag: Versnag Senran"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189136,
+    "Name": "Warning Type68",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192370,
+    "Name": "Water Blue",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192371,
+    "Name": "Wild Card",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189137,
+    "Name": "Will no Dengon",
+    "AlternateName": [
+      "Virus No Dengon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192372,
+    "Name": "Wind Blast",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 126598,
+    "Name": "Wings",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157739,
+    "Name": "Winning Post",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192373,
+    "Name": "Wips II",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157740,
+    "Name": "Words Worth",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184827,
+    "Name": "World Class Baseball",
+    "AlternateName": [
+      "Power League"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189138,
+    "Name": "World Golf III",
+    "AlternateName": [
+      "World Golf 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157741,
+    "Name": "Worlds of Ultima: The Savage Empire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190624,
+    "Name": "Wrecking Crew",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157742,
+    "Name": "Wrestle Angels 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157743,
+    "Name": "Wrestle Angels Special",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157746,
+    "Name": "X-na",
+    "AlternateName": [
+      "X・na"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192375,
+    "Name": "X-Type",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190280,
+    "Name": "Xadlak",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157744,
+    "Name": "Xak II: Rising of the Redmoon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157745,
+    "Name": "Xak: The Art of Visual Stage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189954,
+    "Name": "Xanadu",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 156972,
+    "Name": "Xenon 2: Megablast",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184854,
+    "Name": "Yajiuma Pennant Race 1989",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189141,
+    "Name": "Yajiuma Pennant Race: 1990 Data",
+    "AlternateName": [
+      "Yajiuma Pennant Race 1990 Toshi Data"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 157747,
+    "Name": "Yami no Ketsuzoku",
+    "AlternateName": [
+      "Yami no Ketsuzoku: The Predestined Homicides #1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157748,
+    "Name": "Yami no Ketsuzoku: Kanketsu-hen",
+    "AlternateName": [
+      "Yami no Ketsuzoku Kanketsuhen",
+      "Yami no Ketsuzoku Kanketsuhen: The Predestined Homicides #2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189149,
+    "Name": "Yaritai Houdai",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189150,
+    "Name": "Yaritai Houdai 2: Tourist o Nerae!!",
+    "AlternateName": [
+      "Yaritai Hōdai 2: Tourist o Nerae!!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189151,
+    "Name": "Yaritai Houdai 3: As You Like Vol. 1: Europa Tour",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157749,
+    "Name": "Yesterday",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192376,
+    "Name": "Yet Another Column",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192377,
+    "Name": "Yonkaku",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189152,
+    "Name": "Yoru no Tenshitachi: Shitetsu Ensen Satsujin Jiken",
+    "AlternateName": [
+      "Yoru no Tenshi-tachi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189153,
+    "Name": "Youjuu Club",
+    "AlternateName": [
+      "Yōjū Club"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189154,
+    "Name": "Youjuu Club 2",
+    "AlternateName": [
+      "Yōjū Club 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157750,
+    "Name": "Youjuu Senki: AD 2048",
+    "AlternateName": [
+      "Yōjū Senki: A.D. 2048"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189155,
+    "Name": "Ys",
+    "AlternateName": [
+      "Ys 1",
+      "Ys 1 Ancient Ys Vanished Omen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192378,
+    "Name": "Ys 2 Ancient Ys Vanished The Final Chapter (Milk House)",
+    "AlternateName": [
+      "Ys 2 Ancient Ys Vanished The Final Chapter"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192379,
+    "Name": "Ys 2 Ancient Ys Vanished The Final Chapter (Missy.M)",
+    "AlternateName": [
+      "Ys 2 Ancient Ys Vanished The Final Chapter"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 157751,
+    "Name": "Ys III: Wanderers from Ys",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189156,
+    "Name": "Yumeji: Asakusa Kitan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189157,
+    "Name": "Yuujin Special Collection",
+    "AlternateName": [
+      "Yūjin Special Collection"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189158,
+    "Name": "Yuumei Bishoujo Chara: Disc Bishoujo Ujodai Zukan",
+    "AlternateName": [
+      "Yūmei Bishōjo Chara: Disk Bishōjo Ujodai Zukan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157752,
+    "Name": "Zan Kagerou No Toki",
+    "AlternateName": [
+      "Zan: Kagerō no Toki"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189160,
+    "Name": "Zan Scenario Collection Vol. 2",
+    "AlternateName": [
+      "Zan Scenario Collection Volume 2"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 189159,
+    "Name": "Zan Scenario Collection Volume 1",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 189161,
+    "Name": "Zark Legend Special",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 157753,
+    "Name": "Zavas",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189162,
+    "Name": "Zenkai Denshoku",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192380,
+    "Name": "Zero Master-Striker",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189211,
+    "Name": "Zero Rei",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189163,
+    "Name": "Zoku Dungeon Master: Chaos no Gyakushuu",
+    "AlternateName": [
+      "Zoku Dungeon Master: Chaos Strikes Back"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 192381,
+    "Name": "Zolgus",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 153485,
+    "Name": "Zounds",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 192388,
+    "Name": "Zoutage Hunters",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 144520,
+    "Name": "ZugyA",
+    "AlternateName": [
+      "ZugyĀ"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 144225,
+    "Name": "Étoile Princesse",
+    "AlternateName": [
+      "Etoile Princesse"
+    ],
+    "ReleaseType": "Released"
+  }
+]

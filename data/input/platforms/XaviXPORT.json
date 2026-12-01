@@ -1,0 +1,98 @@
+[
+  {
+    "DatabaseID": 177888,
+    "Name": "Baseball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133293,
+    "Name": "Bassfishing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 141950,
+    "Name": "Bear in the Big Blue House: Bear's Sense of Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133279,
+    "Name": "Bowling",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133300,
+    "Name": "Eye/Hand",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133287,
+    "Name": "Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133358,
+    "Name": "Hot Plus",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 133278,
+    "Name": "Jackie Chan's J-Mat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133299,
+    "Name": "Lifestyle Manager",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133345,
+    "Name": "Mobile Brain Club",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133286,
+    "Name": "Music & Circuit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133290,
+    "Name": "PowerBoxing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133301,
+    "Name": "PowerKIDS",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 145512,
+    "Name": "PowerKids Jr.",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 133284,
+    "Name": "Tennis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203182,
+    "Name": "XNA",
+    "AlternateName": [],
+    "ReleaseType": null
+  }
+]

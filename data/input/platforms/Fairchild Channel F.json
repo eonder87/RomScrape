@@ -1,0 +1,362 @@
+[
+  {
+    "DatabaseID": 208486,
+    "Name": "2048",
+    "AlternateName": [
+      "2048-F8"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210259,
+    "Name": "3REES",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 468220,
+    "Name": "Adventures of the Stalk of Celery",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 420335,
+    "Name": "Boxing",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203202,
+    "Name": "Centipede",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 197230,
+    "Name": "Channel F (Built-in Games Hockey / Tennis)",
+    "AlternateName": [
+      "Channel F (included games)",
+      "Hockey & Tennis"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 195146,
+    "Name": "Democart",
+    "AlternateName": [
+      "Democart 1",
+      "Demonstration Cartridge"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 195147,
+    "Name": "Democart 2",
+    "AlternateName": [
+      "Demonstration Cartridge 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419864,
+    "Name": "Fnvader",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 468226,
+    "Name": "Hide and Seek",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210261,
+    "Name": "Lights Out",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 419869,
+    "Name": "Shark",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454372,
+    "Name": "Space Race",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 419871,
+    "Name": "Speed Race",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 421330,
+    "Name": "Submarine",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 210260,
+    "Name": "Tents and Trees",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 29076,
+    "Name": "Videocart-10: Maze, Jailbreak, Blind-Man's-Bluff, Trailblazer",
+    "AlternateName": [
+      "Maze, Jailbreak, Blind-man's-bluff, Trailblazer",
+      "Videocart-10: Maze, Cat and Mouse"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29077,
+    "Name": "Videocart-11: Backgammon, Acey-Deucey",
+    "AlternateName": [
+      "Backgammon + Acey-Deucey",
+      "Backgammon, Acey-Deucey",
+      "Backgammon and Acey-Deucey"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29078,
+    "Name": "Videocart-12: Baseball",
+    "AlternateName": [
+      "Baseball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29079,
+    "Name": "Videocart-13: Robot War, Torpedo Alley",
+    "AlternateName": [
+      "Robot War and Torpedo Alley",
+      "Robot War + Torpedo Alley",
+      "Robot War, Torpedo Alley"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35178,
+    "Name": "Videocart-14: Sonar Search",
+    "AlternateName": [
+      "Sonar Search"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35179,
+    "Name": "Videocart-15: Memory Match",
+    "AlternateName": [
+      "Memory Match 1 & 2",
+      "Memory Match 1 + Memory Match 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35180,
+    "Name": "Videocart-16: Dodge-It",
+    "AlternateName": [
+      "Dodge It"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35181,
+    "Name": "Videocart-17: Pinball Challenge",
+    "AlternateName": [
+      "Pinball Challenge"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35182,
+    "Name": "Videocart-18: Hangman",
+    "AlternateName": [
+      "Hangman",
+      "Ordtaevling",
+      "Rat' Mal"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35183,
+    "Name": "Videocart-19: Checkers",
+    "AlternateName": [
+      "Checkers"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 23571,
+    "Name": "Videocart-1: Tic-Tac-Toe & Shooting Gallery & Doodle & Quadra-Doodle",
+    "AlternateName": [
+      "Muehle, Tontauben-Schiessen, Kreatives Malspiel, Videoscope",
+      "Tic-Tac-Toe + Shooting Gallery + Doodle + Quadra-Doodle",
+      "Tic-Tac-Toe, Shooting Gallery, Doodle, Quadra-Doodle",
+      "Videocart 1: Mühle - Tontauben-Schießen - Kreatives Malspiel - Videoscope"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133385,
+    "Name": "Videocart-20: Schach",
+    "AlternateName": [
+      "Schach"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35184,
+    "Name": "Videocart-20: Video Whizball",
+    "AlternateName": [
+      "Video Whizball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35185,
+    "Name": "Videocart-21: Bowling",
+    "AlternateName": [
+      "Bowling"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35186,
+    "Name": "Videocart-22: Slot Machine",
+    "AlternateName": [
+      "Slot Machine"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35187,
+    "Name": "Videocart-23: Galactic Space Wars",
+    "AlternateName": [
+      "Galactic Space Wars",
+      "Galactic Space Wars, Lunar Lander",
+      "Galactic Space Wars / Lunar Landing"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35188,
+    "Name": "Videocart-24: Pro Football",
+    "AlternateName": [
+      "Pro Football"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127464,
+    "Name": "Videocart-25: Casino Poker",
+    "AlternateName": [
+      "Casino Poker"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 105893,
+    "Name": "Videocart-26: Alien Invasion",
+    "AlternateName": [
+      "Alien Invasion"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167243,
+    "Name": "Videocart-27: Pac-Man",
+    "AlternateName": [
+      "Pacman"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 194316,
+    "Name": "Videocart-28: Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 23578,
+    "Name": "Videocart-2: Desert Fox & Shooting Gallery",
+    "AlternateName": [
+      "Desert Fox + Shooting Gallery",
+      "Desert Fox, Shooting Gallery"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 23582,
+    "Name": "Videocart-3: Video Blackjack",
+    "AlternateName": [
+      "Video Blackjack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 23588,
+    "Name": "Videocart-4: Spitfire",
+    "AlternateName": [
+      "Spitfire"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 23589,
+    "Name": "Videocart-5: Space War",
+    "AlternateName": [
+      "Space War"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 23590,
+    "Name": "Videocart-6: Math Quiz I (Addition & Subtraction)",
+    "AlternateName": [
+      "Math Quiz I - Addition + Subtraction"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 23591,
+    "Name": "Videocart-7: Math Quiz II (Multiplication & Division)",
+    "AlternateName": [
+      "Math Quiz II - Multiplication + Division"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29072,
+    "Name": "Videocart-8: Magic Numbers",
+    "AlternateName": [
+      "Magic Numbers: Mind Reader + Nim",
+      "Mind Reader + Nim",
+      "Videocart-8: Mind Reader, Nim"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29075,
+    "Name": "Videocart-9: Drag Strip",
+    "AlternateName": [
+      "Drag Race",
+      "Drag Strip",
+      "Videocart-7: Autorennen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419866,
+    "Name": "Wrdl-F",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  }
+]

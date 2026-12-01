@@ -1,0 +1,107 @@
+[
+  {
+    "DatabaseID": 126265,
+    "Name": "Bào Bào Dòngwùyuán",
+    "AlternateName": [
+      "Boom Zoo",
+      "Explosive Burst Zoo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126264,
+    "Name": "Chāojí Zhōnghuá Zhí Bàng Liánméng",
+    "AlternateName": [
+      "Super Chinese Baseball League",
+      "Super Taiwanese Baseball League"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90418,
+    "Name": "Dǔ Bà",
+    "AlternateName": [
+      "Gambling Lord"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126262,
+    "Name": "Formosa Dà Duìjué",
+    "AlternateName": [
+      "Formosa Duel",
+      "Fú Ěr Mó Shā Dà Duìjué"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126261,
+    "Name": "Fēizhōu Tànxiǎn",
+    "AlternateName": [
+      "African Adventure",
+      "Feizhou Tanxian",
+      "Monopoly: Adventure in Africa"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127525,
+    "Name": "Mó Bàng Zhuàngqiú",
+    "AlternateName": [
+      "Magical Pool"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126266,
+    "Name": "Pàn Xīng",
+    "AlternateName": [
+      "Rebel",
+      "Rebel Star"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 127745,
+    "Name": "Super Light Saga: Dragon Force",
+    "AlternateName": [
+      "Chāojí Guāngmíng Zhàn Shǐ",
+      "Super Dragon Force"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90500,
+    "Name": "Sānguózhì Wǔjiàng Zhēngbà",
+    "AlternateName": [
+      "Sango Fighter"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126263,
+    "Name": "Xié'è Zhīzǐ",
+    "AlternateName": [
+      "The Son of Evil"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90602,
+    "Name": "Xī Yóujì",
+    "AlternateName": [
+      "C.U.G.",
+      "Journey to the Laugh"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 105630,
+    "Name": "Yīnsù Fēilóng",
+    "AlternateName": [
+      "Sonic Dragon",
+      "Speedy Dragon"
+    ],
+    "ReleaseType": "Released"
+  }
+]

@@ -1,0 +1,2702 @@
+[
+  {
+    "DatabaseID": 189989,
+    "Name": "200 Games for CD32",
+    "AlternateName": [
+      "200 Classic Amiga Games",
+      "CD32-200"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464578,
+    "Name": "A-Z of Amiga Games: Disc 1",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464569,
+    "Name": "A-Z of Amiga Games: Disc 2",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464570,
+    "Name": "A-Z of Amiga Games: Disc 3",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464574,
+    "Name": "A-Z of Amiga Games: Disc 4",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464576,
+    "Name": "A-Z of Amiga Games: Disc 5",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464571,
+    "Name": "A-Z of Amiga Games: Disc 6",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464577,
+    "Name": "A-Z of Amiga Games: Disc 7",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464572,
+    "Name": "A-Z of Amiga Games: Disc 8",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 32641,
+    "Name": "Akira",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90303,
+    "Name": "Alfred Chicken",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482220,
+    "Name": "Alien 3",
+    "AlternateName": [
+      "Alien³",
+      "Alien 3 CD32 Edition"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 90399,
+    "Name": "Alien Breed 3D",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 475513,
+    "Name": "Alien Breed Saga",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 92892,
+    "Name": "Alien Breed Special Edition & Qwak",
+    "AlternateName": [
+      "Alien Breed: Spacial Edition + Quak",
+      "Alien Breed: Special Edition / Quak"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90573,
+    "Name": "Alien Breed: Tower Assault",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460211,
+    "Name": "Amiga Addict Issue 24",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210893,
+    "Name": "Amiga CD! Issue No. 1 Cover Disc",
+    "AlternateName": [
+      "Amiga CD! Issue No. 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210904,
+    "Name": "Amiga CD! Issue No. 2 Cover Disc",
+    "AlternateName": [
+      "Amiga CD! Issue No. 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210906,
+    "Name": "Amiga CD! Issue No. 3 Cover Disc",
+    "AlternateName": [
+      "Amiga CD! Issue No. 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210886,
+    "Name": "Amiga CD32 Gamer Cover Disc 1",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 01",
+      "Amiga CD32 Gamer vol. 01"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210901,
+    "Name": "Amiga CD32 Gamer Cover Disc 10",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 10",
+      "Amiga CD32 Gamer vol. 10"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210888,
+    "Name": "Amiga CD32 Gamer Cover Disc 11",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 11",
+      "Amiga CD32 Gamer vol. 11"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210890,
+    "Name": "Amiga CD32 Gamer Cover Disc 12",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 12",
+      "Amiga CD32 Gamer vol. 12"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210892,
+    "Name": "Amiga CD32 Gamer Cover Disc 13",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 13",
+      "Amiga CD32 Gamer vol. 13"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210902,
+    "Name": "Amiga CD32 Gamer Cover Disc 14",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 14",
+      "Amiga CD32 Gamer vol. 14"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210903,
+    "Name": "Amiga CD32 Gamer Cover Disc 15",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 15",
+      "Amiga CD32 Gamer vol. 15"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210905,
+    "Name": "Amiga CD32 Gamer Cover Disc 16",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 16",
+      "Amiga CD32 Gamer vol. 16"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210907,
+    "Name": "Amiga CD32 Gamer Cover Disc 17",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 17",
+      "Amiga CD32 Gamer vol. 17"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210908,
+    "Name": "Amiga CD32 Gamer Cover Disc 18",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 18",
+      "Amiga CD32 Gamer vol. 18"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210909,
+    "Name": "Amiga CD32 Gamer Cover Disc 19",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 19",
+      "Amiga CD32 Gamer vol. 19"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210887,
+    "Name": "Amiga CD32 Gamer Cover Disc 2",
+    "AlternateName": [
+      "Amiga CD32 Gamer: Game Demos Volume 2 ",
+      "Amiga CD32 Gamer Issue 02"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210910,
+    "Name": "Amiga CD32 Gamer Cover Disc 20",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 20",
+      "Amiga CD32 Gamer vol. 20"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210911,
+    "Name": "Amiga CD32 Gamer Cover Disc 21",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 21",
+      "Amiga CD32 Gamer vol. 21"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210912,
+    "Name": "Amiga CD32 Gamer Cover Disc 22",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 22",
+      "Amiga CD32 Gamer vol. 22"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210891,
+    "Name": "Amiga CD32 Gamer Cover Disc 3",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 03",
+      "Amiga CD32 Gamer vol. 03"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210894,
+    "Name": "Amiga CD32 Gamer Cover Disc 4",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 04",
+      "Amiga CD32 Gamer vol. 04"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210895,
+    "Name": "Amiga CD32 Gamer Cover Disc 5",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 05",
+      "Amiga CD32 Gamer vol. 05 "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210896,
+    "Name": "Amiga CD32 Gamer Cover Disc 6",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 06",
+      "Amiga CD32 Gamer vol. 06"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210897,
+    "Name": "Amiga CD32 Gamer Cover Disc 7",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 07",
+      "Amiga CD32 Gamer vol. 07"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210898,
+    "Name": "Amiga CD32 Gamer Cover Disc 8",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 08"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210899,
+    "Name": "Amiga CD32 Gamer Cover Disc 9",
+    "AlternateName": [
+      "Amiga CD32 Gamer Issue 09",
+      "Amiga CD32 Gamer vol. 09"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210914,
+    "Name": "Amiga CD32 Issue 1 Cover Disc",
+    "AlternateName": [
+      "Amiga CD32 Issue 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210915,
+    "Name": "Amiga CD32 Issue 2 Cover Disc",
+    "AlternateName": [
+      "Amiga CD32 Issue 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454043,
+    "Name": "Amiga Christmas Crackers",
+    "AlternateName": [
+      "AJ21 - Amiga Christmas Crackers"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464281,
+    "Name": "Amiga Demos",
+    "AlternateName": [
+      "AJ27 - Amiga Demos CD32"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454058,
+    "Name": "Amiga Games Vol.1",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454074,
+    "Name": "Amiga Games Vol.2",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454045,
+    "Name": "Amiga Homebrew",
+    "AlternateName": [
+      "AJ44 - Amiga Homebrew CD32"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 218403,
+    "Name": "Amiga Power #49: Techno Nation: Game Massive: The Essential CD32 Collection Volume 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453881,
+    "Name": "Anoid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 481339,
+    "Name": "Apidya",
+    "AlternateName": [
+      "Apidya Special CD32"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 90436,
+    "Name": "Arabian Nights",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90529,
+    "Name": "Arcade Pool",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455801,
+    "Name": "ArtPazz",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459830,
+    "Name": "ASM: Das Computer-Spiel (The Director's Cut)",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 207261,
+    "Name": "Assassins: Ultimate Games Compact Disc",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 90401,
+    "Name": "ATR: All Terrain Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90478,
+    "Name": "Banshee",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90575,
+    "Name": "Base Jumpers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 119681,
+    "Name": "Battle Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482125,
+    "Name": "Battle Squadron CD32 Remix",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 10168,
+    "Name": "Battletoads",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 119682,
+    "Name": "Beavers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90530,
+    "Name": "Beneath a Steel Sky",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90442,
+    "Name": "Benefactor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418216,
+    "Name": "Berusky",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 122521,
+    "Name": "Black Viper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 478716,
+    "Name": "Blue and Red: Fight the Robots!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 423090,
+    "Name": "Bomb Pac",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453936,
+    "Name": "Boppin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451846,
+    "Name": "Boxx Quadrilogy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453879,
+    "Name": "Breathless",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 481313,
+    "Name": "Breathless A32",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 122412,
+    "Name": "Brian the Lion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 122535,
+    "Name": "Brutal Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 122536,
+    "Name": "Brutal: Paws of Fury",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91968,
+    "Name": "Bubba 'n' Stix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 122541,
+    "Name": "Bubble and Squeak",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418165,
+    "Name": "Bubble Bobble Trilogy",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 91969,
+    "Name": "Bump 'N' Burn",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455269,
+    "Name": "Bunnito's Feast",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190345,
+    "Name": "Burnout Ultimate",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 90480,
+    "Name": "Camel Racer",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 422989,
+    "Name": "Candy Puzzle",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 90444,
+    "Name": "Cannon Fodder",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418633,
+    "Name": "Cannon Fodder Collection",
+    "AlternateName": [
+      "Cannon Fodder: The CD32 Collection"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 453895,
+    "Name": "Cardiaxx",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 122548,
+    "Name": "Castles II: Siege & Conquest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455496,
+    "Name": "Castlevania AGA",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 417541,
+    "Name": "CD 200",
+    "AlternateName": [
+      "Amiga CD32 200+ Compilation"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 464520,
+    "Name": "CD32 & Beer",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 447891,
+    "Name": "CD32 Arcade Classics",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 457917,
+    "Name": "CD32-100",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 457919,
+    "Name": "CD32-888",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 454040,
+    "Name": "CDXL Video Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 125117,
+    "Name": "Cedric",
+    "AlternateName": [
+      "Cedric and the Lost Sceptre"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90481,
+    "Name": "Chambers of Shaolin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20262,
+    "Name": "Chuck Rock",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 16901,
+    "Name": "Chuck Rock II: Son of Chuck",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454050,
+    "Name": "Cinemaware Anthology",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 122679,
+    "Name": "Clockwiser: Time is Running Out...",
+    "AlternateName": [
+      "Clockwiser"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453981,
+    "Name": "Cybernetix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190346,
+    "Name": "Cybernoid CD32 Compilation",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 459251,
+    "Name": "CyberPunks 2: Next Generation",
+    "AlternateName": [
+      "Cyberpunks 2"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454003,
+    "Name": "Cyberzerk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 92156,
+    "Name": "D/Generation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10185,
+    "Name": "Dangerous Streets",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 92893,
+    "Name": "Dangerous Streets & Wing Commander",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10186,
+    "Name": "Dark Seed",
+    "AlternateName": [
+      "Darkseed"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125678,
+    "Name": "Death Mask",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125719,
+    "Name": "Deep Core",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90667,
+    "Name": "Defender of the Crown II",
+    "AlternateName": [
+      "Defensor de la Corona II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140430,
+    "Name": "Dennis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155849,
+    "Name": "Die Stadt der Löwen",
+    "AlternateName": [
+      "Die Stadt der Loewen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132079,
+    "Name": "Diggers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179522,
+    "Name": "Diggers & Oscar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454054,
+    "Name": "Digital Illusions Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 125119,
+    "Name": "Disposable Hero",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135267,
+    "Name": "Donk",
+    "AlternateName": [
+      "Donk! The Samurai Duck!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420600,
+    "Name": "Doom",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 420594,
+    "Name": "Doom II",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 92158,
+    "Name": "Dragonstone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482127,
+    "Name": "Duke Nukem 3D CD32 Edition",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 418626,
+    "Name": "Dune II: Battle for Arrakis",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454526,
+    "Name": "Dungeonette: The New Adventure",
+    "AlternateName": [
+      "Dungeonette"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 420616,
+    "Name": "El Dorado",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137675,
+    "Name": "Emerald Mines",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 462656,
+    "Name": "Enciclopedia Elettronica Multimediale Grolier",
+    "AlternateName": [
+      "Enciclopedia Elettronica Multimediale Grolier: Edizione 1994"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135580,
+    "Name": "Erben der Erde: Die große Suche",
+    "AlternateName": [
+      "Erben der Erde: Die Grosse Suche"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420613,
+    "Name": "Eric W Schwartz Collection",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 134561,
+    "Name": "Exile",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 178997,
+    "Name": "Express PD Galore: The Amiga PD & Shareware CD",
+    "AlternateName": [
+      "Express PD Galore"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423686,
+    "Name": "Extractors: The Hanging Worlds of Zarg",
+    "AlternateName": [
+      "Diggers 2"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 453948,
+    "Name": "Factor 5 Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454042,
+    "Name": "FastRAM Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 125120,
+    "Name": "Fears",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 134562,
+    "Name": "Fields of Glory: The Battlefield Action and Leadership Game",
+    "AlternateName": [
+      "Fields of Glory"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132158,
+    "Name": "Fightin' Spirit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10198,
+    "Name": "Fire & Ice: The Daring Adventures of Cool Coyote",
+    "AlternateName": [
+      "Fire & Ice"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 93503,
+    "Name": "Fire Force",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29741,
+    "Name": "Flappy Bird",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 190349,
+    "Name": "Flashback",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 10200,
+    "Name": "Flink",
+    "AlternateName": [
+      "The Misadventures Of Flink"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126219,
+    "Name": "Fly Harder",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457893,
+    "Name": "Fly Harder Special Edition",
+    "AlternateName": [
+      "Fly Harder CD32 (Special Edition)"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 455795,
+    "Name": "Follix",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454041,
+    "Name": "Football Fever",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 453983,
+    "Name": "Foundation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 214047,
+    "Name": "Frog Feast",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 93504,
+    "Name": "Frontier: Elite II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 121930,
+    "Name": "Fury of the Furries",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137676,
+    "Name": "Gamers' Delight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423081,
+    "Name": "Games & Goodies",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482129,
+    "Name": "Gemdalus",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453984,
+    "Name": "Genetic Species",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 474239,
+    "Name": "Ghosts 'n Goblins",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453945,
+    "Name": "Giana Sisters CD32 Collection",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 150320,
+    "Name": "Giana Sisters Special Edition",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 138002,
+    "Name": "Global Effect",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 92894,
+    "Name": "Gloom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464624,
+    "Name": "Gods",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 454060,
+    "Name": "Graftgold: The Complete Amiga Works",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 92916,
+    "Name": "Grandslam Gamer Gold Collection",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126245,
+    "Name": "Guardian",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472997,
+    "Name": "Gulliver",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 138003,
+    "Name": "Gulp!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126203,
+    "Name": "Gunship 2000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459831,
+    "Name": "Hacks and Mods",
+    "AlternateName": [
+      "AJ45: Hacks and Mods CD32"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 449192,
+    "Name": "Harem Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190350,
+    "Name": "Heart of the Alien: Out of this World Parts I and II",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 128304,
+    "Name": "Heimdall 2",
+    "AlternateName": [
+      "Heimdall 2: Into The Hall Of Worlds"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 215577,
+    "Name": "Heroes of Gorluth",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 138004,
+    "Name": "HeroQuest II: Legacy of Sorasil",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 480360,
+    "Name": "Hired Guns",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 454051,
+    "Name": "Horizontal S.E.U Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 453978,
+    "Name": "Hudson Soft Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 128305,
+    "Name": "Humans III: Evolution: Lost in Time...",
+    "AlternateName": [
+      "Humans 3: Evolution: Lost in Time..."
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 454068,
+    "Name": "Hunter",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 481592,
+    "Name": "Hybris",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 457922,
+    "Name": "Hybris & Battle Squadron",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 135579,
+    "Name": "IK+",
+    "AlternateName": [
+      "International Karate +"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138005,
+    "Name": "Impossible Mission 2025: The Special Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454033,
+    "Name": "Indy Heat / Super Off-Road",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 421383,
+    "Name": "Inferno",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 190351,
+    "Name": "Inherit the Earth: Quest for the Orb",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 138006,
+    "Name": "International Open Golf Championship",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138059,
+    "Name": "International Sensible Soccer: World Champions",
+    "AlternateName": [
+      "International Sensible Soccer: World Champions",
+      "Sensible Soccer: International Edition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453927,
+    "Name": "Inviyya",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454038,
+    "Name": "Isometric Racer Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 418218,
+    "Name": "Jaguar XJ220",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 125135,
+    "Name": "James Pond 2: RoboCod",
+    "AlternateName": [
+      "James Pond 2: Codename RoboCod"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 92918,
+    "Name": "James Pond 3: Operation Starfi5h",
+    "AlternateName": [
+      "James Pond 3: Operation Starfish"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135578,
+    "Name": "Jetstrike CD32",
+    "AlternateName": [
+      "Jetstrike"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423102,
+    "Name": "Jim Power in Mutant Planet",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 138007,
+    "Name": "John Barnes European Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125137,
+    "Name": "Jungle Strike: The Sequel to Desert Strike",
+    "AlternateName": [
+      "Jungle Strike"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 140431,
+    "Name": "Kang Fu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453887,
+    "Name": "Kick Off Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 134563,
+    "Name": "Kid Chaos",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138049,
+    "Name": "Kingpin: Arcade Sports Bowling",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 92919,
+    "Name": "Lamborghini American Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 201474,
+    "Name": "Land of Genesis",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 32638,
+    "Name": "Last Ninja 3",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 215578,
+    "Name": "Leading Lap MPV",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 121945,
+    "Name": "Legends",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 135577,
+    "Name": "Lemmings",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10219,
+    "Name": "Liberation: Captive II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453893,
+    "Name": "Liquid Kids",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418214,
+    "Name": "Liquid Kids & Snow Bros",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 133268,
+    "Name": "Litil Divil",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454532,
+    "Name": "Lotus Esprit Turbo Challenge",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 20263,
+    "Name": "Lotus Trilogy",
+    "AlternateName": [
+      "The Classic Lotus Trilogy"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454531,
+    "Name": "Lotus Turbo Challenge 2",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 215583,
+    "Name": "Lucky Five",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 205620,
+    "Name": "Lunar-C",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142875,
+    "Name": "MAG!!!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203289,
+    "Name": "Magic Island",
+    "AlternateName": [
+      "Magic Island: The Secret of Stones"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454081,
+    "Name": "Magic Number",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454075,
+    "Name": "Magic Premium",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454082,
+    "Name": "Magnetic Fields: The Complete Amiga Works",
+    "AlternateName": [
+      "Magnetic Fields"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 138051,
+    "Name": "Manchester United: Premier League Champions",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453960,
+    "Name": "Marble Madness",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454528,
+    "Name": "Maria Renard's Revenge",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 138052,
+    "Name": "Marvin's Marvellous Adventure",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 449091,
+    "Name": "Mathematik Leicht Gemacht",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29569,
+    "Name": "Mean Arenas",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454048,
+    "Name": "Megadrive Classic Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 472097,
+    "Name": "MegaRace",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 455802,
+    "Name": "MeMO",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 10224,
+    "Name": "Microcosm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138054,
+    "Name": "Mitre Soccer Superstars",
+    "AlternateName": [
+      "Soccer Superstars"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190352,
+    "Name": "Moonstone",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454549,
+    "Name": "More! Lemmings",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 10225,
+    "Name": "Morph",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420593,
+    "Name": "Mutation Gold Compilation: Limited Collectors Edition",
+    "AlternateName": [
+      "Mutation Gold Compilation"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10226,
+    "Name": "Myth: History in the Making",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 10227,
+    "Name": "Naughty Ones",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 454078,
+    "Name": "NEO: The Complete Amiga Works",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 93505,
+    "Name": "Nick Faldos Championship Golf",
+    "AlternateName": [
+      "Nick Faldo'",
+      "Nick Faldo's Championshp Golf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 95654,
+    "Name": "Nigel Mansell's World Championship",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423118,
+    "Name": "Now That's What I Call Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423566,
+    "Name": "Now That's What I Call Games 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456114,
+    "Name": "Now That's What I Call Games 3: Games & Goodies",
+    "AlternateName": [
+      "Now That's What I Call Games 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453982,
+    "Name": "onEscapee",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454049,
+    "Name": "Only AGA",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 177141,
+    "Name": "Oscar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454065,
+    "Name": "Overhead Racer Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 93506,
+    "Name": "Overkill & Lunar-C",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 93507,
+    "Name": "PGA European Tour",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457892,
+    "Name": "Phoenix Fighters",
+    "AlternateName": [
+      "Phoenix Fighters CD32"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 29573,
+    "Name": "Pierre le Chef is... Out to Lunch",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 93508,
+    "Name": "Pinball Fantasies",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125831,
+    "Name": "Pinball Illusions",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138055,
+    "Name": "Pinball Prelude",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 138094,
+    "Name": "Pinocchio",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10236,
+    "Name": "Pirates! Gold",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169085,
+    "Name": "Pong 4k",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 138057,
+    "Name": "Power Drive",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 178370,
+    "Name": "Power-Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 95655,
+    "Name": "Premiere",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464623,
+    "Name": "Premiere (enhanced version)",
+    "AlternateName": [
+      "Premiere  (JOTD)"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 418627,
+    "Name": "Press Play on Pad: The Demoscene Disc",
+    "AlternateName": [
+      "COBE001: Press Play on Pad: The Demoscene Disc"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 138026,
+    "Name": "Prey: An Alien Encounter",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 125118,
+    "Name": "Project-X & F17 Challenge",
+    "AlternateName": [
+      "Project-X SE & F17 Challenge",
+      "Project-X Special Edition & F17 Challenge"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138058,
+    "Name": "Project-X & Ultimate Body Blows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203965,
+    "Name": "Project-X Special Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454356,
+    "Name": "Project: Quest: Chapter I-IV",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 418347,
+    "Name": "Projekt: Lila",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454036,
+    "Name": "Psygnosis Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454046,
+    "Name": "Puzzle Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 460878,
+    "Name": "Puzznic",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453888,
+    "Name": "Quasar Wars",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 95656,
+    "Name": "Quik",
+    "AlternateName": [
+      "Quik the Thunder Rabbit"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203966,
+    "Name": "Qwak",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457927,
+    "Name": "R-Types",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 122896,
+    "Name": "Rally Championships",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454037,
+    "Name": "Readysoft Cartoon Collection",
+    "AlternateName": [
+      "AJ29 - Readysoft Cartoon Collection"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454076,
+    "Name": "Reunion",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 453939,
+    "Name": "RGCD Arcade Vol.1",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453943,
+    "Name": "RGCD Arcade Vol.2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454013,
+    "Name": "RGCD Arcade Vol.3",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453890,
+    "Name": "RGCD Arcade Vol.4",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 457921,
+    "Name": "RGCD Racers Vol.1",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453932,
+    "Name": "Rick Dangerous CD32 Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 455791,
+    "Name": "Rick Dangerous Enhanced",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 455803,
+    "Name": "Ring around the World",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 29577,
+    "Name": "Rise of the Robots",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 215581,
+    "Name": "Road Avenger",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 90497,
+    "Name": "Roadkill",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 453908,
+    "Name": "Rod-Land",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 481653,
+    "Name": "RumbleX",
+    "AlternateName": [],
+    "ReleaseType": "Early Access"
+  },
+  {
+    "DatabaseID": 454062,
+    "Name": "Run 'n Gun Collection",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 138050,
+    "Name": "Ryder Cup: Johnnie Walker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454014,
+    "Name": "Rygar: Legendary Warrior",
+    "AlternateName": [
+      "Rygar"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 126206,
+    "Name": "Sabre Team",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457928,
+    "Name": "Saint Dragon",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 421308,
+    "Name": "Santa Run",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454023,
+    "Name": "Screech",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 95523,
+    "Name": "Seek & Destroy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135838,
+    "Name": "Sensible Soccer: European Champions",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454039,
+    "Name": "Sensible Software Collection: The Complete Amiga Works",
+    "AlternateName": [
+      "AJ37 - Sensible Software Collection",
+      "AJ37 - Sensible Software - The Complete Works",
+      "Sensible Software Collection"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454052,
+    "Name": "Seven Over Par Amiga Golf Classics",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 126209,
+    "Name": "Shadow Fighter",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 420615,
+    "Name": "Shadow of the Beast Trilogy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 207259,
+    "Name": "Sheer Delight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464627,
+    "Name": "Silkworm",
+    "AlternateName": [
+      "Silkworm (JOTD)"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 457923,
+    "Name": "Silkworm Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 95657,
+    "Name": "Simon the Sorcerer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10313,
+    "Name": "Skeleton Krew",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455796,
+    "Name": "SkillGrid",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190353,
+    "Name": "Slam Tilt",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 138060,
+    "Name": "Sleepwalker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138095,
+    "Name": "Sleepwalker & Pinball Fantasies",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126215,
+    "Name": "Soccer Kid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418637,
+    "Name": "Solomon's Key 1 & 2",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 125111,
+    "Name": "Speedball 2: Brutal Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482175,
+    "Name": "Splatterhouse",
+    "AlternateName": [
+      "Splatterhouse: A1200 Edition"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 32642,
+    "Name": "Sports: Football",
+    "AlternateName": [
+      "Amiga CD32 Sports: Football",
+      "Amiga CD Football"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 135576,
+    "Name": "Star Crusader",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454446,
+    "Name": "Star Dust Wars",
+    "AlternateName": [
+      "Star Dust Wars: Director's Cut"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 460537,
+    "Name": "StepFive",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454084,
+    "Name": "Stock Classic Amiga Scene 2016",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454057,
+    "Name": "Stock Classic Amiga Scene 2017",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 138061,
+    "Name": "Striker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29578,
+    "Name": "Strip Pot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 215579,
+    "Name": "Stunt Car Racer",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 10307,
+    "Name": "Subwar 2050: The Underwater Combat Simulation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138056,
+    "Name": "Summer Olympix",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 138062,
+    "Name": "Super League Manager",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10306,
+    "Name": "Super Methane Bros",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 10295,
+    "Name": "Super Putty",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 132168,
+    "Name": "Super Skidmarks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455433,
+    "Name": "Super Star Wars Holiday Special",
+    "AlternateName": [
+      "Super Star Wars Holiday Special AGA"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 133266,
+    "Name": "Super Stardust",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126208,
+    "Name": "Super Street Fighter II Turbo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418301,
+    "Name": "Supercars II AGA",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 125464,
+    "Name": "Superfrog",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138001,
+    "Name": "Surf Ninjas",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 481485,
+    "Name": "SWIV",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 125493,
+    "Name": "Syndicate",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 454053,
+    "Name": "System 3 Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 453926,
+    "Name": "T-Racer",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 472996,
+    "Name": "T-Zer0",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454652,
+    "Name": "Tale of Evil",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189990,
+    "Name": "Team17 Anthology",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454035,
+    "Name": "Team17 Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 458891,
+    "Name": "Temptations",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454070,
+    "Name": "Tennis Tossers",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 90403,
+    "Name": "The Big 6",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454029,
+    "Name": "The Bitmap Brothers Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 90445,
+    "Name": "The Chaos Engine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90484,
+    "Name": "The Clue!",
+    "AlternateName": [
+      "Der Clou!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133489,
+    "Name": "The Final Gate",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423805,
+    "Name": "The Great Escape of Billy Burglar",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190348,
+    "Name": "The Guinness Disc of Records: Second Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 122333,
+    "Name": "The Humans",
+    "AlternateName": [
+      "Humans 1 and 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418184,
+    "Name": "The Kiwi's Tale",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 92920,
+    "Name": "The Labyrinth of Time",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 92917,
+    "Name": "The Lost Vikings",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128297,
+    "Name": "The Seven Gates of Jambala",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126217,
+    "Name": "The Speris Legacy",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 454063,
+    "Name": "The Star Wars Trilogy",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 453897,
+    "Name": "The Ultimate Amiga Dizzy Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 133269,
+    "Name": "Theme Park",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138063,
+    "Name": "Thomas the Tank Engine & Friends Pinball",
+    "AlternateName": [
+      "Thomas the Tank Engine's Pinball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 215582,
+    "Name": "Time Gal",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453959,
+    "Name": "Toki",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 178603,
+    "Name": "Top 100 Games CD32",
+    "AlternateName": [
+      "Top 100 Games"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10291,
+    "Name": "Top Gear 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10290,
+    "Name": "Total Carnage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457916,
+    "Name": "Treasure Island Dizzy",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 29568,
+    "Name": "Trivial Pursuit: The CD32 Edition",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 134564,
+    "Name": "Trolls",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454015,
+    "Name": "Tubular Worlds",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454011,
+    "Name": "Turbo Trax",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 144125,
+    "Name": "Turrican Anthology",
+    "AlternateName": [
+      "Turrican Trilogy"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 457924,
+    "Name": "Turrican Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 133239,
+    "Name": "UFO: Enemy Unknown",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10303,
+    "Name": "Ultimate Body Blows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418262,
+    "Name": "Ultimate Fighters",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454056,
+    "Name": "Ultimate Lemmings Collection",
+    "AlternateName": [
+      "AJ42 - The Ultimate Lemmings Collection"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 138064,
+    "Name": "Ultimate Super Skidmarks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132169,
+    "Name": "Universe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454030,
+    "Name": "Unreleased Game Collection",
+    "AlternateName": [
+      "AJ11 - Unreleased Amiga Game Collection CD32",
+      "Unreleased Amiga Game Collection CD32"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454034,
+    "Name": "Vertical SEU Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 418213,
+    "Name": "Virocop CD32",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454044,
+    "Name": "Vision Software Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 138065,
+    "Name": "Vital Light",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454059,
+    "Name": "Vivid Image Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 453952,
+    "Name": "Voxel Double Pack",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 453882,
+    "Name": "Walker",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 453985,
+    "Name": "Wasted Dreams",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457918,
+    "Name": "Watchtower",
+    "AlternateName": [
+      "Watchtower CD32"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 138066,
+    "Name": "Wembley International Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138067,
+    "Name": "Wendetta 2175",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 135575,
+    "Name": "Whale's Voyage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138068,
+    "Name": "Whizz",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 138069,
+    "Name": "Wild Cup Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 138070,
+    "Name": "Will Bridge: Initiation Junior",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454006,
+    "Name": "Wing Commander",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418215,
+    "Name": "Wiz: Quest for the Magic Lantern",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 464625,
+    "Name": "Wonder Dog",
+    "AlternateName": [
+      "Wonder Dog CD32",
+      "Wonder Dog (JOTD)"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453990,
+    "Name": "Wonderboy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 419360,
+    "Name": "Word Construction Set",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10288,
+    "Name": "Worms",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 418217,
+    "Name": "Wrong Way Back",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 453924,
+    "Name": "X-Out & Z-Out",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 462087,
+    "Name": "Xenon 2: Megablast",
+    "AlternateName": [
+      "Xenon 2 Megablast"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454085,
+    "Name": "Ye Olde Pirate Collection",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454892,
+    "Name": "Yoomp!",
+    "AlternateName": [
+      "Amiga Yoomp!"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 462653,
+    "Name": "Your Privacy Assured",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 119362,
+    "Name": "Zool 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 32639,
+    "Name": "Zool: Ninja of the 'Nth' Dimension",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

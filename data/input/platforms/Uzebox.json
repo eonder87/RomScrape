@@ -1,0 +1,38 @@
+[
+  {
+    "DatabaseID": 458408,
+    "Name": "Joyrider",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458857,
+    "Name": "Ruby Crush",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458858,
+    "Name": "Space Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 458466,
+    "Name": "Stormforce",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460077,
+    "Name": "XOR",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458471,
+    "Name": "Zombienator",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

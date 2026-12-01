@@ -1,0 +1,206 @@
+[
+  {
+    "DatabaseID": 182661,
+    "Name": "Backgammon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182662,
+    "Name": "Bris de Glace: Hard Hat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193440,
+    "Name": "Carte de France",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177884,
+    "Name": "Citadelle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193439,
+    "Name": "Complements et Multiples",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 220208,
+    "Name": "Divertissements",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447072,
+    "Name": "Découverte du Basic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177883,
+    "Name": "Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182663,
+    "Name": "Glouton: Munchkin",
+    "AlternateName": [
+      "Glouton",
+      "Glouton et Voraces"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182664,
+    "Name": "Helicoptere: Helicopter Rescue",
+    "AlternateName": [
+      "Helicoptere",
+      "Hélicoptère"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182737,
+    "Name": "Jeu de Tarot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182727,
+    "Name": "L'Abeille: Spina the Bee",
+    "AlternateName": [
+      "L'Abeille"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192080,
+    "Name": "La Carotte Malicieuse: Reperage et Deplacement Sur un Plan Quadrille",
+    "AlternateName": [
+      "La Carotte Malicieuse"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446790,
+    "Name": "La cle des chants",
+    "AlternateName": [
+      "La clé des chants"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182726,
+    "Name": "La Moto Infernale",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182665,
+    "Name": "Le Fou Volant: Air Battle",
+    "AlternateName": [
+      "Le Fou Volant"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182728,
+    "Name": "Le Monstre: Space Monster",
+    "AlternateName": [
+      "Le Monstre"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193441,
+    "Name": "Lire Vite et Bien",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446705,
+    "Name": "Mes premiers mots croises",
+    "AlternateName": [
+      "Mes premiers mots croisés"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446734,
+    "Name": "Microjeux: Cocktail de Jeux",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182729,
+    "Name": "Mission Omega",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182730,
+    "Name": "Monkey Academy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193442,
+    "Name": "Mots en Fleurs: Construire des Mots",
+    "AlternateName": [
+      "Mots en Fleurs"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193443,
+    "Name": "Preterite Star",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182731,
+    "Name": "Simulateur de Vol",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182732,
+    "Name": "Staroc",
+    "AlternateName": [
+      "Star-Roc"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193444,
+    "Name": "Systeme Metrique",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182734,
+    "Name": "Tortues: Turtles",
+    "AlternateName": [
+      "Tortues"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182735,
+    "Name": "US Rallye",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182736,
+    "Name": "Viking",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

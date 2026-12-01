@@ -1,0 +1,822 @@
+[
+  {
+    "DatabaseID": 22351,
+    "Name": "AirCars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189867,
+    "Name": "Aircars 94",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 422040,
+    "Name": "Alice's Mom's Rescue",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3962,
+    "Name": "Alien vs Predator",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 205311,
+    "Name": "Another World",
+    "AlternateName": [
+      "Out of This World"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 156761,
+    "Name": "Arena Football '95",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 422096,
+    "Name": "Asteroids",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 190572,
+    "Name": "AstroStorm",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3963,
+    "Name": "Atari Karts",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422076,
+    "Name": "Atomic Reloaded",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 9849,
+    "Name": "Attack of the Mutant Penguins",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156789,
+    "Name": "Barkley Shut Up and Jam!",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 30132,
+    "Name": "BattleSphere",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165280,
+    "Name": "BattleSphere Gold",
+    "AlternateName": [
+      "Battle Sphere Gold"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190610,
+    "Name": "Beebris",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 198712,
+    "Name": "Birth of the Phoenix",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466534,
+    "Name": "Black Out!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192272,
+    "Name": "Brawn and Brains",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 13358,
+    "Name": "Breakout 2000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156794,
+    "Name": "Brett Hull NHL Hockey",
+    "AlternateName": [
+      "Brett Hull Hockey",
+      "Jaguar Hockey"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 14801,
+    "Name": "Brutal Sports Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3964,
+    "Name": "Bubsy in Fractured Furry Tales",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3965,
+    "Name": "Cannon Fodder",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14797,
+    "Name": "Checkered Flag",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472000,
+    "Name": "Classic Kong",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2517,
+    "Name": "Club Drive",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189927,
+    "Name": "Custodian",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2518,
+    "Name": "Cybermorph",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451083,
+    "Name": "Cybernoid II: The Revenge",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 451060,
+    "Name": "Cybernoid: The Fighting Machine",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 13357,
+    "Name": "Defender 2000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 189955,
+    "Name": "Defender of the Crown",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190611,
+    "Name": "Degz",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 2878,
+    "Name": "DOOM",
+    "AlternateName": [
+      "Doom - Evil Unleashed"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451089,
+    "Name": "DOOM II",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3966,
+    "Name": "Double Dragon V: The Shadow Falls",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146376,
+    "Name": "Downfall",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 189985,
+    "Name": "Downfall +",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3967,
+    "Name": "Dragon: The Bruce Lee Story",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193527,
+    "Name": "Escape 2042: The Truth Defenders",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3968,
+    "Name": "Evolution: Dino Dudes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190053,
+    "Name": "Expressway",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 479940,
+    "Name": "Fallen Angels",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 193526,
+    "Name": "Fantasy World Dizzy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3992,
+    "Name": "Fever Pitch Soccer",
+    "AlternateName": [
+      "Head-On Soccer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3969,
+    "Name": "Fight for Life",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2846,
+    "Name": "Flashback: The Quest for Identity",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3974,
+    "Name": "Flip Out!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156795,
+    "Name": "Frog Feast",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 479947,
+    "Name": "Gem Race",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190614,
+    "Name": "Half Circle 8bitter",
+    "AlternateName": [
+      "Half Circle - 8biteer"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190052,
+    "Name": "Head Over Heels",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202273,
+    "Name": "High Voltage C Maze",
+    "AlternateName": [
+      "TRF Maze"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190649,
+    "Name": "HMS RaptoR",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 20271,
+    "Name": "Hover Strike",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20272,
+    "Name": "Hyper Force",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3993,
+    "Name": "I-War",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 192190,
+    "Name": "Impossamole",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20275,
+    "Name": "International Sensible Soccer",
+    "AlternateName": [
+      "Sensible Soccer: International Edition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3975,
+    "Name": "Iron Soldier",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22392,
+    "Name": "Iron Soldier 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156797,
+    "Name": "Jack Nicklaus Cyber Golf",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 177957,
+    "Name": "Jagmarble",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 479946,
+    "Name": "JagRacer",
+    "AlternateName": [
+      "Jag Racer"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470230,
+    "Name": "Jaguar Hockey League 15",
+    "AlternateName": [
+      "JHL 15"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 190269,
+    "Name": "Jeff Minter Classics",
+    "AlternateName": [
+      "Llamatron 2112 & Revenge of the Mutant Camels"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 481730,
+    "Name": "Jumping at Shadows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3976,
+    "Name": "Kasumi Ninja",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190650,
+    "Name": "Kobayashi Maru",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192234,
+    "Name": "Last Strike",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 192245,
+    "Name": "Loopz",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20273,
+    "Name": "Missile Command 3D",
+    "AlternateName": [
+      "Missile Command VR"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 448637,
+    "Name": "Mortal Kombat",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 202151,
+    "Name": "Native",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3977,
+    "Name": "NBA Jam: Tournament Edition",
+    "AlternateName": [
+      "NBA Jam T.E."
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460651,
+    "Name": "OutRun",
+    "AlternateName": [
+      "Out Run"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 156806,
+    "Name": "Phase Zero",
+    "AlternateName": [
+      "Phase Zero Demo"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 3978,
+    "Name": "Pinball Fantasies",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3979,
+    "Name": "Pitfall: The Mayan Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156807,
+    "Name": "Plucky Duck in Hollywood Hijinks",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 14798,
+    "Name": "Power Drive Rally",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190655,
+    "Name": "Project One",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 165259,
+    "Name": "Protector",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20274,
+    "Name": "Protector: Special Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3980,
+    "Name": "Raiden",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3982,
+    "Name": "Rayman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190379,
+    "Name": "Rebooteroids",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 479949,
+    "Name": "Rings",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 190656,
+    "Name": "Rocks Off!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3983,
+    "Name": "Ruiner Pinball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470797,
+    "Name": "SkyCopter II",
+    "AlternateName": [
+      "Sky Copter II"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 20277,
+    "Name": "Skyhammer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156808,
+    "Name": "Slam Racer",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 20278,
+    "Name": "Soccer Kid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 194375,
+    "Name": "Soccer Kid & Frog Feast",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 20279,
+    "Name": "Space War 2000",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 194381,
+    "Name": "Speedball 2",
+    "AlternateName": [
+      "Speedball 2: Brutal Deluxe"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 208585,
+    "Name": "Speedster II",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 466535,
+    "Name": "Star Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 460709,
+    "Name": "Stunt Car Racer",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3984,
+    "Name": "Super Burnout",
+    "AlternateName": [
+      "Burn Out"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3985,
+    "Name": "SuperCross 3D",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190504,
+    "Name": "Switchblade",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 3986,
+    "Name": "Syndicate",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 425864,
+    "Name": "Teenage Mutant Hero Turtles: The Coin-Up",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 3987,
+    "Name": "Tempest 2000",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156810,
+    "Name": "Thea Realm Fighters",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 14796,
+    "Name": "Theme Park",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156809,
+    "Name": "Tiny Toon Adventures",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 20280,
+    "Name": "Total Carnage",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 13355,
+    "Name": "Towers II: Plight of the Stargazer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 195137,
+    "Name": "Treasure Island Dizzy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 20281,
+    "Name": "Trevor McFur in the Crescent Galaxy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20282,
+    "Name": "Troy Aikman NFL Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 479951,
+    "Name": "Tube 2020",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 479938,
+    "Name": "Tube SE",
+    "AlternateName": [
+      "Tube: SE",
+      "Tube: Second Edition"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 423774,
+    "Name": "Ultimate Brain Games",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 3988,
+    "Name": "Ultra Vortek",
+    "AlternateName": [
+      "Ultra Vortex"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14800,
+    "Name": "Val d'Isére Skiing and Snowboarding",
+    "AlternateName": [
+      "Val d'Isere Skiing and Snowboarding"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 156811,
+    "Name": "Virtual VCS",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 3989,
+    "Name": "White Men Can't Jump",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460840,
+    "Name": "Wings of Death",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3990,
+    "Name": "Wolfenstein 3D",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20276,
+    "Name": "Worms",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190530,
+    "Name": "Xenon 2: Megablast",
+    "AlternateName": [
+      "Xenon 2 - Megablast"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 13356,
+    "Name": "Zero 5",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 2581,
+    "Name": "Zool 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3991,
+    "Name": "Zoop",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 200446,
+    "Name": "Zzyorxx II",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  }
+]

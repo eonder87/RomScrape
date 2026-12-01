@@ -1,0 +1,600 @@
+[
+  {
+    "DatabaseID": 457006,
+    "Name": "13 Out",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459645,
+    "Name": "Amalthea",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 168919,
+    "Name": "Astroball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459531,
+    "Name": "BattleZone",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 182887,
+    "Name": "Batz 'n Balls",
+    "AlternateName": [
+      "Batz 'n' Balls"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460046,
+    "Name": "Blokker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459921,
+    "Name": "Boggle Bubble",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 182888,
+    "Name": "Boing!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459808,
+    "Name": "Booty",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459754,
+    "Name": "Bowin and the Count Dracula",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459538,
+    "Name": "Bubble Ghost",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459839,
+    "Name": "CMS The Games Collection",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459880,
+    "Name": "Colony",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459646,
+    "Name": "Dave Infuriators",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459647,
+    "Name": "Dave Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459881,
+    "Name": "Daylight Robbery",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459861,
+    "Name": "Days of Sorcery",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459493,
+    "Name": "Defender",
+    "AlternateName": [
+      "Sam Defender"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 179794,
+    "Name": "Defenders of the Earth",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459918,
+    "Name": "DERF",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459859,
+    "Name": "Domino Box",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459750,
+    "Name": "Double Top",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459845,
+    "Name": "Dyadic",
+    "AlternateName": [
+      "Craft / Snakemania"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182889,
+    "Name": "Dyzonium",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459810,
+    "Name": "EGGBuM",
+    "AlternateName": [
+      "Extremely Good Game By Unc and Manga"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459600,
+    "Name": "Elite",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177855,
+    "Name": "Escape from the Planet of the Robot Monsters",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459172,
+    "Name": "Exodus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459492,
+    "Name": "Flappy Bird",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 182890,
+    "Name": "Football League Manager",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459848,
+    "Name": "Future Ball",
+    "AlternateName": [
+      "SAM Multipack 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460045,
+    "Name": "GameBoy Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 459751,
+    "Name": "Gold Mine",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 460067,
+    "Name": "Grubbing For Gold",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459903,
+    "Name": "Have You Lost Your Marbles Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459171,
+    "Name": "Hexagonia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459902,
+    "Name": "Hot Pursuit",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 182891,
+    "Name": "Impatience",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459935,
+    "Name": "Invasion",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459934,
+    "Name": "Invasion II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182892,
+    "Name": "Klax",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459904,
+    "Name": "Kolumns",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459650,
+    "Name": "L'Abbaye Des Morts",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459900,
+    "Name": "Legacy",
+    "AlternateName": [
+      "Legado"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459862,
+    "Name": "Legend of Eshan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182893,
+    "Name": "Lemmings",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 461037,
+    "Name": "Little Genius",
+    "AlternateName": [
+      "Little Genius 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460082,
+    "Name": "Lovehearts",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459856,
+    "Name": "Magic Caves",
+    "AlternateName": [
+      "Magic Caves 2002"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 182895,
+    "Name": "Manic Miner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184219,
+    "Name": "Mind Games 1",
+    "AlternateName": [
+      "Mind Games I"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184220,
+    "Name": "Mind Games 2",
+    "AlternateName": [
+      "Mind Games II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460135,
+    "Name": "Mines of Magrathea",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459491,
+    "Name": "Moby DX",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459601,
+    "Name": "Momentum",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182894,
+    "Name": "Oh No! More Lemmings",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460119,
+    "Name": "Pac-Man",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459498,
+    "Name": "Pang",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 182896,
+    "Name": "Parallax",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182897,
+    "Name": "Pipe Mania!!",
+    "AlternateName": [
+      "Pipe Mania"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182898,
+    "Name": "Prince of Persia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182899,
+    "Name": "Quizball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459552,
+    "Name": "Rick Dangerous",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 460132,
+    "Name": "Safari Sam",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182900,
+    "Name": "Sam Cards",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459849,
+    "Name": "SAM Strikes Out!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459832,
+    "Name": "Sam the Bandit",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459722,
+    "Name": "SAM'X",
+    "AlternateName": [
+      "Sam'X"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459599,
+    "Name": "SamMines",
+    "AlternateName": [
+      "SAM Mines"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459844,
+    "Name": "Samtona: Mk1 750cc",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 441351,
+    "Name": "Snare",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459648,
+    "Name": "Sophistry",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459840,
+    "Name": "Soul Magician",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 179796,
+    "Name": "Sphera",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182901,
+    "Name": "Splat!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460084,
+    "Name": "Sploids",
+    "AlternateName": [
+      "Samoids"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459577,
+    "Name": "Street Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459581,
+    "Name": "T 'n' T",
+    "AlternateName": [
+      "Teddy n Tamara"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459866,
+    "Name": "Tetris (Cooking Circle)",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 460047,
+    "Name": "Tetris (Lord Insanity)",
+    "AlternateName": [
+      "Tetris (The Lords)"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459837,
+    "Name": "The Adventures of Captain Comic",
+    "AlternateName": [
+      "Captain Comic"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459651,
+    "Name": "The Bulgulators",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 179795,
+    "Name": "The Famous Five: Five on a Treasure Island",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459858,
+    "Name": "The Garden Centre of the Universe",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459860,
+    "Name": "The Golden Sword of Bhakhor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460081,
+    "Name": "The Lost Disks of SAM",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 420678,
+    "Name": "The Witching Hour",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460653,
+    "Name": "Vegetable Vacation",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182902,
+    "Name": "WaterWorks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459809,
+    "Name": "WaterWorks 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459625,
+    "Name": "Wop Gamma",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459931,
+    "Name": "Wubtris",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459724,
+    "Name": "XOR",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 459920,
+    "Name": "Xplosive: Seek and Destroy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  }
+]

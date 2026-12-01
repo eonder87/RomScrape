@@ -1,0 +1,235 @@
+[
+  {
+    "DatabaseID": 2434,
+    "Name": "1941: Counter Attack",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "1941", "Stat": null, "Superstat": null },
+        { "Name": "1941j", "Stat": null, "Superstat": null },
+        { "Name": "1941r1", "Stat": null, "Superstat": null },
+        { "Name": "1941u", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 202,
+    "Name": "1942",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "1942", "Stat": null, "Superstat": null },
+        { "Name": "1942a", "Stat": null, "Superstat": null },
+        { "Name": "1942abl", "Stat": null, "Superstat": null },
+        { "Name": "1942b", "Stat": null, "Superstat": null },
+        { "Name": "1942h", "Stat": null, "Superstat": null },
+        { "Name": "1942iti", "Stat": null, "Superstat": null },
+        { "Name": "1942p", "Stat": null, "Superstat": null },
+        { "Name": "1942w", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 485584,
+    "Name": "1943 Kai: Midway Kaisen",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "1943kai", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 7882,
+    "Name": "1943: The Battle of Midway",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "1943", "Stat": null, "Superstat": null },
+        { "Name": "1943b", "Stat": null, "Superstat": null },
+        { "Name": "1943bj", "Stat": null, "Superstat": null },
+        { "Name": "1943j", "Stat": null, "Superstat": null },
+        { "Name": "1943ja", "Stat": null, "Superstat": null },
+        { "Name": "1943jah", "Stat": null, "Superstat": null },
+        { "Name": "1943u", "Stat": null, "Superstat": null },
+        { "Name": "1943ua", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 35324,
+    "Name": "1943: The Battle of Midway: Mark II",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "1943mii", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 2435,
+    "Name": "1944: The Loop Master",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "1944", "Stat": null, "Superstat": null },
+        { "Name": "1944d", "Stat": null, "Superstat": null },
+        { "Name": "1944j", "Stat": null, "Superstat": null },
+        { "Name": "1944u", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 2433,
+    "Name": "19XX: The War Against Destiny",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "19xx", "Stat": null, "Superstat": null },
+        { "Name": "19xxa", "Stat": null, "Superstat": null },
+        { "Name": "19xxar1", "Stat": null, "Superstat": null },
+        { "Name": "19xxb", "Stat": null, "Superstat": null },
+        { "Name": "19xxd", "Stat": null, "Superstat": null },
+        { "Name": "19xxh", "Stat": null, "Superstat": null },
+        { "Name": "19xxj", "Stat": null, "Superstat": null },
+        { "Name": "19xxjr1", "Stat": null, "Superstat": null },
+        { "Name": "19xxjr2", "Stat": null, "Superstat": null },
+        { "Name": "19xxu", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 32307,
+    "Name": "JoJo's Bizarre Adventure: Heritage for the Future",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "jojoba/cap-jjm-0.chd" },
+        { "Name": "jojoba/cap-jjm-1.chd" },
+        { "Name": "jojoba", "Stat": null, "Superstat": null },
+        { "Name": "jojobajr1", "Stat": null, "Superstat": null },
+        { "Name": "jojobajr2", "Stat": null, "Superstat": null },
+        { "Name": "jojoban", "Stat": null, "Superstat": null },
+        { "Name": "jojobaner1", "Stat": null, "Superstat": null },
+        { "Name": "jojobaner2", "Stat": null, "Superstat": null },
+        { "Name": "jojobanr1", "Stat": null, "Superstat": null },
+        { "Name": "jojobanr2", "Stat": null, "Superstat": null },
+        { "Name": "jojobar1", "Stat": null, "Superstat": null },
+        { "Name": "jojobar2", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 37427,
+    "Name": "JoJo's Venture",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "jojo/cap-jjk-2.chd" },
+        { "Name": "jojo/cap-jjk-3.chd" },
+        { "Name": "jojo/cap-jjk000.chd" },
+        { "Name": "jojo", "Stat": null, "Superstat": null },
+        { "Name": "jojoa", "Stat": null, "Superstat": null },
+        { "Name": "jojoar1", "Stat": null, "Superstat": null },
+        { "Name": "jojoar2", "Stat": null, "Superstat": null },
+        { "Name": "jojoj", "Stat": null, "Superstat": null },
+        { "Name": "jojojr1", "Stat": null, "Superstat": null },
+        { "Name": "jojojr2", "Stat": null, "Superstat": null },
+        { "Name": "jojon", "Stat": null, "Superstat": null },
+        { "Name": "jojonr1", "Stat": null, "Superstat": null },
+        { "Name": "jojonr2", "Stat": null, "Superstat": null },
+        { "Name": "jojor1", "Stat": null, "Superstat": null },
+        { "Name": "jojor2", "Stat": null, "Superstat": null },
+        { "Name": "jojou", "Stat": null, "Superstat": null },
+        { "Name": "jojour1", "Stat": null, "Superstat": null },
+        { "Name": "jojour2", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 8269,
+    "Name": "Red Earth",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "redearth/cap-wzd-3.chd" },
+        { "Name": "redearth/cap-wzd-5.chd" },
+        { "Name": "redearth", "Stat": null, "Superstat": null },
+        { "Name": "redearthn", "Stat": null, "Superstat": null },
+        { "Name": "redearthnr1", "Stat": null, "Superstat": null },
+        { "Name": "redearthr1", "Stat": null, "Superstat": null },
+        { "Name": "warzard", "Stat": null, "Superstat": null },
+        { "Name": "warzardr1", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 39659,
+    "Name": "Street Fighter III: 2nd Impact: Giant Attack",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "sfiii2/cap-3ga000.chd" },
+        { "Name": "sfiii2", "Stat": null, "Superstat": null },
+        { "Name": "sfiii2a", "Stat": null, "Superstat": null },
+        { "Name": "sfiii2h", "Stat": null, "Superstat": null },
+        { "Name": "sfiii2j", "Stat": null, "Superstat": null },
+        { "Name": "sfiii2n", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 39660,
+    "Name": "Street Fighter III: 3rd Strike: Fight for the Future",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "sfiii3/cap-33s-1.chd" },
+        { "Name": "sfiii3/cap-33s-2.chd" },
+        { "Name": "sfiii3", "Stat": null, "Superstat": null },
+        { "Name": "sfiii3j", "Stat": null, "Superstat": null },
+        { "Name": "sfiii3jr1", "Stat": null, "Superstat": null },
+        { "Name": "sfiii3n", "Stat": null, "Superstat": null },
+        { "Name": "sfiii3na", "Stat": null, "Superstat": null },
+        { "Name": "sfiii3nar1", "Stat": null, "Superstat": null },
+        { "Name": "sfiii3nr1", "Stat": null, "Superstat": null },
+        { "Name": "sfiii3r1", "Stat": null, "Superstat": null },
+        { "Name": "sfiii3u", "Stat": null, "Superstat": null },
+        { "Name": "sfiii3ur1", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 12697,
+    "Name": "Street Fighter III: New Generation",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "sfiii/cap-sf3-3.chd" },
+        { "Name": "sfiii", "Stat": null, "Superstat": null },
+        { "Name": "sfiiia", "Stat": null, "Superstat": null },
+        { "Name": "sfiiih", "Stat": null, "Superstat": null },
+        { "Name": "sfiiij", "Stat": null, "Superstat": null },
+        { "Name": "sfiiin", "Stat": null, "Superstat": null },
+        { "Name": "sfiiina", "Stat": null, "Superstat": null },
+        { "Name": "sfiiiu", "Stat": null, "Superstat": null }
+      ]
+    ]
+  },
+  {
+    "DatabaseID": 11013,
+    "Name": "Three Wonders",
+    "Locked": false,
+    "Roms": [
+      [
+        { "Name": "3wonders", "Stat": null, "Superstat": null },
+        { "Name": "3wondersb", "Stat": null, "Superstat": null },
+        { "Name": "3wondersbi", "Stat": null, "Superstat": null },
+        { "Name": "3wondersh", "Stat": null, "Superstat": null },
+        { "Name": "3wondersr1", "Stat": null, "Superstat": null },
+        { "Name": "3wondersu", "Stat": null, "Superstat": null },
+        { "Name": "wonder3", "Stat": null, "Superstat": null }
+      ]
+    ]
+  }
+]

@@ -1,0 +1,2706 @@
+[
+  {
+    "DatabaseID": 468928,
+    "Name": "20th Century Video Almanac",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219683,
+    "Name": "3D Atlas",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 25182,
+    "Name": "3DO Action Pak",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 417702,
+    "Name": "3DO de Shiru Miru Asobu Nakajima Miyuki",
+    "AlternateName": [
+      "3DO de Shiru Miru Asobu - Nakajima Miyuki",
+      "3DOで知る・みる・あそぶ 中島みゆき"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 130908,
+    "Name": "3DO Demo Disc Program",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 203045,
+    "Name": "3DO Game Guru",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130689,
+    "Name": "3DO Magazine: Interactive Sampler No 04",
+    "AlternateName": [
+      "Syndicate: One Playable Mission Demo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130691,
+    "Name": "3DO Magazine: Interactive Sampler No 05",
+    "AlternateName": [
+      "Space Ace Demo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130692,
+    "Name": "3DO Magazine: Interactive Sampler No 06",
+    "AlternateName": [
+      "Captain Quazar & BattleSport Demo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130867,
+    "Name": "3DO Magazine: Interactive Sampler No 07",
+    "AlternateName": [
+      "Star Fighter Demo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130703,
+    "Name": "3DO Magazine: Interactive Sampler No 08",
+    "AlternateName": [
+      "Phoenix 3 Demo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130708,
+    "Name": "3DO Magazine: Interactive Sampler No 13",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130635,
+    "Name": "3DO Maniac Pack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130713,
+    "Name": "3DO TES: 3DO Training Educational System",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 4834,
+    "Name": "Advanced Dungeons & Dragons: DeathKeep",
+    "AlternateName": [
+      "DeathKeep"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 3143,
+    "Name": "Advanced Dungeons & Dragons: Slayer",
+    "AlternateName": [
+      "Advanced Dungeons & Dragons: Lost Dungeon",
+      "Slayer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 443028,
+    "Name": "Agi Gongnyong Goldie",
+    "AlternateName": [
+      "아기공룡 골디",
+      "Agigongnyong Goldie"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125017,
+    "Name": "AI Shougi",
+    "AlternateName": [
+      "AI Shogi",
+      "AI 将棋"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130636,
+    "Name": "Air Warrior",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 128018,
+    "Name": "Alone in the Dark",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10081,
+    "Name": "Alone in the Dark 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203048,
+    "Name": "Anno Mitsumasa Pepperon-mura no Shiki",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 109294,
+    "Name": "Aqua World: Umi Monogatari",
+    "AlternateName": [
+      "Aqua World: Umibi Monogatari"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 98388,
+    "Name": "Armageddon",
+    "AlternateName": [
+      "아마게돈"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 25184,
+    "Name": "AutoBahn Tokio",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 109295,
+    "Name": "Bakushou!! All Yoshimoto Quiz-Ou Ketteisen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10082,
+    "Name": "Ballz: The Director's Cut",
+    "AlternateName": [
+      "Ballz The Director Cut"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 98389,
+    "Name": "Battle Blues",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4829,
+    "Name": "Battle Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 25185,
+    "Name": "Battle Pinball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 25186,
+    "Name": "Battlesport",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10083,
+    "Name": "BC Racers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 98390,
+    "Name": "Belzerion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130909,
+    "Name": "Beverly Hills Models",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 25187,
+    "Name": "BFS: Blue Forest Story",
+    "AlternateName": [
+      "Blue Forest Monogatari: Kaze no Fuuin",
+      "Blue Forest Story Monogatari"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446733,
+    "Name": "BioFury",
+    "AlternateName": [],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 129986,
+    "Name": "BIOS Fear",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 4826,
+    "Name": "Blade Force",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35035,
+    "Name": "Blonde Justice",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 109297,
+    "Name": "Bodyconscious Digital Rave! Part 1: Shinjuku & Takashi",
+    "AlternateName": [
+      "Bodyconscious Digital Rave! Part 1 Shinjuku and Takasaki"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 109298,
+    "Name": "Bonogurashi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4830,
+    "Name": "Brain Dead 13",
+    "AlternateName": [
+      "Brain Dead 13 Starring Fritz"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4831,
+    "Name": "Burning Soldier",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10085,
+    "Name": "Bust-A-Move",
+    "AlternateName": [
+      "Puzzle Bobble"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 109299,
+    "Name": "C.P.U. Bach",
+    "AlternateName": [
+      "Sid Meier's C.P.U Bach"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10086,
+    "Name": "Cannon Fodder",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10087,
+    "Name": "Captain Quazar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 17688,
+    "Name": "Carrier: Fortress at Sea",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10088,
+    "Name": "Casper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124610,
+    "Name": "Chiki Chiki Machine Mou Race 2: In Space",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124645,
+    "Name": "Chiki Chiki Machine Mou Race: Kenken to Black Maou no Ijiwaru Daisakusen",
+    "AlternateName": [
+      "Chiki Chiki Machine Mou Race",
+      "Chiki Chiki Machine Mou Race: Kenken to Black Maou no Ijiwaru Daisakusen - Wacky Races"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 23989,
+    "Name": "Club 3DO: Station Invasion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4833,
+    "Name": "Corpse Killer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 23988,
+    "Name": "Cowboy Casino: Interactive Poker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10089,
+    "Name": "Crash 'n Burn",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124611,
+    "Name": "Crayon Shin-chan: Puzzle Daimaou no Nazo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5840,
+    "Name": "Creature Shock",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10090,
+    "Name": "Crime Patrol",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130976,
+    "Name": "Crystal Dynamics Best Selection",
+    "AlternateName": [
+      "Crystal Dynamics Best Selection ~ Sample This!"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 10091,
+    "Name": "Cyberdillo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10092,
+    "Name": "Cyberia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 23990,
+    "Name": "D",
+    "AlternateName": [
+      "D no Shokutaku"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130325,
+    "Name": "D's Diner: The Director's Cut",
+    "AlternateName": [
+      "D no shokutaku: The Director's Cut "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130656,
+    "Name": "Decathlon",
+    "AlternateName": [
+      "3DO Games: Decathlon"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 10094,
+    "Name": "Defcon 5",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14371,
+    "Name": "Demolition Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4835,
+    "Name": "Dennis Miller: That's News to Me",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127882,
+    "Name": "Dennou Hyouryuu: Multimedia Cruising",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130725,
+    "Name": "Digital Dreamware",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14372,
+    "Name": "DinoPark Tycoon",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 129216,
+    "Name": "Diving Spot Guide: Marine Tour",
+    "AlternateName": [
+      "Marine Tour",
+      "Marine Tour Diving Spot Guide"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 26667,
+    "Name": "Doctor Hauzer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4836,
+    "Name": "DOOM",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130775,
+    "Name": "Double Header: Complete Onside Soccer and Power Slide",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 130668,
+    "Name": "Dragon Ball Z: Cell To Kogeki Da",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 10095,
+    "Name": "Dragon Lore",
+    "AlternateName": [
+      "Dragon Lore: The Legend Begins"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128755,
+    "Name": "Dragon Tycoon Edge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5841,
+    "Name": "Dragon's Lair",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130660,
+    "Name": "Dragon's Lair II: Time Warp",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 128764,
+    "Name": "Driving School",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91362,
+    "Name": "Drug Wars",
+    "AlternateName": [
+      "Crime Patrol 2: Drug Wars"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130471,
+    "Name": "EMIT Vol. 1: Toki no Maigo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130473,
+    "Name": "EMIT Vol. 2: Meigake no Tabi",
+    "AlternateName": [
+      "Emit Vol. 2 - Inochigake no Tabi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130474,
+    "Name": "EMIT Vol. 3: Watashi ni Sayonara o",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131010,
+    "Name": "Endlessly",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10096,
+    "Name": "Escape from Monster Manor: A Terrifying Hunt for the Undead",
+    "AlternateName": [
+      "Escape from Monster Manor",
+      "Virtual Horror Norowareta Tachi",
+      "Virtual Horror: Norowareta Yakata"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128749,
+    "Name": "ESPN Baseball: Interactive Hitting",
+    "AlternateName": [
+      "ESPN Baseball: Hitting"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129215,
+    "Name": "ESPN Golf: Lower Your Score With Tom Kite: Shot Making",
+    "AlternateName": [
+      "ESPN Golf: Tom Kite no Kore ga Golf da!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130794,
+    "Name": "ESPN Golf: Lower Your Score With Tom Kite: Shot Making: Mental Messages",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128757,
+    "Name": "ESPN Let's Go Skiing",
+    "AlternateName": [
+      "ESPN Lets Go Skiing with Picabo Street, A.J.Kitt and Holly Flanders",
+      "ESPN Let's Go Skiing with Picabo Street, A. J. Kitt & Holly Flanders"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128787,
+    "Name": "ESPN Let's Play Beach Volleyball",
+    "AlternateName": [
+      "ESPN Let's Play Beach Volleyball with Karch Kiraly and Karolyn Kirby"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128788,
+    "Name": "ESPN Let's Play Soccer",
+    "AlternateName": [
+      "ESPN Let's Play Soccer with John Harkes and Mia Hamm"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128789,
+    "Name": "ESPN Let's Play Tennis",
+    "AlternateName": [
+      "ESPN Lets Play Tennis with Tracy Austin"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128786,
+    "Name": "ESPN Step Aerobics",
+    "AlternateName": [
+      "ESPN Fitness Pros: Step Aerobics"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128758,
+    "Name": "F1 GP",
+    "AlternateName": [
+      "F1GP"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10097,
+    "Name": "Family Feud",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127159,
+    "Name": "Fatty Bear's Birthday Surprise",
+    "AlternateName": [
+      "Fatty Bear no Bikkuri Tanjoubi!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127160,
+    "Name": "Fatty Bear's Funpack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4838,
+    "Name": "FIFA International Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130728,
+    "Name": "Firewall",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19027,
+    "Name": "Flashback: The Quest for Identity",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131018,
+    "Name": "Flopon World (Kashou)",
+    "AlternateName": [
+      "フロポンワールド（仮称）"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10098,
+    "Name": "Flying Nightmares",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4839,
+    "Name": "Foes of Ali",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130730,
+    "Name": "Footie",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 130731,
+    "Name": "Fun 'n Games",
+    "AlternateName": [
+      "Fun n Games Soft no Omochabai",
+      "Fun 'n Games: Soft no Omochabako"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130732,
+    "Name": "Furopon World",
+    "AlternateName": [
+      "Flopon World"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128759,
+    "Name": "Gakkou no Kowai Uwasa: Hanako-san ga Kita!!",
+    "AlternateName": [
+      "Gakkō no Kowai Uwasa: Hanako-San ga Kita!!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128761,
+    "Name": "Game no Tatsujin",
+    "AlternateName": [
+      "Game Master"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128756,
+    "Name": "Gateway to English: Eigo de Go!",
+    "AlternateName": [
+      "Eigo De Go"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4841,
+    "Name": "Gex",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131014,
+    "Name": "Go Time Trial 2",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130374,
+    "Name": "Goal FH",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130680,
+    "Name": "Golden Gate: Treasure by the Bay",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 128790,
+    "Name": "Golf Ba Multimedia Shinchaku",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10099,
+    "Name": "Gridders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128808,
+    "Name": "Grimm Meisaku Gekijou Vol. 1: Bremen no Ongakutai",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128809,
+    "Name": "Grimm Meisaku Gekijou Vol. 2: Hansel to Gretel",
+    "AlternateName": [
+      "Grimm Meisaku Gekijou Hansel to Gretel"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130733,
+    "Name": "Grimm Meisaku Gekijou Vol. 3: Akazukin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10100,
+    "Name": "Guardian War",
+    "AlternateName": [
+      "Powers Kingdom"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128792,
+    "Name": "Gunslinger Collection",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130709,
+    "Name": "Hatsubai 1 Shuunen: 3DO REAL: Tokubetsu Premium CD",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4842,
+    "Name": "Hell: A Cyberpunk Thriller",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128810,
+    "Name": "Hello Kitty Asobi no Omochabako",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128793,
+    "Name": "Hirata Shougo Interactive Ehon: Aesop Monogatari Vol. 1",
+    "AlternateName": [
+      "Hirata Shiyougo Interactive Ehon Aesop Monogatari",
+      "Hirata Shougo Interactive Ehon: Fairy Tales: Aesop Monogatari Vol. 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128794,
+    "Name": "Hirata Shougo Interactive Ehon: Cinderella",
+    "AlternateName": [
+      "Hirata Shiyougo Interactive Ehon Cinderella",
+      "Hirata Shougo Interactive Ehon: Fairy Tales: Cinderella"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128795,
+    "Name": "Hirata Shougo Interactive Ehon: Ningyo Hime",
+    "AlternateName": [
+      "Hirata Shiyougo Interactive Ehon Ningyohime",
+      "Hirata Shogo Interactive Ehon: Ningyo Hime",
+      "Hirata Shougo Interactive Ehon - Ningyo-hime"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128811,
+    "Name": "Hirata Shougo Interactive Ehon: Ookami to Shichi Hiki no Koyagi",
+    "AlternateName": [
+      "Hirata Shiyougo Interactive Ehon Ookami to Shichihiki no ko Yagi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128796,
+    "Name": "Hirata Shougo Interactive Ehon: Sanbiki no Kobuta",
+    "AlternateName": [
+      "Hirata Shiyougo Interactive Ehon: Sanbiki no Kobuta"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128797,
+    "Name": "Hirata Shougo Interactive Ehon: Shirayukihime",
+    "AlternateName": [
+      "Hirata Shiyougo Interactive Ehon: Shirayukihime",
+      "Hirata Shogo Interactive Ehon: Shirayuki Hime",
+      "Hirata Shougo Interactive Ehon - Shirayuki-hime"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 98300,
+    "Name": "Hitchcock ni Chousen",
+    "AlternateName": [
+      "Alfred Hitchcock Presents"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130670,
+    "Name": "Housekeeper",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 4843,
+    "Name": "Icebreaker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127164,
+    "Name": "Icebreaker II",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 128823,
+    "Name": "Ide Yousuke Meijin no Shin Jissen Mahjong",
+    "AlternateName": [
+      "Ide Yosuke Meijin no Shinmi Sen Mahjong",
+      "Ide Yousuke Meijin no Shin Jissen Mahjong"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128815,
+    "Name": "Idol Janshi Suchie-Pai Special",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128818,
+    "Name": "Idol Mahjong Final Romance 2: Hyper Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 200868,
+    "Name": "Igo Time Trial Najigo I",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128820,
+    "Name": "Igo Time Trial: Shikatsu Daihyakka",
+    "AlternateName": [
+      "Igo Time Trial: Tsumego I"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128825,
+    "Name": "Iida Joji Nightmare Interactive: Moon Cradle-Igyou no Hanayome",
+    "AlternateName": [
+      "Īda Jōji Nightmare Interactive: Moon Cradle",
+      "Moon Cradle",
+      "月之摇篮：异形的新娘"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4844,
+    "Name": "Immercenary",
+    "AlternateName": [
+      "Immercenary: Combat in a Digital World",
+      "Perfect World: Combat in a Digital World"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 121611,
+    "Name": "Immortal Desire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128854,
+    "Name": "Insector War",
+    "AlternateName": [
+      "Insecter War",
+      "Insect War",
+      "Insekutâ Wô"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10102,
+    "Name": "Iron Angel of the Apocalypse",
+    "AlternateName": [
+      "Iron Angel of the Apocalypse: Tetsujin",
+      "Tetsujin",
+      "Tetsujin: Iron Angel of the Apocalypse"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10101,
+    "Name": "Iron Angel of the Apocalypse: The Return",
+    "AlternateName": [
+      "Tetsujin Returns"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128855,
+    "Name": "Ishida Yoshio Kudan no Igo Seiha",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130659,
+    "Name": "Isis: Earth, Wind and Fire",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 129063,
+    "Name": "J.B. Harold: Blue Chicago Blues",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 97651,
+    "Name": "J.League Virtual Stadium",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 32768,
+    "Name": "J.League Virtual Stadium '95",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4846,
+    "Name": "Jammit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130734,
+    "Name": "Jieitai World",
+    "AlternateName": [
+      "Jietai World",
+      "自衛隊ワールド"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130735,
+    "Name": "Jikki Pachi-Slot Simulator Vol. 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10103,
+    "Name": "John Madden Football",
+    "AlternateName": [
+      "John Madden NFL Football",
+      "NFL Madden Football"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10104,
+    "Name": "Johnny Bazookatone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5843,
+    "Name": "Jurassic Park Interactive",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129065,
+    "Name": "Kakinoki Shougi",
+    "AlternateName": [
+      "Kakinoki Shogi",
+      "柿木将棋"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129066,
+    "Name": "Keiba Saishou no Housoku",
+    "AlternateName": [
+      "Keiba Saishō no Hōsoku"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129067,
+    "Name": "Kero Kero Keroppi to Origami no Tabibito",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4847,
+    "Name": "Killing Time",
+    "AlternateName": [
+      "Tozasareta Yakata"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10105,
+    "Name": "Kingdom: The Far Reaches",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129197,
+    "Name": "Konpeki no Kantai",
+    "AlternateName": [
+      "The Deep Blue Fleet"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129198,
+    "Name": "Kurokishi no Kamen",
+    "AlternateName": [
+      "Ghost Hunter Series: Kurokishi no Kamen",
+      "Ghost Hunter Series - Kuroki Shi no Kamen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 448183,
+    "Name": "Kyuumei Kyuukyuu Teate no ABC",
+    "AlternateName": [
+      "救命・救急手当てのＡＢＣ"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 129204,
+    "Name": "Kyuusei Senjutsu Niyoru Heisei Kaiun Koyomi",
+    "AlternateName": [
+      "Kyuusei Senjutsu ni Yoru - Heisei Kaiun Koyomi",
+      "Kyuusei Uranai Niyoru Heisei Kaiun Koyomi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126271,
+    "Name": "Lemmings",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130738,
+    "Name": "Live! 3DO Magazine CD-ROM #01",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131003,
+    "Name": "Live! 3DO Magazine CD-ROM #02",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130748,
+    "Name": "Live! 3DO Magazine CD-ROM #03",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 131004,
+    "Name": "Live! 3DO Magazine CD-ROM #04",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130757,
+    "Name": "Live! 3DO Magazine CD-ROM #05",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130758,
+    "Name": "Live! 3DO Magazine CD-ROM #06",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130767,
+    "Name": "Live! 3DO Magazine CD-ROM #07",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130768,
+    "Name": "Live! 3DO Magazine CD-ROM #08",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130769,
+    "Name": "Live! 3DO Magazine CD-ROM #09",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130770,
+    "Name": "Live! 3DO Magazine CD-ROM #10",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130771,
+    "Name": "Live! 3DO Magazine CD-ROM #11",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10107,
+    "Name": "Lost Eden",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 105602,
+    "Name": "Love Bites",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10108,
+    "Name": "Lucienne's Quest",
+    "AlternateName": [
+      "Sword & Sorcery"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4848,
+    "Name": "Mad Dog II: The Lost Gold",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 6429,
+    "Name": "Mad Dog McCree",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129207,
+    "Name": "Mahjong Gokuu Tenjiku",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129210,
+    "Name": "Mahjong Kuru Jidai: AV Gal Seifukuhen",
+    "AlternateName": [
+      "Mahjong-kyou Jidai: AV Gal Seifuku-hen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129211,
+    "Name": "Mahjong Kuru Jidai: Cogal Houkago-hen",
+    "AlternateName": [
+      "Mahjong-kyou Jidai Cogal Houkago-hen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129206,
+    "Name": "Makaroni Hourensou Interactive",
+    "AlternateName": [
+      "Macaroni Houren Shou Interactive"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129213,
+    "Name": "Masters: Harukanaru Augusta 3",
+    "AlternateName": [
+      "T&E VR Golf: Masters: Harukanaru Augusta 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129208,
+    "Name": "Mathemagics: An Interactive Learning Cube",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10109,
+    "Name": "Mazer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10110,
+    "Name": "MegaRace",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 10111,
+    "Name": "Microcosm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29579,
+    "Name": "Mind Teazzer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129217,
+    "Name": "Mirai Shounen Conan Digital Library",
+    "AlternateName": [
+      "Conan: The Boy in Future"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129218,
+    "Name": "Monoshiri Jiyuugaku: Ogura Hyakunin Isshu-hen",
+    "AlternateName": [
+      "Monoshiri Koro Yūgaku"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129219,
+    "Name": "Montana Jones",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452668,
+    "Name": "Mortal Kombat II",
+    "AlternateName": [
+      "Mortal Kombat: 3DO Edition"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 97670,
+    "Name": "Murphy Dayo Zenin Shuugou!!: Murphy's TV CD-ROM",
+    "AlternateName": [
+      "Murphy da yo Zen'in Shuugou!!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4849,
+    "Name": "Myst",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 97667,
+    "Name": "N.O.B.: Neo Organic Bioform",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130772,
+    "Name": "Nais How’s 1: Front How’s ’95-’96",
+    "AlternateName": [
+      "Nais Hows 1 Front Hows 95-96"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129220,
+    "Name": "Naoko to Hide-bou: Kanji no Tensai 1: Bushu-hen, Bushu no Namae ga Tanoshii Chou Kioku-hou",
+    "AlternateName": [
+      "Naoko to Hide Suekane Kanji no Tensai 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129221,
+    "Name": "Naoko to Hide-bou: Sansuu no Tensai 1: Wa to Sa no Bunshoudai Tsurukamezan Part I",
+    "AlternateName": [
+      "Sensu no Tensai: 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129222,
+    "Name": "Naoko to Hide-bou: Sansuu no Tensai 2: Hayasa no Bunshoudai Tsuukasan Part I",
+    "AlternateName": [
+      "Sensu no Tensai: 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129950,
+    "Name": "Nemurenu Yoru no Chiisana Ohanashi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35028,
+    "Name": "NeuroDancer: Journey Into The Neuronet!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130773,
+    "Name": "New Hows Front Hows 94",
+    "AlternateName": [
+      "New How's 1 - Front How's ('94.9.1 Version 1.0)",
+      "New Hows 1 Front Hows 94-95"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129918,
+    "Name": "Nice Body: For Professional Use",
+    "AlternateName": [
+      "Nice Body All-Star Suiei Taikai",
+      "Nice Body Oar Star Suieitaikai Official CD ROM"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10112,
+    "Name": "Night Trap",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129919,
+    "Name": "Nishimura Kyotarou Travel Mystery: Akugyaku no Kisetsu",
+    "AlternateName": [
+      "Nishimura Keitarou Travel Mystery Akugyaku no Kisetsu",
+      "Nishimura Kyoutarou Travel Mystery: Akugyaku no Kisetsu: Tokyo Nanki Shirahama Renzoku Satsujin Jiken"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129929,
+    "Name": "Nobunaga no Yabou: Haouden",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129933,
+    "Name": "Nontan to Issho: Hoshi no Okurimono",
+    "AlternateName": [
+      "Nontan no Issho: Hoshino Okurimono"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129930,
+    "Name": "Nontan to Issho: Nohara de Asobo",
+    "AlternateName": [
+      "Nontan no Issho: Nohara de Asobo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4850,
+    "Name": "Novastorm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129356,
+    "Name": "Oceans Below",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10131,
+    "Name": "Off-World Interceptor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129935,
+    "Name": "Ogura Hyakunin Isshu",
+    "AlternateName": [
+      "Ogura Hyakunin Isshuu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440202,
+    "Name": "Oilman",
+    "AlternateName": [
+      "オイルマン"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10132,
+    "Name": "Olympic Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10133,
+    "Name": "Olympic Summer Games: Atlanta 1996",
+    "AlternateName": [
+      "Olympic Summer Games"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129931,
+    "Name": "Oneesan to Issho! Janken Paradise",
+    "AlternateName": [
+      "Onee-san to Issho! Janken Paradise",
+      "Onee-san to Isshoo! Shanken Paradise"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129936,
+    "Name": "Oneesan to Issho! Kisekae Paradise",
+    "AlternateName": [
+      "Onee-san to Issho! Kisekae Paradise",
+      "Onee san to Isshoo! Kise Kae Paradise"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130657,
+    "Name": "OnSide Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 130793,
+    "Name": "Orbatak",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 129932,
+    "Name": "Oukoku no Grand Chef",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10134,
+    "Name": "Out of This World",
+    "AlternateName": [
+      "Another World",
+      "Outer World"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129937,
+    "Name": "Oyaji Hunter Mahjong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129921,
+    "Name": "Paddock Note '95",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130818,
+    "Name": "Panasonic Demonstration CD",
+    "AlternateName": [
+      "Panasonic REAL 3DO Interactive Multiplayer - Demonstration CD"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130905,
+    "Name": "Panasonic Photo CD",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 130845,
+    "Name": "Panasonic Sampler CD",
+    "AlternateName": [
+      "Panasonic Photo Sampler CD"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130814,
+    "Name": "Panasonic Special CD-ROM ",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 10135,
+    "Name": "Panzer General",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10136,
+    "Name": "PaTaank",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130663,
+    "Name": "Penn & Teller's Smoke and Mirrors",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 129922,
+    "Name": "Penthouse Interactive: Virtual Photo Shoot Vol. 1",
+    "AlternateName": [
+      "Penthouse Virtual Photographer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129945,
+    "Name": "Peter Frankl: Puzzle no Tou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10138,
+    "Name": "PGA Tour 96",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10139,
+    "Name": "Phoenix 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4852,
+    "Name": "Plumbers Don't Wear Ties",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 11728,
+    "Name": "PO'ed",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130812,
+    "Name": "Policenauts",
+    "AlternateName": [
+      "Porisunōtsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130813,
+    "Name": "Policenauts Pilot Disk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130658,
+    "Name": "Powerslide",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 26724,
+    "Name": "Pretty Soldier Sailor Moon S ",
+    "AlternateName": [
+      "Bishoujo Senshi Sailor Moon S",
+      "Pretty Soldier SailorMoon S"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130906,
+    "Name": "Pretty Soldier Sailormoon Demo",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 4853,
+    "Name": "Primal Rage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124946,
+    "Name": "Princess Maker 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129923,
+    "Name": "Pro Stadium",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129924,
+    "Name": "Pro Yakyuu Virtual Stadium: Professional Baseball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5844,
+    "Name": "Psychic Detective",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129946,
+    "Name": "Puppet Tale",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126270,
+    "Name": "Putt-Putt Goes to the Moon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126269,
+    "Name": "Putt-Putt Joins the Parade",
+    "AlternateName": [
+      "Putt-Putt to Parade ni Ikou!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126268,
+    "Name": "Putt-Putt's Fun Pack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129358,
+    "Name": "Pyramid Intruder",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4854,
+    "Name": "Quarantine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10140,
+    "Name": "Quarterback Attack with Mike Ditka",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10141,
+    "Name": "Real Pinball",
+    "AlternateName": [
+      "Fire Ball!!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10142,
+    "Name": "Return Fire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129357,
+    "Name": "Return Fire: Maps o' Death",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 130671,
+    "Name": "Return to Zork",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 26668,
+    "Name": "Rise of the Robots",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219196,
+    "Name": "Road & Track Presents: The Need for Speed",
+    "AlternateName": [
+      "Road & Track Presents: Over Drivin'",
+      "The Need for Speed"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4855,
+    "Name": "Road Rash",
+    "AlternateName": [
+      "暴力摩托"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10143,
+    "Name": "Robinson's Requiem",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 26666,
+    "Name": "Royal Pro Wrestling: Jikkyou Live!!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4857,
+    "Name": "Samurai Shodown",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129947,
+    "Name": "Sangokushi IV",
+    "AlternateName": [
+      "Romance of the Three Kingdoms IV: Wall of Fire"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131073,
+    "Name": "Save Yourself...",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 10144,
+    "Name": "Scramble Cobra",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131239,
+    "Name": "Scramble Cobra Demo",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126278,
+    "Name": "Seal of the Pharaoh",
+    "AlternateName": [
+      "Virtual Quest: Pharaoh no Fuuin"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131012,
+    "Name": "Secre Fuumin no Omochabako",
+    "AlternateName": [
+      "Fumin's Toy Box",
+      "Sekure Fuumin no Omocha Hako"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129948,
+    "Name": "Seimei Handan",
+    "AlternateName": [
+      "Seimeihandan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130684,
+    "Name": "Sento Monogatari: Sono I",
+    "AlternateName": [
+      "Chizu Monogatari: Sono 1",
+      "Sento Monogatari - Sono I"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129925,
+    "Name": "Sesame Street: Numbers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4858,
+    "Name": "Sewer Shark",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130950,
+    "Name": "Sex",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 26700,
+    "Name": "Shadow: War of Succession",
+    "AlternateName": [
+      "Shadow Warriors"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10145,
+    "Name": "Shanghai: Triple-Threat",
+    "AlternateName": [
+      "Shanghai: Banri no Choujou: The Great Wall"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129062,
+    "Name": "Shelley Duvall's It's A Bird's Life",
+    "AlternateName": [
+      "It's A Bird's Life"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4861,
+    "Name": "Shock Wave",
+    "AlternateName": [
+      "ShockWave: Invasion Earth 2019"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4862,
+    "Name": "Shock Wave 2: Beyond the Gate",
+    "AlternateName": [
+      "Shockwave 2 - Beyond the Gate"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4864,
+    "Name": "Shock Wave: Operation JumpGate",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 126279,
+    "Name": "Shootout at Old Tucson",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129955,
+    "Name": "Short Warp: Warp's Short Game Collection",
+    "AlternateName": [
+      "Short Warp Warp Short Game Collection"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4866,
+    "Name": "Slam 'n Jam '95",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129957,
+    "Name": "Slopestyle",
+    "AlternateName": [
+      "Slopestyle An Interactive Learning Cube"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5845,
+    "Name": "Snow Job",
+    "AlternateName": [
+      "Snow Job Starring Tracy Scoggins"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10146,
+    "Name": "Soccer Kid",
+    "AlternateName": [
+      "Great! Soccer Kid"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129964,
+    "Name": "Sotsugyou II Special: Neo Generation",
+    "AlternateName": [
+      "Sotsugyou II: Neo Generation Special"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129958,
+    "Name": "Sotsugyou: Graduation Final",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10147,
+    "Name": "Space Ace",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4868,
+    "Name": "Space Hulk: Vengeance of the Blood Angels",
+    "AlternateName": [
+      "Blood Angels",
+      "Blood Angels Space Hulk"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10148,
+    "Name": "Space Pirates",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129959,
+    "Name": "Space Shuttle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4870,
+    "Name": "Star Control II",
+    "AlternateName": [
+      "Star Control 2 - The Ur-Quan Masters"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10149,
+    "Name": "Star Fighter",
+    "AlternateName": [
+      "Starfighter 3000"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4871,
+    "Name": "Star Wars: Rebel Assault",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4869,
+    "Name": "StarBlade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4873,
+    "Name": "Stellar 7: Draxon's Revenge",
+    "AlternateName": [
+      "Stellar 7 Draxon Revenge"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10150,
+    "Name": "Strahl",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10151,
+    "Name": "Striker: World Cup Special",
+    "AlternateName": [
+      "World Cup Special"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 109296,
+    "Name": "Super Nova: Battery Navi",
+    "AlternateName": [
+      "Battery Navi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129961,
+    "Name": "Super Real Mahjong P V",
+    "AlternateName": [
+      "Super Real Mahjong P.V"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129960,
+    "Name": "Super Real Mahjong PIV Plus Aishou Shindan",
+    "AlternateName": [
+      "Super Real Mahjong P4 + Aishou Shindan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4875,
+    "Name": "Super Street Fighter II Turbo",
+    "AlternateName": [
+      "Super Street Fighter II X: Grand Master Challenge"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131020,
+    "Name": "Super Street Fighter II X Grand Master Challenge Demo",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 4876,
+    "Name": "Super Wing Commander",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129962,
+    "Name": "Supermodel Gail McKenna",
+    "AlternateName": [
+      "The Super Model: Gail Mckenna"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130952,
+    "Name": "SuperModels Go Wild",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5846,
+    "Name": "Supreme Warrior",
+    "AlternateName": [
+      "Supreme Warrior Fire and Earth",
+      "Supreme Warrior: Fire and Earth",
+      "Supreme Warrior: Wind and Fang Tu",
+      "Supreme Warrior: Ying Heung"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4878,
+    "Name": "Syndicate",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129963,
+    "Name": "Taiketsu Rumiizu!",
+    "AlternateName": [
+      "Taiketsu! Rooms"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129966,
+    "Name": "Takeru: Letter of the Law",
+    "AlternateName": [
+      "Buichi Terasawa's Takeru: Letter of the Law",
+      "Takeru",
+      "Terasawa Takeichi no Takeru "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129965,
+    "Name": "Tanjou: Debut Pure",
+    "AlternateName": [
+      "Tanjō: Debut",
+      "Tanjou - Debut - Pure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129967,
+    "Name": "Tarot Uranai",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476401,
+    "Name": "Tempest",
+    "AlternateName": [
+      "R.E.A.L. TEMPEST",
+      "Tempest 3DO"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 130672,
+    "Name": "The 3DO Interactive Sampler CD #1",
+    "AlternateName": [
+      "3DO Magazine: Interactive Sampler No 01"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130674,
+    "Name": "The 3DO Interactive Sampler CD #2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130675,
+    "Name": "The 3DO Interactive Sampler CD #3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130676,
+    "Name": "The 3DO Interactive Sampler CD #4",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130712,
+    "Name": "The 3DO Multi Game Sampler Number 3 ",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 131017,
+    "Name": "The Coven",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4879,
+    "Name": "The Daedalus Encounter",
+    "AlternateName": [
+      "Daedalus Episode 1 Nanpasen no Alien",
+      "The Daedalus Encounter: Episode 1: Nanpasen no Alien"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130973,
+    "Name": "The Daedalus Encounter Demo CD",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 26701,
+    "Name": "The Eye of Typhoon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4880,
+    "Name": "The Horde",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5842,
+    "Name": "The Incredible Machine",
+    "AlternateName": [
+      "Pararancho",
+      "Pararancho The Incredible Machine"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128747,
+    "Name": "The Interplay 3DO Buffet",
+    "AlternateName": [
+      "3DO Buffet"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 10106,
+    "Name": "The Last Bounty Hunter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 97666,
+    "Name": "The Life Stage: Virtual House",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130737,
+    "Name": "The Little House",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 12477,
+    "Name": "The Lost Files of Sherlock Holmes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10137,
+    "Name": "The Perfect General",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 109293,
+    "Name": "The San Diego Zoo Presents... The Animals!",
+    "AlternateName": [
+      "The Animals!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126267,
+    "Name": "The Tower",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130000,
+    "Name": "The Yakyuuken Special",
+    "AlternateName": [
+      "THE 野球拳 SPECIAL"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130974,
+    "Name": "Theatre Wars: Goraku no Dendou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4881,
+    "Name": "Theme Park",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131023,
+    "Name": "Theme Park Demo",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 469352,
+    "Name": "Theo The Dinosaur",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 129968,
+    "Name": "Toki o Koeta Tegami",
+    "AlternateName": [
+      "Casablanca ni Ai o: Satsujinsha wa Jikū o Koete",
+      "Letter That Came Over Time",
+      "Toki o Koeta Tegami",
+      "時を超えた手紙"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129359,
+    "Name": "Tokimeki Mahjong Paradise Special: Koi no Tenpai Beat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129971,
+    "Name": "ToonTime ...in the classroom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4883,
+    "Name": "Total Eclipse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129973,
+    "Name": "Totsugeki Karakuri! Megadas!!",
+    "AlternateName": [
+      "Totsugeki Karakuri! Megadasu!",
+      "Totsugeki Kikan! Megadasu!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 108948,
+    "Name": "Touhaiden Akagi",
+    "AlternateName": [
+      "Akagi Topaiten",
+      "Akagi: Topaiten "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 212591,
+    "Name": "Toyopet Outdoor World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 443151,
+    "Name": "Toyopet RV Paddock",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 212592,
+    "Name": "Toyopet RV World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10152,
+    "Name": "Trip'd",
+    "AlternateName": [
+      "Uchuu Seibutsu Flopon Kun"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4851,
+    "Name": "True Golf Classics: Pebble Beach Golf Links",
+    "AlternateName": [
+      "Pebble Beach Golf Links",
+      "T&E VR Golf: Pebble Beach no Hatou",
+      "True Golf Classics: Pebble Beach Golf Links"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10155,
+    "Name": "True Golf Classics: Waialae Country Club",
+    "AlternateName": [
+      "New 3D Golf Simulation: Waialae no Kiseki ",
+      "T&E VR Golf: Waialae no Kiseki",
+      "Waialae Country Club"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10157,
+    "Name": "True Golf Classics: Wicked 18",
+    "AlternateName": [
+      "Devil's Course",
+      "T&E VR Golf: Devil's Course",
+      "True Golf Classics: Wicked 18",
+      "Wicked 18"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27250,
+    "Name": "Twinkle Knights",
+    "AlternateName": [
+      "トゥインクル☆ナイツ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4884,
+    "Name": "Twisted: The Game Show",
+    "AlternateName": [
+      "Tsuukai Gameshow Twisted",
+      "Twisted"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217911,
+    "Name": "Uchuu Seifutsu Furopon Kun",
+    "AlternateName": [
+      "Uchuu Seibutsu Flopon-kun"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129976,
+    "Name": "Ultraman Powered",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 481663,
+    "Name": "Umemaro",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 32769,
+    "Name": "V-Goal Soccer '96",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 129995,
+    "Name": "Virtual Cameraman Part 1: Naomi Sawada & Anna Juri",
+    "AlternateName": [
+      "Virtual Cameraman Part 1: Sawada Naomi and Juri Anna"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129996,
+    "Name": "Virtual Cameraman Part 2: Natsumi Kawai & Kimi Tachihara",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129997,
+    "Name": "Virtual Cameraman Part 3: Sugimoto Yumika",
+    "AlternateName": [
+      "Virtual Cameraman Part 3 Yumika Sugimoto"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129998,
+    "Name": "Virtual Cameraman Part 4: Fujitani Shiori",
+    "AlternateName": [
+      "Virtual Cameraman Part 4 Shiori Fujitani",
+      "Virtual Cameraman Part 4: Toya Shiori"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129999,
+    "Name": "Virtual Cameraman Part 5: Andoh Yuri",
+    "AlternateName": [
+      "Virtual Cameraman Part 5 Yuri Andou"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129977,
+    "Name": "Virtual Puppet Reika",
+    "AlternateName": [
+      "Reika: Virtual Puppet"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131063,
+    "Name": "Virtual Stadium Professional Baseball Demo",
+    "AlternateName": [
+      "Pro Yakyuu Virtual Stadium: Professional Baseball Demo"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 201134,
+    "Name": "Virtual Vivid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10153,
+    "Name": "Virtuoso",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10154,
+    "Name": "VR Stalker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4885,
+    "Name": "Way of the Warrior",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10156,
+    "Name": "Who Shot Johnny Rock?",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4886,
+    "Name": "Wing Commander III: Heart of the Tiger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 25189,
+    "Name": "Winning Post",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10158,
+    "Name": "Wolfenstein 3D",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454133,
+    "Name": "Woody Woodpecker and Friends Volume One",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454150,
+    "Name": "Woody Woodpecker and Friends Volume Three",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454149,
+    "Name": "Woody Woodpecker and Friends Volume Two",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10159,
+    "Name": "World Cup Golf: Hyatt Dorado Beach",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446714,
+    "Name": "WorldCup Super Stadium",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445004,
+    "Name": "Wreckman",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 129983,
+    "Name": "Yamada Kamachi Bijutsukan: Kamachi's Museum",
+    "AlternateName": [
+      "山田かまち美術館"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 129984,
+    "Name": "Yamamura Misa Suspense: Kyoto Kurama Sansou Satsujin Jiken",
+    "AlternateName": [
+      "Yamamura Misa Suspense Miyako Kurama Sansou Satsujinjiken",
+      "山村美紗サスペンス 京都鞍馬山荘殺人事件"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29220,
+    "Name": "Yu Yu Hakusho",
+    "AlternateName": [
+      "Yuu Yuu Hakusho",
+      "幽遊白書"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124648,
+    "Name": "Yuujou Densetsu: The Doraemons",
+    "AlternateName": [
+      "The Doraemons: Yūjō Densetsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 10160,
+    "Name": "Zhadnost: The People's Party",
+    "AlternateName": [
+      "Zhadnost The People Party"
+    ],
+    "ReleaseType": "Released"
+  }
+]

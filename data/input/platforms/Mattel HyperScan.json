@@ -1,0 +1,34 @@
+[
+  {
+    "DatabaseID": 111998,
+    "Name": "Ben 10",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 111999,
+    "Name": "IWL: Interstellar Wrestling League",
+    "AlternateName": [
+      "Interstellar Wrestling League"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 112001,
+    "Name": "Marvel Heroes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 112002,
+    "Name": "Spider-Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 111997,
+    "Name": "X-Men",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

@@ -1,0 +1,676 @@
+[
+  {
+    "DatabaseID": 27693,
+    "Name": "Alchemist Marie & Elie: Futari no Atelier",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27694,
+    "Name": "Another Heaven: Memory of Those Days",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27695,
+    "Name": "Arc the Lad: Kijin Fukkatsu",
+    "AlternateName": [
+      "Arc the Lad: Kishin Fukkatsu",
+      "妖精战士 机神复活"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465624,
+    "Name": "Atop the Witch's Tower",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 19633,
+    "Name": "Battle Spirit: Digimon Frontier",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19635,
+    "Name": "Battle Spirit: Digimon Tamers Ver 1.5",
+    "AlternateName": [
+      "Digimon Tamers: Battle Spirit Ver. 1.5"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19544,
+    "Name": "Blue Wing Blitz",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455555,
+    "Name": "Cardinal Sins: Recycle Edition",
+    "AlternateName": [
+      "JUDGEMENT SILVERSWORD -Recycle Edition"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 27697,
+    "Name": "Dark Eyes: BattleGate",
+    "AlternateName": [
+      "Dark Eyes: Battle Gate"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19634,
+    "Name": "Dicing Knight.",
+    "AlternateName": [
+      "Dicing Knight.",
+      "Dicing Knight Period"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27699,
+    "Name": "Digimon Adventure 02: D-1 Tamers",
+    "AlternateName": [
+      "Digimon 02: D1 Tamers",
+      "Digimon Adventure 02: D1 Tamers",
+      "Digimon Adventure 02 Zero Two: D1 Tamers"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27696,
+    "Name": "Digimon Tamers: Battle Spirit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27700,
+    "Name": "Digimon Tamers: Brave Tamer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27701,
+    "Name": "Digimon Tamers: Digimon Medley",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27698,
+    "Name": "Digimon: Anode Tamer & Cathode Tamer: Veedramon Version",
+    "AlternateName": [
+      "Digimon: Anode Tamer & Cathode Tamer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27703,
+    "Name": "Digital Monster Card Game: Ver. WonderSwan Color",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27702,
+    "Name": "Digital Monsters: D Project",
+    "AlternateName": [
+      "Digital Monster: D-Project"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27704,
+    "Name": "Dokodemo Hamster 3: Odekake Saffron",
+    "AlternateName": [
+      "Dokodemo Hamster 3: O-Dekake Safuran"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19796,
+    "Name": "Dragon Ball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19797,
+    "Name": "Final Fantasy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27705,
+    "Name": "Final Fantasy II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27706,
+    "Name": "Final Fantasy IV",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19636,
+    "Name": "Final Lap Special: GT & Formula Machine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 438434,
+    "Name": "Fire Lancer",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 27707,
+    "Name": "Flash Koibito-Kun",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27708,
+    "Name": "From TV Animation One Piece: Chopper no Daibouken",
+    "AlternateName": [
+      "One Piece: Chopper no Daibouken"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19639,
+    "Name": "From TV Animation One Piece: Grand Battle Swan Colosseum",
+    "AlternateName": [
+      "One Piece: Grand Battle Swan Colosseum"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27709,
+    "Name": "From TV Animation One Piece: Niji no Shima Densetsu",
+    "AlternateName": [
+      "One Piece: Niji no Shima Densetsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27710,
+    "Name": "From TV Animation One Piece: Treasure Wars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27711,
+    "Name": "From TV Animation One Piece: Treasure Wars 2: Buggy Land e Youkoso",
+    "AlternateName": [
+      "One Piece: Treasure Wars 2: Buggyland e Youkoso"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27712,
+    "Name": "Front Mission",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27713,
+    "Name": "Gekitou! Crash Gear Turbo: Gear Champion League",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27714,
+    "Name": "Gensou Maden Saiyuuki Retribution: Hi no Ataru Basho De",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27715,
+    "Name": "Golden Axe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27716,
+    "Name": "Gransta Chronicle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27717,
+    "Name": "Guilty Gear Petit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19637,
+    "Name": "Guilty Gear Petit 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27718,
+    "Name": "Gunpey EX",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27719,
+    "Name": "Hanjuku Hero: Ah, Sekai yo Hanjuku Nare...!!",
+    "AlternateName": [
+      "Hanjuku Eiyū: Aa Sekai Yo Hanjuku Nare",
+      "Hanjuku Hero: Ah, Sekai yo Hanjuku Nare...!!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27720,
+    "Name": "Hataraku Chocobo",
+    "AlternateName": [
+      "Working Chocobo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27721,
+    "Name": "Hunter X Hunter: Greed Island",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27722,
+    "Name": "Hunter X Hunter: Michibi Kareshi Mono",
+    "AlternateName": [
+      "Hunter X Hunter: Michibikareshi Mono"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27724,
+    "Name": "Hunter X Hunter: Sorezore no Ketsui",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27725,
+    "Name": "Inuyasha: Fuuun Emaki",
+    "AlternateName": [
+      "犬夜叉 风云绘卷"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27726,
+    "Name": "Inuyasha: Kagome no Sengoku Nikki",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27727,
+    "Name": "Inuyasha: Kagome no Yume Nikki",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19638,
+    "Name": "Judgement Silversword: Rebirth Edition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27728,
+    "Name": "Kidou Senshi Gundam Seed",
+    "AlternateName": [
+      "机动战士高达SEED"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27729,
+    "Name": "Kidou Senshi Gundam Vol. 1: Side 7",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27730,
+    "Name": "Kidou Senshi Gundam Vol. 2: Jaburo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27731,
+    "Name": "Kidou Senshi Gundam Vol. 3: A Baoa Qu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27732,
+    "Name": "Kidou Senshi Gundam: Giren no Yabou: Tokubetsu Hen: Aoki Hoshi no Hasha",
+    "AlternateName": [
+      "Kidou Senshi Gundam: Giren no Yabou: Tokubetsu Hen: Aoki Hoshi no Hasha",
+      "Kidou Senshi Gundam: Giren no Yabou - Tokubetsu-hen Aokisei no Hasha"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27733,
+    "Name": "Kinnikuman II-Sei: Choujin Seisenshi",
+    "AlternateName": [
+      "Kinnikuman Nisei: Choujin Seisenshi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27734,
+    "Name": "Kinnikuman II-Sei: Dream Tag Match",
+    "AlternateName": [
+      "Kinnikuman Niisei: Dream Tag Match"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27735,
+    "Name": "Kurupara!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27736,
+    "Name": "Last Alive",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27738,
+    "Name": "Makai Toushi SaGa",
+    "AlternateName": [
+      "Makai Toushi Sa-Ga",
+      "Makai Toushi SaGa: Final Fantasy Legend",
+      "Spirit World Tower Warrior Sa-Ga",
+      "Tower Warrior of Hell: SaGa"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202182,
+    "Name": "Mama Mitte ",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465629,
+    "Name": "Mazy Mini",
+    "AlternateName": [
+      "Mazy"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 27749,
+    "Name": "Mega Man Battle Chip Challenge",
+    "AlternateName": [
+      "Rockman EXE: Battle Chip GP",
+      "RockMan EXE: N1 Battle"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19640,
+    "Name": "Mega Man Battle Network WS",
+    "AlternateName": [
+      "Mega Man Battle Network WonderSwan",
+      "Mega Man EXE WS",
+      "Rockman EXE WS"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27739,
+    "Name": "Meitantei Conan: Yuugure no Ouju",
+    "AlternateName": [
+      "Meitantei Conan: Yugure no Koujo",
+      "Meitantei Conan: Yuugure no Koujo",
+      "Meitantei Conan: Yuugure no Oujo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27740,
+    "Name": "Memories Off Festa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27741,
+    "Name": "Mikeneko Holmes: Ghost Panic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19798,
+    "Name": "Mr. Driller",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27742,
+    "Name": "Namco Super Wars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27743,
+    "Name": "Naruto: Konoha Ninpouchou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27744,
+    "Name": "Pocket no Naka no Doraemon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27745,
+    "Name": "Raku Jongg",
+    "AlternateName": [
+      "落雀"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27747,
+    "Name": "Rhyme Rider Kerorican",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27748,
+    "Name": "Riviera: Yakusoku no Chi Riviera",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27750,
+    "Name": "Romancing SaGa",
+    "AlternateName": [
+      "Romancing Sa-Ga",
+      "浪漫沙加"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19641,
+    "Name": "Run=Dim: Return to Earth",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27751,
+    "Name": "Saint Seiya: Ougon Densetsuhen Perfect Edition",
+    "AlternateName": [
+      "Saint Seiya: Ougon Densetsu Hen: Perfect Edition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27752,
+    "Name": "SD Gundam Eiyuuden: Kishi Densetsu",
+    "AlternateName": [
+      "SD Gundam Eiyuu Den: Kishi Densetsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27753,
+    "Name": "SD Gundam Eiyuuden: Musha Densetsu",
+    "AlternateName": [
+      "SD Gundam Eiyuu Den: Musha Densetsu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27755,
+    "Name": "SD Gundam G Generation: Gather Beat 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27756,
+    "Name": "SD Gundam G Generation: Mono-Eye Gundams",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27754,
+    "Name": "SD Gundam: Operation U.C.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 34145,
+    "Name": "Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori",
+    "AlternateName": [
+      "仙界传 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27757,
+    "Name": "Shaman King: Asu e no Ishi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27760,
+    "Name": "Sorobang",
+    "AlternateName": [
+      "Soroban Gu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27761,
+    "Name": "Star Hearts: Hoshi to Daichi no Shisha",
+    "AlternateName": [
+      "Star Hearts: Hoshi to Daichi no Shisha - Taikenban"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27762,
+    "Name": "Super Robot Taisen Compact 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27763,
+    "Name": "Super Robot Taisen Compact for WonderSwan Color",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27764,
+    "Name": "Terrors 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27765,
+    "Name": "Tetris",
+    "AlternateName": [
+      "俄罗斯方块"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 31925,
+    "Name": "Tonpuusou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27766,
+    "Name": "Uchuu Senkan Yamato",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19642,
+    "Name": "Ultraman: Hikari no Kuni no Shisha",
+    "AlternateName": [
+      "奥特曼：光之国的使者"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27767,
+    "Name": "Wild Card",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27769,
+    "Name": "With You: Mitsumete Itai",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27770,
+    "Name": "Wizardry I: Proving Grounds of the Mad Overlord",
+    "AlternateName": [
+      "Wizardry Scenario #1: Proving Grounds of the Mad Overlord",
+      "Wizardry Scenario 1: Proving Grounds of the Mad Overlord"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19643,
+    "Name": "Wonder Classic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465630,
+    "Name": "Wondersnake",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 27768,
+    "Name": "X: Card of Fate",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27771,
+    "Name": "XI Little",
+    "AlternateName": [
+      "XI [sái] Little"
+    ],
+    "ReleaseType": "Released"
+  }
+]

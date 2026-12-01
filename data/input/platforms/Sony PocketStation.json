@@ -1,0 +1,231 @@
+[
+  {
+    "DatabaseID": 455636,
+    "Name": "BLOCK OUT",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455638,
+    "Name": "BLOCK OUT 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477650,
+    "Name": "BLOCK OUT 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182141,
+    "Name": "Bokujou Monogatari: Harvest Moon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182131,
+    "Name": "Brightis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182132,
+    "Name": "Chivas 1-2-3: Destiny! Unmei O Kaerusha!",
+    "AlternateName": [
+      "Chivas 1-2-3",
+      "Chivas 1-2-3: Destiny! Unmei o Kaeru Mono!",
+      "Chivas 1-2-3: Destiny! Unmei wo Kaeru Mono!",
+      "Shibas 1-2-3: Destiny! Unmei O Kaerusha!",
+      "Shiibas 1-2-3 Destiny! "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182133,
+    "Name": "Chocobo Stallion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182165,
+    "Name": "Dance Dance Revolution: 3rd Mix",
+    "AlternateName": [
+      "Dance Dance Revolution 2nd Mix"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182135,
+    "Name": "Doraemon 3: Makai No Dungeon",
+    "AlternateName": [
+      "Doraemon 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182167,
+    "Name": "Final Fantasy VIII",
+    "AlternateName": [
+      "Chocobo World",
+      "Chocobo World Enhanced",
+      "Odetake Chocobo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182147,
+    "Name": "Jet De Go!",
+    "AlternateName": [
+      "Jet de go! Let's go by Airliner"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182149,
+    "Name": "Metal Gear Solid Integral",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182143,
+    "Name": "Pocket Digimon World",
+    "AlternateName": [
+      "Pocket Digimon World: Agumon",
+      "Pocket Digimon World: Biyomon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182182,
+    "Name": "Pocket MuuMuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182128,
+    "Name": "Pokeler",
+    "AlternateName": [
+      "Pockeler"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182151,
+    "Name": "Pop'n Music 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182152,
+    "Name": "R4: Ridge Racer Type 4",
+    "AlternateName": [
+      "R4 Pocketstation"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182146,
+    "Name": "RayCrisis",
+    "AlternateName": [
+      "Pocket Ray"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182214,
+    "Name": "RockMan 2: Dr. Wily no Nazo",
+    "AlternateName": [
+      "RockMan 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182213,
+    "Name": "RockMan 3: Dr. Wily no Saigo!?",
+    "AlternateName": [
+      "RockMan 3",
+      "Rockman 3: Part 1",
+      "Rockman 3: Part 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182215,
+    "Name": "RockMan 4: Aratanaru Yabou!!",
+    "AlternateName": [
+      "RockMan 4"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182216,
+    "Name": "RockMan 5: Blues no Wana!?",
+    "AlternateName": [
+      "RockMan 5"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182139,
+    "Name": "Saga Frontier 2",
+    "AlternateName": [
+      "Go Go Digger",
+      "Go! Go! Digger",
+      "SaGa Frontier II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182153,
+    "Name": "Seiken Densetsu: Legend of Mana",
+    "AlternateName": [
+      "Ring Ring Land"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182145,
+    "Name": "Street Fighter Zero 3",
+    "AlternateName": [
+      "Pocket Fighter Alpha 3: Part 1",
+      "Pocket Fighter Alpha 3: Part 2",
+      "Pocket Fighter Zero 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182150,
+    "Name": "The Legend of Dragoon",
+    "AlternateName": [
+      "MoGuuRu Dabas"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182148,
+    "Name": "Tron ni Kobun",
+    "AlternateName": [
+      "Kobun No Tokkun Zanmai",
+      "The Misadventures of Tron Bonne"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477651,
+    "Name": "どこでもポップンミュージック",
+    "AlternateName": [
+      "Dokodemo Pop'n Music"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 477451,
+    "Name": "キャトるんです。",
+    "AlternateName": [
+      "Kyatorun desu",
+      "UFO Abduction"
+    ],
+    "ReleaseType": "Released"
+  }
+]

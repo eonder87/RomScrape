@@ -1,0 +1,41 @@
+[
+  {
+    "DatabaseID": 91008,
+    "Name": "1941: Counter Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91009,
+    "Name": "Aldynes: The Misson Code for Rage Crisis",
+    "AlternateName": [
+      "Aldynes"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91012,
+    "Name": "Battle Ace",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91010,
+    "Name": "Daimakaimura",
+    "AlternateName": [
+      "Ghouls'n Ghosts",
+      "大魔界村"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218908,
+    "Name": "Madou King Granzort",
+    "AlternateName": [
+      "Madō King Granzort",
+      "Madou King Granzort",
+      "魔動王グランゾート"
+    ],
+    "ReleaseType": "Released"
+  }
+]

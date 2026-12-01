@@ -1,0 +1,3 @@
+[draggable="true"]{cursor:grab}
+[draggable="true"]:hover{border-color:var(--acc)}
+.dropping{background:var(--field);outline:2px solid var(--acc);outline-offset:-2px}

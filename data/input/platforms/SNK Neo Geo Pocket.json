@@ -1,0 +1,77 @@
+[
+  {
+    "DatabaseID": 27868,
+    "Name": "Baseball Stars",
+    "AlternateName": [
+      "Baseball Stars: Pocket Sports Series",
+      "棒球明星-口袋运动系列"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27869,
+    "Name": "King of Fighters R-1: Pocket Fighting Series",
+    "AlternateName": [
+      "King of Fighters R-1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 167547,
+    "Name": "King of Fighters R-1: Pocket Kakutou Series & Melon-chan no Seichou Nikki",
+    "AlternateName": [
+      "King of Fighters R-1 & Melon-chan no Seichou Nikki: Pocket Fighting Series",
+      "King of Fighters R-1: Pocket Fighting Series & Melon-chan no Seichou Nikki"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 34149,
+    "Name": "Melon-chan no Seichou Nikki",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27870,
+    "Name": "Neo Cherry Master: Real Casino Series",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27871,
+    "Name": "NeoGeo Cup '98",
+    "AlternateName": [
+      "Neo Geo Cup '98"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27872,
+    "Name": "Pocket Tennis: Pocket Sports Series",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219935,
+    "Name": "Renketsu Puzzle Tsunagete Pon!",
+    "AlternateName": [
+      "Puzzle Link",
+      "Renketsu Puzzle: Tsunagete Pon!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 27873,
+    "Name": "Samurai Shodown!: Pocket Fighting Series",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 34150,
+    "Name": "Shougi no Tatsujin: Master of Syougi",
+    "AlternateName": [
+      "Shougi no Tatsujin"
+    ],
+    "ReleaseType": "Released"
+  }
+]

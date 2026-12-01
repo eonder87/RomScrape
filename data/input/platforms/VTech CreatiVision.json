@@ -1,0 +1,127 @@
+[
+  {
+    "DatabaseID": 122213,
+    "Name": "Air/Sea Attack",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122215,
+    "Name": "Astro Pinball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 122212,
+    "Name": "Auto Chase",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122252,
+    "Name": "Battleships",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122264,
+    "Name": "Bowling",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122217,
+    "Name": "Chopper Rescue",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122253,
+    "Name": "Code Breaker",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122219,
+    "Name": "Crazy Chewy",
+    "AlternateName": [
+      "Crazy Moonie",
+      "Crazy Pucker"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122218,
+    "Name": "Crazy Chicky",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122263,
+    "Name": "Deep Sea Adventure",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122237,
+    "Name": "Locomotive",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122238,
+    "Name": "Mouse Puzzle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 122239,
+    "Name": "Music Maker",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122240,
+    "Name": "Planet Defender",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122241,
+    "Name": "Police Jump",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122242,
+    "Name": "Soccer",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 122243,
+    "Name": "Sonic Invader",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 122244,
+    "Name": "Stone Age",
+    "AlternateName": [
+      "Kivikauteen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 122245,
+    "Name": "Tank Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 122247,
+    "Name": "Tennis",
+    "AlternateName": [],
+    "ReleaseType": null
+  }
+]

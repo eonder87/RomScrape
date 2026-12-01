@@ -1,0 +1,416 @@
+[
+  {
+    "DatabaseID": 440167,
+    "Name": "Action Mania",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440156,
+    "Name": "Alphabet Park Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440154,
+    "Name": "Barney: The Land of Make Believe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 443120,
+    "Name": "Bert & Ernie's Imagination Adventure",
+    "AlternateName": [
+      "Ernies & Berts Fantastisches Abenteuer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440169,
+    "Name": "Bob the Builder: Bob's Busy Day",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440182,
+    "Name": "Care Bears: A Lesson in Caring",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440186,
+    "Name": "Cranium: Partyland Park",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440176,
+    "Name": "Disney Fairies: Tinker Bell",
+    "AlternateName": [
+      "TinkerBell"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440250,
+    "Name": "Disney Mickey Mouse: Clubhouse",
+    "AlternateName": [
+      "Mickey Mouse: Clubhouse"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440204,
+    "Name": "Disney Princess: The Princess and the Frog: Tiana's Big Dream",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440196,
+    "Name": "Disney Winnie the Pooh: The Honey Hunt",
+    "AlternateName": [
+      "Winnie the Pooh: The Honey Hunt"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440153,
+    "Name": "Disney's Aladdin: Aladdin's Wonders of the World",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440189,
+    "Name": "Disney's Cinderella: Cinderella's Magic Wishes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440199,
+    "Name": "Disney's Little Einsteins",
+    "AlternateName": [
+      "Little Einsteins"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440201,
+    "Name": "Disney's Mickey Mouse: Mickey's Magical Adventure",
+    "AlternateName": [
+      "Mickey's Magical Adventure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440180,
+    "Name": "Disney's The Lion King: Simba's Big Adventure",
+    "AlternateName": [
+      "The Lion King: Simba's Big Adventure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440178,
+    "Name": "Disney's The Little Mermaid: Ariel's Majestic Journey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440190,
+    "Name": "Disney•Pixar Cars 2",
+    "AlternateName": [
+      "Cars 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440141,
+    "Name": "Disney•Pixar Cars: Rev It Up in Radiator Springs",
+    "AlternateName": [
+      "Cars: Rev It Up in Radiator Springs"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440179,
+    "Name": "Disney•Pixar Finding Nemo: Nemo's Ocean Discoveries",
+    "AlternateName": [
+      "Finding Nemo: Nemo's Ocean Discoveries"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440184,
+    "Name": "Disney•Pixar Ratatouille: Remy's New Recipes",
+    "AlternateName": [
+      "Ratatouille: Remy's New Recipes"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440183,
+    "Name": "Disney•Pixar Toy Story 2: Operation: Rescue Woody!",
+    "AlternateName": [
+      "Toy Story 2: Operation: Rescue Woody!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440188,
+    "Name": "Disney•Pixar Toy Story 3",
+    "AlternateName": [
+      "Toy Story 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440194,
+    "Name": "Disney•Pixar Up",
+    "AlternateName": [
+      "Up"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440195,
+    "Name": "Disney•Pixar Wall-E",
+    "AlternateName": [
+      "Wall-E"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440219,
+    "Name": "DreamWorks Kung Fu Panda: Path of the Panda",
+    "AlternateName": [
+      "Kung Fu Panda: Path of the Panda"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440252,
+    "Name": "DreamWorks Monsters vs Aliens",
+    "AlternateName": [
+      "DreamWorks Monsters vs. Aliens",
+      "Monsters vs Aliens",
+      "Monsters vs. Aliens"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440217,
+    "Name": "DreamWorks Shrek the Third: Arthur's School Day Adventure",
+    "AlternateName": [
+      "Shrek the Third: Arthur's School Day Adventure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440208,
+    "Name": "DreamWorks Shrek: Dragon's Tale",
+    "AlternateName": [
+      "Shrek: Dragon's Tale"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440213,
+    "Name": "DreamWorks Shrek: Forever After",
+    "AlternateName": [
+      "Shrek: Forever After"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440181,
+    "Name": "Handy Manny",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440191,
+    "Name": "Learnin' Wheels",
+    "AlternateName": [
+      "Apprenti' Pilote"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440254,
+    "Name": "Lil' Bratz: Friends, Fashion and Fun",
+    "AlternateName": [
+      "Lil' Bratz Dressed Up: Friends, Fashion and Fun"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440220,
+    "Name": "Marvel Spider-Man & Friends: Secret Missions",
+    "AlternateName": [
+      "Spider-Man & Friends: Secret Missions"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440253,
+    "Name": "NASCAR Academy: Race Car Superstar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440207,
+    "Name": "Nick Jr Blue's Clues: Collection Day",
+    "AlternateName": [
+      "Blue's Clues: Collection Day"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440205,
+    "Name": "Nick Jr Dora the Explorer: Dora's Fix-it Adventure",
+    "AlternateName": [
+      "Dora the Explorer: Dora's Fix-it Adventure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440209,
+    "Name": "Nick Jr Go Diego Go! Save the Animal Families!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440235,
+    "Name": "Nick Jr The Backyardigans: Viking Voyage",
+    "AlternateName": [
+      "The Backyardigans: Viking Voyage"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445047,
+    "Name": "Nick Jr. Wow! Wow! Wubbzy!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440210,
+    "Name": "Nickelodeon Ni Hao, Kai-Lan: Happy Chinese New Year!",
+    "AlternateName": [
+      "Ni Hao, Kai-Lan: Happy Chinese New Year!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440212,
+    "Name": "Nickelodeon SpongeBob SquarePants: A Day in the Life of a Sponge",
+    "AlternateName": [
+      "SpongeBob SquarePants: A Day in the Life of a Sponge"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440216,
+    "Name": "Nickelodeon Wonder Pets! Save the Animals!",
+    "AlternateName": [
+      "Wonder Pets! Save the Animals!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440234,
+    "Name": "Noddy: Detective for a Day",
+    "AlternateName": [
+      "Noddy: Detektiv für einen Tag"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440229,
+    "Name": "Scooby-Doo! A Night of Fright is no Delight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440218,
+    "Name": "Scooby-Doo! Funland Frenzy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440228,
+    "Name": "Sesame Street: Elmo's World: Elmo's Big Discoveries",
+    "AlternateName": [
+      "5, Rue Sésame: Le monde d' Elmo: Les grandes découvertes d' Elmo",
+      "Elmo's World: Elmo's Big Discoveries"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440211,
+    "Name": "Superman: The Greatest Hero",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 443111,
+    "Name": "The Adventures of Little Red Riding Hood",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 440157,
+    "Name": "The Batman: Gotham City Rescue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 443107,
+    "Name": "The Wiggles: It's Wiggle Time!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440223,
+    "Name": "Thomas & Friends: Engines Working Together",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440214,
+    "Name": "V.Smile: Art Studio",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440221,
+    "Name": "V.Smile: PC Pal Island",
+    "AlternateName": [
+      "PC Pal Island",
+      "V.Smile PC Pal"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440233,
+    "Name": "V.Smile: Soccer Challenge",
+    "AlternateName": [
+      "Football Challenge",
+      "Soccer Challenge",
+      "V.Smile: Football Challenge"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440227,
+    "Name": "Zayzoo: An Earth Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440225,
+    "Name": "Zayzoo: My Alien Classmate",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "DatabaseID": 455713,
+    "Name": "Beamgalaxian",
+    "AlternateName": [
+      "Beam Galaxian"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455733,
+    "Name": "Gunprofessional",
+    "AlternateName": [
+      "Gun Fighter",
+      "Gun Professional"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455724,
+    "Name": "Missilevader",
+    "AlternateName": [
+      "Missile Vader"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455741,
+    "Name": "Othello",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455742,
+    "Name": "Pacpacbird",
+    "AlternateName": [
+      "Pac Pac Bird"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455743,
+    "Name": "Spacefire",
+    "AlternateName": [
+      "Space Fire"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455744,
+    "Name": "Submarine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

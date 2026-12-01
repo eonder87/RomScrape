@@ -1,0 +1,1041 @@
+[
+  {
+    "DatabaseID": 460427,
+    "Name": "1942",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 465397,
+    "Name": "2048",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 132898,
+    "Name": "32 in 1 Game Cartridge",
+    "AlternateName": [
+      "32 in 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456934,
+    "Name": "A.R.T.I.: Archaeological Rescue Team International",
+    "AlternateName": [
+      "A.R.T.I."
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21095,
+    "Name": "Ace of Aces",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 21096,
+    "Name": "Alien Brigade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 481376,
+    "Name": "Alpha Race",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 460192,
+    "Name": "Alpine Avenger",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 473642,
+    "Name": "Animal Keeper",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 123948,
+    "Name": "Apple Snaffle",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 442286,
+    "Name": "Arkanoid",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 123605,
+    "Name": "Armor Attack II",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 18177,
+    "Name": "Asteroids",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 123951,
+    "Name": "Asteroids Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 124402,
+    "Name": "Astro Blaster",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 124403,
+    "Name": "Astro Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 425041,
+    "Name": "Attack of the PETSCII Robots",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 124404,
+    "Name": "b*nQ",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203864,
+    "Name": "Baby Pac-Man",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 4893,
+    "Name": "Ballblazer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 21097,
+    "Name": "Barnyard Blaster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 21098,
+    "Name": "Basketbrawl",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 21099,
+    "Name": "Beef Drop VE",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 148064,
+    "Name": "Bentley Bear's Crystal Quest",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 470771,
+    "Name": "Bernie and the Tower of Doom",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454847,
+    "Name": "Berzerk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460193,
+    "Name": "Block'em Sock'em",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454579,
+    "Name": "Bounty Bob Strikes Back!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 442287,
+    "Name": "Caterpiller",
+    "AlternateName": [
+      "Cat-Man: Galaxian 2"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 21100,
+    "Name": "Centipede",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 440501,
+    "Name": "Centipede Trak-Ball",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 4894,
+    "Name": "Choplifter!",
+    "AlternateName": [
+      "Chiplifter"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133197,
+    "Name": "Combat 1990",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 4896,
+    "Name": "Commando",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124408,
+    "Name": "Counter Measure 2",
+    "AlternateName": [
+      "Failsafe"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21036,
+    "Name": "Crack'ed",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124405,
+    "Name": "Crazy Brix",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 148065,
+    "Name": "Crazy Otto",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21037,
+    "Name": "Crossbow",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470775,
+    "Name": "Danger Zone",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21038,
+    "Name": "Dark Chambers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460195,
+    "Name": "Death Merchant",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 473643,
+    "Name": "Delta Space Arena",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 4897,
+    "Name": "Desert Falcon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 21039,
+    "Name": "Dig Dug",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4898,
+    "Name": "Donkey Kong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 21040,
+    "Name": "Donkey Kong Junior",
+    "AlternateName": [
+      "Donkey Kong Jr."
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 467579,
+    "Name": "Donkey Kong PK",
+    "AlternateName": [
+      "Donkey Kong PK-XM",
+      "Donkey Kong XM"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 21041,
+    "Name": "Double Dragon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203865,
+    "Name": "Dragon's Cache",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 218905,
+    "Name": "Dragon's Descent",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 464679,
+    "Name": "Dragon's Havoc",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 218907,
+    "Name": "Draker Quest II",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 473673,
+    "Name": "Drelbs",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 460191,
+    "Name": "Drone Patrol",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 124407,
+    "Name": "Dungeon Stalker",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 460196,
+    "Name": "E.X.O.: Elite Xeno Operations",
+    "AlternateName": [
+      "E.X.O."
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21093,
+    "Name": "F-18 Hornet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 21042,
+    "Name": "Fatal Run",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 21043,
+    "Name": "Fight Night",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 460197,
+    "Name": "Flappy Bird",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21044,
+    "Name": "Food Fight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107662,
+    "Name": "Frenzy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454852,
+    "Name": "Frenzy (Atari)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124409,
+    "Name": "Froggie",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 4899,
+    "Name": "Galaga",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470776,
+    "Name": "Game of the Bear 3: Polar Opposites",
+    "AlternateName": [
+      "Game of the Bear: Polar Opposites"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21101,
+    "Name": "Gato",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 460198,
+    "Name": "GoSub",
+    "AlternateName": [
+      "Go Sub"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 460199,
+    "Name": "Harpy's Curse",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21045,
+    "Name": "Hat Trick",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186590,
+    "Name": "High Score Cartridge",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 21046,
+    "Name": "Ikari Warriors",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4900,
+    "Name": "Impossible Mission",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4901,
+    "Name": "Jinks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4902,
+    "Name": "Joust",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125108,
+    "Name": "Jr. Pac-Man",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 125109,
+    "Name": "K.C. Munchkin",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 4903,
+    "Name": "Karateka",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464505,
+    "Name": "Keystone Koppers",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21103,
+    "Name": "Klax",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 216507,
+    "Name": "Knight Guy in Low Res World: Castle Days",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21102,
+    "Name": "Kung-Fu Master",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 21047,
+    "Name": "Mario Bros.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4905,
+    "Name": "Mat Mania Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471364,
+    "Name": "Mattress Monkeys",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 21048,
+    "Name": "Mean 18 Ultimate Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 473644,
+    "Name": "Megaoids",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21049,
+    "Name": "Meltdown",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476242,
+    "Name": "Merlain",
+    "AlternateName": [
+      "Merlain: An Epic Text Adventure"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 125114,
+    "Name": "Meteor Shower",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21050,
+    "Name": "Midnight Mutants",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 482650,
+    "Name": "Millie & Molly",
+    "AlternateName": [
+      "Millie and Molly"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22378,
+    "Name": "Missing in Action",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 125115,
+    "Name": "Moon Cresta",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21051,
+    "Name": "Motor Psycho",
+    "AlternateName": [
+      "MotorPsycho"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 21052,
+    "Name": "Ms. Pac-Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 473645,
+    "Name": "Muskie Attack",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 478739,
+    "Name": "Naughty Boy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21053,
+    "Name": "Ninja Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 473647,
+    "Name": "Novawolf",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21054,
+    "Name": "One-on-One Basketball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133213,
+    "Name": "Pac Pollux",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 133214,
+    "Name": "Pac-Man",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 125116,
+    "Name": "Pac-Man Collection",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 448794,
+    "Name": "Pac-Man Collection: 40th Anniversary Edition",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 133215,
+    "Name": "Pac-Man Plus",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 464146,
+    "Name": "Pac-Man: Double Feature",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22379,
+    "Name": "Pete Rose Baseball",
+    "AlternateName": [
+      "Baseball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 21197,
+    "Name": "Pit-Fighter",
+    "AlternateName": [
+      "Pit Fighter"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 22380,
+    "Name": "Planet Smashers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 473652,
+    "Name": "Plumb Luck",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22382,
+    "Name": "Plutos",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 4906,
+    "Name": "Pole Position II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464504,
+    "Name": "Popeye",
+    "AlternateName": [
+      "Popeye 7800"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 473654,
+    "Name": "Putt 18 Miniature Golf",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22383,
+    "Name": "Rampage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22384,
+    "Name": "Rampart",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 21055,
+    "Name": "RealSports Baseball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22385,
+    "Name": "Rescue on Fractalus!",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 173073,
+    "Name": "Rikki & Vikki",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 125124,
+    "Name": "Rip-Off",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 473655,
+    "Name": "Robot Holocaust",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21056,
+    "Name": "Robotron: 2084",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133207,
+    "Name": "Santa Simon",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 133206,
+    "Name": "Scramble",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 21057,
+    "Name": "Scrapyard Dog",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 22386,
+    "Name": "Sentinel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203910,
+    "Name": "Serpentine",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22387,
+    "Name": "Sirius",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 159949,
+    "Name": "Snow Day",
+    "AlternateName": [
+      "Snowday"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 133201,
+    "Name": "Space Duel",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 28406,
+    "Name": "Space Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 473650,
+    "Name": "Spire of the Ancients",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 442288,
+    "Name": "Star Wars 7800",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 21058,
+    "Name": "Summer Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 148086,
+    "Name": "Super Circus AtariAge",
+    "AlternateName": [
+      "Super Circus Atari"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 148087,
+    "Name": "Super Cobra",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 21059,
+    "Name": "Super Huey UH-IX",
+    "AlternateName": [
+      "Super Huey UH-1X"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133200,
+    "Name": "Super Pac-Man",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 20614,
+    "Name": "Super Skateboardin'",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 472311,
+    "Name": "Super Stunt Cycle",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 457675,
+    "Name": "T:ME Salvo",
+    "AlternateName": [
+      "TiME Salvo",
+      "T:ME Salvo"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22388,
+    "Name": "Tank Command",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 473646,
+    "Name": "The Realm of No!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 464518,
+    "Name": "Tiger-Heli: 40th Anniversary Edition",
+    "AlternateName": [
+      "Tiger-Heli 7800"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20613,
+    "Name": "Title Match Pro Wrestling",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 483150,
+    "Name": "Toki",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 22389,
+    "Name": "Tomcat: The F-14 Fighter Simulator",
+    "AlternateName": [
+      "Dan Kietchen's Tomcat: The F-14 Fighter Simulator"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470773,
+    "Name": "Touchdown Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 20612,
+    "Name": "Touchdown Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 4907,
+    "Name": "Tower Toppler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 133212,
+    "Name": "Tubes",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 476241,
+    "Name": "Turret Turmoil: Dreadnought Assault",
+    "AlternateName": [
+      "Dreadnought Assault",
+      "Turret Turmoil"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 473648,
+    "Name": "Venture",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 469490,
+    "Name": "Vong",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466530,
+    "Name": "Waffle Painter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 133199,
+    "Name": "Wasp!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 22390,
+    "Name": "Water Ski",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20610,
+    "Name": "Winter Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 467420,
+    "Name": "Wizard's Dungeon",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 466531,
+    "Name": "Wordle",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 133198,
+    "Name": "Worm!",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 20609,
+    "Name": "Xenophobe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 20608,
+    "Name": "Xevious",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

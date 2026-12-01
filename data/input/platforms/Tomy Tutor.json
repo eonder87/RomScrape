@@ -1,0 +1,195 @@
+[
+  {
+    "DatabaseID": 146567,
+    "Name": "Baseball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146568,
+    "Name": "Battle Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146569,
+    "Name": "Bomb Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146551,
+    "Name": "Car-Azy Racer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146554,
+    "Name": "Cave Crawlers",
+    "AlternateName": [
+      "Maze Patrol"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 470225,
+    "Name": "Cracky",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 146557,
+    "Name": "Deep Six",
+    "AlternateName": [
+      "Marine Adventure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146570,
+    "Name": "Donpan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125125,
+    "Name": "Frogger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146559,
+    "Name": "Hyperspace",
+    "AlternateName": [
+      "Tron"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146560,
+    "Name": "Jungler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146561,
+    "Name": "Loco Motion",
+    "AlternateName": [
+      "Gattang Gottong",
+      "Loco-Motion"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146571,
+    "Name": "Mickey Athletic Land",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458947,
+    "Name": "Mickey Mouse Jungle Daiboken",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146572,
+    "Name": "Mission Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146573,
+    "Name": "Monster Inn",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146574,
+    "Name": "Mr. Do!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146575,
+    "Name": "Mystery Gold",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146576,
+    "Name": "Night Flight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146562,
+    "Name": "Pooyan",
+    "AlternateName": [
+      "Pooyan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146577,
+    "Name": "Rescue Copter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146578,
+    "Name": "Saurusland",
+    "AlternateName": [
+      "Saurus Land"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146563,
+    "Name": "Scramble",
+    "AlternateName": [
+      "Scramble"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146582,
+    "Name": "Super Bike",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146564,
+    "Name": "Torpedo Terror",
+    "AlternateName": [
+      "Bermuda Triangle"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125126,
+    "Name": "Traffic Jam",
+    "AlternateName": [
+      "Traffic Jam"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146579,
+    "Name": "Triple Command",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146580,
+    "Name": "Turpin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146581,
+    "Name": "Yonin Mahjong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

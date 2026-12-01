@@ -1,0 +1,28 @@
+[
+  {
+    "DatabaseID": 180177,
+    "Name": "Star Wars Arcade",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 180178,
+    "Name": "Virtua Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 180179,
+    "Name": "Virtua Racing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 180180,
+    "Name": "Wing War",
+    "AlternateName": [
+      "Wing War R360"
+    ],
+    "ReleaseType": "Released"
+  }
+]

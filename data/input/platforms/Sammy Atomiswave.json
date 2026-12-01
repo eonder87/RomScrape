@@ -1,0 +1,241 @@
+[
+  {
+    "DatabaseID": 35428,
+    "Name": "Animal Basket",
+    "AlternateName": [
+      "Hustle Tamaire Kyousou"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164113,
+    "Name": "Block Pong-Pong",
+    "AlternateName": [
+      "Block Pong-Pong",
+      "blokpong"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14951,
+    "Name": "Chase 1929",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 480917,
+    "Name": "Club Kart: European Session ",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 14950,
+    "Name": "Demolish Fist",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14953,
+    "Name": "Dirty Pigskin Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14952,
+    "Name": "Dolphin Blue",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14974,
+    "Name": "Extreme Hunting",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91861,
+    "Name": "Extreme Hunting 2",
+    "AlternateName": [
+      "Extreme Hunting 2: Tournament Edition"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14954,
+    "Name": "Faster Than Speed",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91846,
+    "Name": "Fist of the North Star",
+    "AlternateName": [
+      "Hokuto No Ken"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14955,
+    "Name": "Force Five",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 91848,
+    "Name": "Guilty Gear Isuka",
+    "AlternateName": [
+      "Giruti Gia Isuka"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91849,
+    "Name": "Guilty Gear X Ver. 1.5",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 139348,
+    "Name": "Horse Racing: Victory Furlong",
+    "AlternateName": [
+      "Net Select Horse Racing: Victory Furlong",
+      "Net@Select: Horse Racing: Victory Furlong",
+      "Net Select Keiba Victory Furlong"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14958,
+    "Name": "KenJu",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 91852,
+    "Name": "Knights of Valour: The Seven Spirits",
+    "AlternateName": [
+      "Sānguó Zhàn Jì - Qīxīng Zhuǎnshēng",
+      "新三国战纪 七星转生"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91853,
+    "Name": "Maximum Speed",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91854,
+    "Name": "Metal Slug 6",
+    "AlternateName": [
+      "Metaru Suraggu 6",
+      "メタルスラッグ 6"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 172368,
+    "Name": "Miracle Stadium",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91855,
+    "Name": "NeoGeo Battle Coliseum",
+    "AlternateName": [
+      "ネオジオバトルコロシアム"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91850,
+    "Name": "Neowave: The King of Fighters",
+    "AlternateName": [
+      "King of Fighters: Neowave"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 172364,
+    "Name": "Premier Eleven",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91856,
+    "Name": "Ranger Mission",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 39159,
+    "Name": "Salaryman Kintaro",
+    "AlternateName": [
+      "Net Select: Salaryman Kintaro"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 39176,
+    "Name": "Samurai Shodown VI",
+    "AlternateName": [
+      "Samurai Spirits Tenkaichi Kenkakuden"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 92607,
+    "Name": "SEGA Bass Fishing Challenge",
+    "AlternateName": [
+      "SEGA Bass Fishing Challenge Version A"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91842,
+    "Name": "SEGA Clay Challenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91860,
+    "Name": "Sports Shooting USA",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155543,
+    "Name": "Sushi Bar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91851,
+    "Name": "The King of Fighters XI",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91857,
+    "Name": "The Rumble Fish",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 91858,
+    "Name": "The Rumble Fish 2",
+    "AlternateName": [
+      "ザ・ランブルフィッシュ2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 158213,
+    "Name": "WaiWai Drive",
+    "AlternateName": [
+      "WaiWai Drive"
+    ],
+    "ReleaseType": "Released"
+  }
+]

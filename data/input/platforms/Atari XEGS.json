@@ -1,0 +1,275 @@
+[
+  {
+    "DatabaseID": 17347,
+    "Name": "Ace of Aces",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219299,
+    "Name": "Adventure II XE",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 29849,
+    "Name": "Airball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218839,
+    "Name": "Arcadia Xmas Quest",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 5726,
+    "Name": "Archon: The Light and the Dark",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29850,
+    "Name": "Ballblazer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29851,
+    "Name": "Barnyard Blaster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5727,
+    "Name": "Battlezone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5728,
+    "Name": "Blue Max",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219523,
+    "Name": "Bubble Shooter",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 162029,
+    "Name": "Bug Hunt",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29853,
+    "Name": "Choplifter!",
+    "AlternateName": [
+      "Choplifter"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219544,
+    "Name": "Commando",
+    "AlternateName": [
+      "Commando (Prototype)"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 5729,
+    "Name": "Crime Buster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29854,
+    "Name": "Crossbow",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147193,
+    "Name": "Crystal Castles",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 29857,
+    "Name": "Dark Chambers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5730,
+    "Name": "David's Midnight Magic",
+    "AlternateName": [
+      "Midnight Magic"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219545,
+    "Name": "Deflektor",
+    "AlternateName": [
+      "Deflektor (Prototype)"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 5731,
+    "Name": "Desert Falcon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147200,
+    "Name": "Donkey Kong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 147203,
+    "Name": "Eastern Front (1941)",
+    "AlternateName": [
+      "Eastern Front 1941"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35200,
+    "Name": "Fight Night",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35201,
+    "Name": "Flight Simulator II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35193,
+    "Name": "Food Fight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 123738,
+    "Name": "GATO",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35202,
+    "Name": "HardBall!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 123740,
+    "Name": "Into the Eagle's Nest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 123747,
+    "Name": "Karateka",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 5732,
+    "Name": "Lode Runner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 123749,
+    "Name": "Mario Bros.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456233,
+    "Name": "Mean 18",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 219546,
+    "Name": "MIDI Maze",
+    "AlternateName": [
+      "MIDI Maze (Prototype)"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 123750,
+    "Name": "Necromancer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 123751,
+    "Name": "One-on-One Basketball",
+    "AlternateName": [
+      "One on One Basketball",
+      "One on One: Dr. J vs. Larry Bird"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219518,
+    "Name": "Prince of Persia",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 123736,
+    "Name": "Rescue on Fractalus!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 195246,
+    "Name": "River Raid: Cold Winter",
+    "AlternateName": [
+      "River Raid - Cold Winter"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 35203,
+    "Name": "Star Raiders II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35204,
+    "Name": "Summer Games",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 35194,
+    "Name": "Thunderfox",
+    "AlternateName": [
+      "Thunder Fox"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219547,
+    "Name": "Tower Toppler",
+    "AlternateName": [
+      "Tower Toppler (Prototype)"
+    ],
+    "ReleaseType": "Unreleased"
+  }
+]

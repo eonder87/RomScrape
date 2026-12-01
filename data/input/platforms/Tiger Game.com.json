@@ -1,0 +1,144 @@
+[
+  {
+    "DatabaseID": 92639,
+    "Name": "Batman & Robin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217807,
+    "Name": "Castlevania: Symphony of the Night",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 125599,
+    "Name": "Centipede",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125600,
+    "Name": "Duke Nukem 3D",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125601,
+    "Name": "Fighters Megamix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125602,
+    "Name": "Frogger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 195216,
+    "Name": "Game.com Internet",
+    "AlternateName": [
+      "Internet"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125603,
+    "Name": "Henry",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125604,
+    "Name": "Indy 500",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125605,
+    "Name": "Jeopardy!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125606,
+    "Name": "Lights Out",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125610,
+    "Name": "Monopoly",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125611,
+    "Name": "Mortal Kombat Trilogy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125612,
+    "Name": "Quiz Wiz: Cyber Trivia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 122214,
+    "Name": "Resident Evil 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125613,
+    "Name": "Scrabble",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125614,
+    "Name": "Sonic Jam",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125607,
+    "Name": "The Lost World: Jurassic Park",
+    "AlternateName": [
+      "Jurassic Park: The Lost World"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125615,
+    "Name": "Tiger Casino",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 150217,
+    "Name": "Tiger Web Link",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125616,
+    "Name": "Wheel of Fortune",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125634,
+    "Name": "Wheel of Fortune 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125598,
+    "Name": "Williams Arcade Classics",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

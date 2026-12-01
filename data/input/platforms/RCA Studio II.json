@@ -1,0 +1,201 @@
+[
+  {
+    "DatabaseID": 454381,
+    "Name": "Asteroids",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454374,
+    "Name": "Berserk",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454376,
+    "Name": "Climber",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454384,
+    "Name": "Combat",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454380,
+    "Name": "Concentration Match",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454377,
+    "Name": "Fifteen",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454375,
+    "Name": "Four Sports",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 425432,
+    "Name": "Grand Pack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454388,
+    "Name": "Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454396,
+    "Name": "Kaboom",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454408,
+    "Name": "Outbreak",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454392,
+    "Name": "Pacman",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 425489,
+    "Name": "Pinball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 454398,
+    "Name": "Rocket",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454405,
+    "Name": "Scramble",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 425431,
+    "Name": "Star Wars",
+    "AlternateName": [
+      "Krieg der Sterne"
+    ],
+    "ReleaseType": "Unlicensed"
+  },
+  {
+    "DatabaseID": 454391,
+    "Name": "The Invasion",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 454407,
+    "Name": "TV Arcade 2012",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 144970,
+    "Name": "TV Arcade I: Space War",
+    "AlternateName": [
+      "Space War"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144971,
+    "Name": "TV Arcade II: Fun with numbers",
+    "AlternateName": [
+      "Fun with numbers"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144972,
+    "Name": "TV Arcade III: Tennis + Squash",
+    "AlternateName": [
+      "Tennis + Squash"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144973,
+    "Name": "TV Arcade IV: Baseball",
+    "AlternateName": [
+      "Baseball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144974,
+    "Name": "TV Arcade Series: Gunfighter + Moonship Battle",
+    "AlternateName": [
+      "Gunfighter + Moonship Battle"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127634,
+    "Name": "TV Arcade Series: Speedway + Tag",
+    "AlternateName": [
+      "Speedway + Tag",
+      "TV Arcade V: Speedway + Tag"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127635,
+    "Name": "TV Casino I: Blackjack",
+    "AlternateName": [
+      "Blackjack",
+      "TV Casino Series: Blackjack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144975,
+    "Name": "TV Casino Series: TV Bingo",
+    "AlternateName": [
+      "TV Bingo"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144976,
+    "Name": "TV Mystic Series: Biorythm",
+    "AlternateName": [
+      "Biorythm",
+      "TV Mystic Series: Biorhythm"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144977,
+    "Name": "TV School House I",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 144978,
+    "Name": "TV School House II: Math Fun",
+    "AlternateName": [
+      "Math Fun"
+    ],
+    "ReleaseType": "Released"
+  }
+]

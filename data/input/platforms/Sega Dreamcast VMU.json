@@ -1,0 +1,202 @@
+[
+  {
+    "DatabaseID": 203707,
+    "Name": "4 Wins",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203493,
+    "Name": "Bounce",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 179995,
+    "Name": "Chao Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203711,
+    "Name": "Chao Adventure 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203644,
+    "Name": "Fat Rain",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203651,
+    "Name": "Glucky Laby",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 451929,
+    "Name": "Marvel vs. Capcom 2: New Age of Heroes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203652,
+    "Name": "Nanwaka Densetsu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203661,
+    "Name": "Paper Attack",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203716,
+    "Name": "Pier Solar HD",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203701,
+    "Name": "Pocket GT America",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451940,
+    "Name": "Pop'n Music",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451870,
+    "Name": "Pop'n Music 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451897,
+    "Name": "Pop'n Music 3: Append Disc",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451900,
+    "Name": "Power Stone",
+    "AlternateName": [
+      "Ayame’s Shuriken Training",
+      "Falcon’s Aerial Adventure",
+      "Gunrock’s Gun-Gun Slot"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451884,
+    "Name": "Power Stone 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451898,
+    "Name": "Shenmue",
+    "AlternateName": [
+      "Shenmue Goodies"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203702,
+    "Name": "Slide Puzzle",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203715,
+    "Name": "Snake",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203417,
+    "Name": "Snaky",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203418,
+    "Name": "Soul Calibur Text Adventure",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 203416,
+    "Name": "Soul Calibur VMU Game Pak",
+    "AlternateName": [
+      "Soul Calibur 3in1"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 203706,
+    "Name": "Space Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203703,
+    "Name": "Swampy",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203710,
+    "Name": "Tech Romancer Mini",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203704,
+    "Name": "Tiny Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203419,
+    "Name": "Trick Style Jr",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203514,
+    "Name": "VMU Breakout",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203709,
+    "Name": "VMU Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203708,
+    "Name": "VMU Mini Pacman",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 203705,
+    "Name": "VMU Vision",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 451915,
+    "Name": "Zombie Revenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

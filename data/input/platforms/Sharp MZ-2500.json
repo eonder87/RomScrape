@@ -1,0 +1,326 @@
+[
+  {
+    "DatabaseID": 202343,
+    "Name": "A Ressha de Ikō",
+    "AlternateName": [
+      "Take the A-Train"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216454,
+    "Name": "Amateur Tennis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186906,
+    "Name": "Aoki Ookami to Shiroki Mejika",
+    "AlternateName": [
+      "Aoki Ōkami to Shiroki Mejika"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202334,
+    "Name": "Appoooh",
+    "AlternateName": [
+      "Champion Prowres Special"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190651,
+    "Name": "Arion",
+    "AlternateName": [
+      "Neo Heroic Fantasia Arion"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188098,
+    "Name": "Back to the Future",
+    "AlternateName": [
+      "Back to the Future Adventure"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456764,
+    "Name": "Bomber Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456768,
+    "Name": "Cannon Ball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422887,
+    "Name": "Card Freak",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422882,
+    "Name": "Carry Soft PP-1: Flight Simulator & Bacteria",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216451,
+    "Name": "Door Door",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186907,
+    "Name": "Eiyuu Densetsu Saga",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 184046,
+    "Name": "Excite Bike",
+    "AlternateName": [
+      "Excitebike"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422883,
+    "Name": "Front Line",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193096,
+    "Name": "Gomoku Narabe",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456769,
+    "Name": "Help!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456770,
+    "Name": "Hey Sheep!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456765,
+    "Name": "Hiyoko Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188099,
+    "Name": "Hover Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193097,
+    "Name": "Hurry Fox",
+    "AlternateName": [
+      "Harry Fox"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193098,
+    "Name": "Kitahei",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216449,
+    "Name": "Kyofu No Alien",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186960,
+    "Name": "Laydock",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188097,
+    "Name": "Macadam: Futari Yogari",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187861,
+    "Name": "Mappy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 160211,
+    "Name": "Mario Bros. Special & Mahjong Multi Game",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456766,
+    "Name": "MJ-05",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186967,
+    "Name": "Moon Child",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202335,
+    "Name": "Mugen no Shinzou",
+    "AlternateName": [
+      "Mugen no Shinzō"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202345,
+    "Name": "Mugen no Shinzou II",
+    "AlternateName": [
+      "Mugen no Shinzō II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188100,
+    "Name": "Murder Club",
+    "AlternateName": [
+      "J.B. Harold no Jikenbo #1: Murder Club"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186959,
+    "Name": "Märchen Veil I",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186908,
+    "Name": "Nobo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 186909,
+    "Name": "Nobunaga no Yabou",
+    "AlternateName": [
+      "Nobunaga no Yabō"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188464,
+    "Name": "Orange Iro no Biyaku Part II ",
+    "AlternateName": [
+      "Orange Iro no Biyaku"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 188102,
+    "Name": "Penguin-Kun Wars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456771,
+    "Name": "Power Fail",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193099,
+    "Name": "Professional Mahjong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216450,
+    "Name": "Puck Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187862,
+    "Name": "Relics",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 202342,
+    "Name": "Sound Gal Music Editor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216455,
+    "Name": "Space Bee",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456775,
+    "Name": "Spy Daisakusen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193094,
+    "Name": "The Black Onyx",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 193095,
+    "Name": "The Fire Crystal",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456772,
+    "Name": "The Spider",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 187860,
+    "Name": "The Tower of Druaga",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456773,
+    "Name": "Vegetable Crash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216452,
+    "Name": "Walk Wan",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177885,
+    "Name": "Xevious",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

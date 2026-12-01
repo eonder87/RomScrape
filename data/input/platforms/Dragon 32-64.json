@@ -1,0 +1,2263 @@
+[
+  {
+    "DatabaseID": 457410,
+    "Name": "3-D Maze (Apex Trading)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457411,
+    "Name": "3-D Maze (Impact Software)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 213827,
+    "Name": "3D Deathchase",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 136112,
+    "Name": "3D Lunattack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 33376,
+    "Name": "3D Seiddab Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 33377,
+    "Name": "3D Space-Wars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171188,
+    "Name": "747 Flight Simulator",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171189,
+    "Name": "A Contar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457412,
+    "Name": "Ace High MK 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 443005,
+    "Name": "Adventure 200",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 204704,
+    "Name": "Adventureland",
+    "AlternateName": [
+      "Adventure 1: Adventureland"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136597,
+    "Name": "Airball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457413,
+    "Name": "Albert and the Monsters",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171190,
+    "Name": "Alcatraz II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446388,
+    "Name": "Alien Oddessy (Part I & II)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137166,
+    "Name": "Aliens+",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446390,
+    "Name": "Amazing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171192,
+    "Name": "And All Because...",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175511,
+    "Name": "Android Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175419,
+    "Name": "Aquanaut 471",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175512,
+    "Name": "Arcadia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175514,
+    "Name": "Area Radar Controller",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216930,
+    "Name": "Astroblast",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171196,
+    "Name": "Athletyx",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171215,
+    "Name": "Avenger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171248,
+    "Name": "B.C. Bill",
+    "AlternateName": [
+      "BC Bill"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137768,
+    "Name": "Baccarat",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164911,
+    "Name": "Back Track",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171228,
+    "Name": "Backgammon (Microdeal)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447102,
+    "Name": "Backgammon (Oasis Software)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 441498,
+    "Name": "Ball Dozer",
+    "AlternateName": [
+      "Balldozer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171240,
+    "Name": "Bandito",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 33378,
+    "Name": "Barmy Burgers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171250,
+    "Name": "Beam Rider",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137095,
+    "Name": "Beanstalker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171251,
+    "Name": "Berserk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171253,
+    "Name": "Black Sanctum",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 441466,
+    "Name": "Black-Jack",
+    "AlternateName": [
+      "Black Jack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171254,
+    "Name": "Bloc Head",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171255,
+    "Name": "Bonka",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171257,
+    "Name": "Bopswizzle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171259,
+    "Name": "Boris the Bold",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177521,
+    "Name": "Boulder Crash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171262,
+    "Name": "Bubble Buster",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175413,
+    "Name": "Bug Diver",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171264,
+    "Name": "Bumpers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 139517,
+    "Name": "Buzzard Bait",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171266,
+    "Name": "Calixto Island",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171313,
+    "Name": "CAP",
+    "AlternateName": [
+      "Combat Air Patrol"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171270,
+    "Name": "Cash Man",
+    "AlternateName": [
+      "Cashman"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446475,
+    "Name": "Cassette 50",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171302,
+    "Name": "Castle Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446469,
+    "Name": "Castle Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137745,
+    "Name": "Cave Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216933,
+    "Name": "Cave Hunter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137073,
+    "Name": "Caverns of Chaos",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171303,
+    "Name": "Caverns of Doom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171304,
+    "Name": "Cells & Serpents",
+    "AlternateName": [
+      "Cells and Serpents"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171305,
+    "Name": "Chambers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171306,
+    "Name": "Champions!",
+    "AlternateName": [
+      "Champions"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171307,
+    "Name": "Chateau",
+    "AlternateName": [
+      "Chateau of Gold"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171308,
+    "Name": "Chess",
+    "AlternateName": [
+      "Cyrus Chess"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136103,
+    "Name": "Chuckie Egg",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171310,
+    "Name": "Cimeeon Moon",
+    "AlternateName": [
+      "Beyond the Cimeeon Moon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171311,
+    "Name": "Circus Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171312,
+    "Name": "City Defence",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171314,
+    "Name": "Copta Snatch",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171315,
+    "Name": "Cosmic Clones",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136131,
+    "Name": "Cosmic Cruiser",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 465264,
+    "Name": "Cosmic Crusader",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216897,
+    "Name": "Cosmic Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171316,
+    "Name": "Cosmic Zap",
+    "AlternateName": [
+      "Color Zap"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446478,
+    "Name": "Counties Quiz",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171317,
+    "Name": "Crash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136164,
+    "Name": "Crazy Painter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164892,
+    "Name": "Cruising on Broadway",
+    "AlternateName": [
+      "Crossfire",
+      "Cruising"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171319,
+    "Name": "Crusader",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 139362,
+    "Name": "Cuthbert and the Golden Chalice",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 33375,
+    "Name": "Cuthbert Goes Digging",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 158430,
+    "Name": "Cuthbert Goes Walkabout",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159380,
+    "Name": "Cuthbert in Space",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159381,
+    "Name": "Cuthbert in the Cooler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159383,
+    "Name": "Cuthbert in the Jungle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159384,
+    "Name": "Cuthbert in the Mines",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175606,
+    "Name": "Dan Diamond in Fishy Business",
+    "AlternateName": [
+      "Fishy Business"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421341,
+    "Name": "Dan Diamond is Lost in Space",
+    "AlternateName": [
+      "Lost in Space"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176414,
+    "Name": "Danger Island",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162222,
+    "Name": "Danger Ranger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176415,
+    "Name": "Dark Star",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176416,
+    "Name": "Data Fall",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446479,
+    "Name": "Deadwood",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136603,
+    "Name": "Death Cruise",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 474536,
+    "Name": "Death Mines of Sirus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446483,
+    "Name": "Death's Head Hole",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446481,
+    "Name": "Defense",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176417,
+    "Name": "Demolition Derby",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446482,
+    "Name": "Demon Knight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177522,
+    "Name": "Desperado Dan",
+    "AlternateName": [
+      "Desperado Dan and His Amazing Escape to Freedom"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171338,
+    "Name": "Detective",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164944,
+    "Name": "Devil Assault",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171339,
+    "Name": "Devil's Island",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171340,
+    "Name": "Devil's Triangle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171347,
+    "Name": "DoDo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446525,
+    "Name": "Dominoes",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171348,
+    "Name": "Don't Panic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137070,
+    "Name": "Donkey King",
+    "AlternateName": [
+      "The King"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171349,
+    "Name": "Doodle Bug",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136179,
+    "Name": "Downland",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171350,
+    "Name": "Draconian",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171252,
+    "Name": "Dragon Darts",
+    "AlternateName": [
+      "Darts"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422144,
+    "Name": "Dragon Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446490,
+    "Name": "Dragon Hawk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175953,
+    "Name": "Dragon Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216929,
+    "Name": "Dragon Mountain",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216983,
+    "Name": "Dragon Selection One",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217038,
+    "Name": "Dragon Trek (Salamander Software)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446546,
+    "Name": "Dragon Trek (Wintersoft)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176005,
+    "Name": "Dragonchess",
+    "AlternateName": [
+      "Dragon Chess"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175957,
+    "Name": "Dragonfly II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175956,
+    "Name": "Dragonfly: Flight Simulator",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175823,
+    "Name": "Dragrunner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175954,
+    "Name": "Droids",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175955,
+    "Name": "Drone Datatank",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175426,
+    "Name": "Dungeon Raid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446486,
+    "Name": "Eddie Steady Go!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446487,
+    "Name": "Eight Ball",
+    "AlternateName": [
+      "8-Ball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446488,
+    "Name": "Electron",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175958,
+    "Name": "Empire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446563,
+    "Name": "Eno / Stalag",
+    "AlternateName": [
+      "Stalag / Eno"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162281,
+    "Name": "ESCAPE",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446489,
+    "Name": "Everest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446485,
+    "Name": "Facemaker",
+    "AlternateName": [
+      "Face Maker"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446494,
+    "Name": "Fairground Fantasy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446495,
+    "Name": "Fantasy Fight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175609,
+    "Name": "Fearless Freddy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175608,
+    "Name": "Final Countdown",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175607,
+    "Name": "Fire Force",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175578,
+    "Name": "Flag",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175577,
+    "Name": "Flight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446532,
+    "Name": "Flight Simulator",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175576,
+    "Name": "Flipper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175575,
+    "Name": "Football Manager",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421333,
+    "Name": "Franklin in Wonderland",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175585,
+    "Name": "Franklin's Tomb",
+    "AlternateName": [
+      "Franklin's Tomb"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175574,
+    "Name": "Froglet",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 169216,
+    "Name": "Fruity",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137830,
+    "Name": "Fury",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175802,
+    "Name": "G'is a Job",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446496,
+    "Name": "Galactic Ambush",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175973,
+    "Name": "Galacticans",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137920,
+    "Name": "Galagon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421897,
+    "Name": "Galax Attax",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217040,
+    "Name": "Games Pack I",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 197315,
+    "Name": "Ghost Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446497,
+    "Name": "Ghost Town",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421901,
+    "Name": "Glaxxons",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419773,
+    "Name": "Golf (Microdeal)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175737,
+    "Name": "Golf (Salamander Software)",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175429,
+    "Name": "Grabber",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446633,
+    "Name": "Grand Prix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164952,
+    "Name": "Gridrunner",
+    "AlternateName": [
+      "Grid Runner"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136181,
+    "Name": "Halcon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446498,
+    "Name": "Handicap Golf",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446499,
+    "Name": "Hareraiser (Finale)",
+    "AlternateName": [
+      "Hareraiser: Finale"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446500,
+    "Name": "Hareraiser (Prelude)",
+    "AlternateName": [
+      "Hareraiser: Prelude"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446491,
+    "Name": "Home Base",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446492,
+    "Name": "Horace Goes Skiing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446493,
+    "Name": "Hotel on Mayfair",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136133,
+    "Name": "Hunchback",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159387,
+    "Name": "Hungry Horace",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446504,
+    "Name": "I Ching",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136322,
+    "Name": "Ice Castles",
+    "AlternateName": [
+      "Crystle Castles"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 172699,
+    "Name": "Ice Master",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136323,
+    "Name": "Intergalactic Force",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446503,
+    "Name": "Invader Cube",
+    "AlternateName": [
+      "3D OXO"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446506,
+    "Name": "Invaders Revenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422107,
+    "Name": "Islands Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175433,
+    "Name": "Jerusalem: Adventure 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175740,
+    "Name": "Jet Boot Colin",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 33379,
+    "Name": "Jet Set Willy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175741,
+    "Name": "Jigsaw",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175742,
+    "Name": "Johnny Reb",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175743,
+    "Name": "Jumpjet",
+    "AlternateName": [
+      "Jump Jet"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175744,
+    "Name": "Jungle Search",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136266,
+    "Name": "Junior's Revenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176006,
+    "Name": "Juxtaposition: Barons of Ceti V",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176007,
+    "Name": "Karma Carzy",
+    "AlternateName": [
+      "Kamacarzy"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176008,
+    "Name": "Katerpillar 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 158303,
+    "Name": "Katerpillar Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175824,
+    "Name": "Keys of the Wizard",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176009,
+    "Name": "King Tut",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176010,
+    "Name": "Knights & Demons",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 158302,
+    "Name": "Kriegspiel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177523,
+    "Name": "Laser Run",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 422475,
+    "Name": "Laser Zone",
+    "AlternateName": [
+      "LaserZone",
+      "Lazer Zone"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165226,
+    "Name": "Leggit!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446507,
+    "Name": "Lionheart",
+    "AlternateName": [
+      "Lion Heart"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446515,
+    "Name": "Lunar Rover Patrol",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446511,
+    "Name": "Mac Dougal's Last Stand",
+    "AlternateName": [
+      "MacDougal's Last Stand"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164981,
+    "Name": "Madness and the Minotaur",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446512,
+    "Name": "Mandragore",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136126,
+    "Name": "Manic Miner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446514,
+    "Name": "Mansion Adventure 1",
+    "AlternateName": [
+      "Mansion: Adventure 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175825,
+    "Name": "Mansion of Doom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216894,
+    "Name": "Meteoroids",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446516,
+    "Name": "Micropoly",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136599,
+    "Name": "Mined-Out",
+    "AlternateName": [
+      "Mined Out"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 161899,
+    "Name": "Missile Defender",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446509,
+    "Name": "Mission 1: Project Volcano",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446510,
+    "Name": "Mission Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217067,
+    "Name": "Monster Mine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216289,
+    "Name": "Monsters",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137918,
+    "Name": "Monsters & Magic",
+    "AlternateName": [
+      "Monstruds y Magia"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136425,
+    "Name": "Moon Cresta",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446513,
+    "Name": "Moon Hopper",
+    "AlternateName": [
+      "Moonhopper"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419770,
+    "Name": "Morocco Grand Prix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446518,
+    "Name": "Movie Producer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175425,
+    "Name": "Mr Dig",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175423,
+    "Name": "Mud Pies",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446549,
+    "Name": "Nerble Force",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446566,
+    "Name": "Nightflight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175776,
+    "Name": "North Sea Oil",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175779,
+    "Name": "Number Chaser",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175777,
+    "Name": "Number Gulper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175778,
+    "Name": "Number Puzzler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176004,
+    "Name": "Olympia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446527,
+    "Name": "Operation Safras",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446652,
+    "Name": "Ossie",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446535,
+    "Name": "Othello",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175783,
+    "Name": "Pacdroids",
+    "AlternateName": [
+      "Pac Droids"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175513,
+    "Name": "Pedro",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175428,
+    "Name": "Pengon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137114,
+    "Name": "Perilous Pit.",
+    "AlternateName": [
+      "Perilous Pit"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446554,
+    "Name": "Pettigrews Diary",
+    "AlternateName": [
+      "Pettigrew's Diary"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162523,
+    "Name": "Phantom Slayer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446528,
+    "Name": "Photo Finish",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446517,
+    "Name": "Picture Puzzles",
+    "AlternateName": [
+      "Picture Puzzle",
+      "Picture Puzzler"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175573,
+    "Name": "Pimania",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155885,
+    "Name": "Pinball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446519,
+    "Name": "Pirate Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175432,
+    "Name": "Planet Invasion",
+    "AlternateName": [
+      "Color Planet Invasion"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446530,
+    "Name": "Poseidon Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175781,
+    "Name": "Pub Crawl",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175780,
+    "Name": "Pyradventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 456100,
+    "Name": "Pyramid of Doom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216931,
+    "Name": "Quest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 214850,
+    "Name": "Questprobe featuring The Hulk",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137097,
+    "Name": "Racer Ball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446559,
+    "Name": "Red Meanies",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446560,
+    "Name": "Return of the Ring",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446561,
+    "Name": "Robin Hood",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 141748,
+    "Name": "Rolaball",
+    "AlternateName": [
+      "Rola-Ball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476181,
+    "Name": "Roman Empire",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457418,
+    "Name": "Romik Cube",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175448,
+    "Name": "Rommel 3D",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446567,
+    "Name": "Rommel's Revenge",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446542,
+    "Name": "Ruby Robba",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446522,
+    "Name": "Savage Island: Part One",
+    "AlternateName": [
+      "Savage Island: Part I"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446655,
+    "Name": "Savage Island: Part Two",
+    "AlternateName": [
+      "Savage Island: Part II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446569,
+    "Name": "Scanner 13",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175431,
+    "Name": "Scarfman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457835,
+    "Name": "School Maze",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136427,
+    "Name": "Screaming Abdabs",
+    "AlternateName": [
+      "The Screaming Abdabs"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446571,
+    "Name": "Sea Quest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177518,
+    "Name": "Sewer Rat / Raiders",
+    "AlternateName": [
+      "Raiders"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446538,
+    "Name": "Shaolin Master",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446524,
+    "Name": "Shape-Up",
+    "AlternateName": [
+      "Shape Up"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 211063,
+    "Name": "Shark Treasure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175940,
+    "Name": "Shenanigans",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175421,
+    "Name": "Shock Trooper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137255,
+    "Name": "Skramble",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175786,
+    "Name": "Slide",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175787,
+    "Name": "Snow Queen",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446562,
+    "Name": "Space Fighter",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446548,
+    "Name": "Space Mission",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175415,
+    "Name": "Space Monopoly",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446575,
+    "Name": "Space Raiders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175803,
+    "Name": "Space Shuttle",
+    "AlternateName": [
+      "Lift Off with Space Shuttle"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 217043,
+    "Name": "Space War",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175422,
+    "Name": "Space Wrek",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136325,
+    "Name": "Speed Racer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175516,
+    "Name": "St George and the Dragons",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175766,
+    "Name": "Star Jammer",
+    "AlternateName": [
+      "Starjammer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175788,
+    "Name": "Star Spores",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446520,
+    "Name": "Star Trek",
+    "AlternateName": [
+      "Startrek"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446537,
+    "Name": "Starfighter",
+    "AlternateName": [
+      "Star Fighter"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216932,
+    "Name": "Starship Chameleon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175417,
+    "Name": "Stone Raider II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175430,
+    "Name": "Storm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 198025,
+    "Name": "Storm Arrows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 162215,
+    "Name": "Strategic Command",
+    "AlternateName": [
+      "Alto Mando: Objetivo Invasión"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175765,
+    "Name": "Sultan's Maze",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175804,
+    "Name": "Sunken City",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 196511,
+    "Name": "Super Lander",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446521,
+    "Name": "Super Skill Hangman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175782,
+    "Name": "Super Spy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446550,
+    "Name": "Superkid",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175715,
+    "Name": "Surprise",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175424,
+    "Name": "Syzygy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446547,
+    "Name": "S·A·S",
+    "AlternateName": [
+      "SAS"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175416,
+    "Name": "Talking Android Attack",
+    "AlternateName": [
+      "Android Attack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175418,
+    "Name": "Tangle Wood",
+    "AlternateName": [
+      "Tanglewood"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175701,
+    "Name": "Tank Commander",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175801,
+    "Name": "Tea Time",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175702,
+    "Name": "Tee Off",
+    "AlternateName": [
+      "Teee Offf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171187,
+    "Name": "The 6809 Express",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137096,
+    "Name": "The Bells",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 441474,
+    "Name": "The Bomb",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175703,
+    "Name": "The Chocolate Factory",
+    "AlternateName": [
+      "Fabrica de Chicles"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175704,
+    "Name": "The Cricklewood Incident",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136512,
+    "Name": "The Dark Pit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446484,
+    "Name": "The Dream Machine",
+    "AlternateName": [
+      "Dream Machine"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175700,
+    "Name": "The Ket Trilogy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175712,
+    "Name": "The Mystery of the Java Star",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 137915,
+    "Name": "The Official Frogger",
+    "AlternateName": [
+      "Frogger"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 159386,
+    "Name": "The Ring of Darkness",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175714,
+    "Name": "The Sword and the Sorcerer.",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446605,
+    "Name": "The Temple of Zoren",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175699,
+    "Name": "The Tiger Grand Prix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175711,
+    "Name": "The White Barrows",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175710,
+    "Name": "Tim Love's Cricket",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175427,
+    "Name": "Time Bandit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175698,
+    "Name": "Toppler",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 196716,
+    "Name": "Total Eclipse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175697,
+    "Name": "Touchstone",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175785,
+    "Name": "Trace Race",
+    "AlternateName": [
+      "Trace Racers"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175572,
+    "Name": "Transylvanian Tower",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175420,
+    "Name": "Trekboer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446577,
+    "Name": "Trivial Crosswords",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177524,
+    "Name": "Trun",
+    "AlternateName": [
+      "f Trun: 4 Games in One"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175696,
+    "Name": "Tube Way Army",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 128347,
+    "Name": "Ugh!",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175695,
+    "Name": "Ultimate Adventure 4",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175694,
+    "Name": "Ultrapede",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446526,
+    "Name": "Underbeings of Croth",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 155384,
+    "Name": "Up Periscope",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175693,
+    "Name": "UXB",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175414,
+    "Name": "Vegas Jackpot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175690,
+    "Name": "Viking",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165124,
+    "Name": "Volcanic Dungeon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175689,
+    "Name": "Vulcan Noughts and Crosses",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175688,
+    "Name": "Vultures",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175687,
+    "Name": "Warlord",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175709,
+    "Name": "Waxworks",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175708,
+    "Name": "Whirlybird Run",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175784,
+    "Name": "White Crystal",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175707,
+    "Name": "Williamsburg: Adventure 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175705,
+    "Name": "Wings of War",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175631,
+    "Name": "Wizard War",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175630,
+    "Name": "Wizards Quest",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175629,
+    "Name": "Words Words Words",
+    "AlternateName": [
+      "Words, Words, Words"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136163,
+    "Name": "Worlds of Flight",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175639,
+    "Name": "Zak'sSon",
+    "AlternateName": [
+      "Zak's Son"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 164614,
+    "Name": "Zorakk the Conqueror",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175628,
+    "Name": "Zotoka",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

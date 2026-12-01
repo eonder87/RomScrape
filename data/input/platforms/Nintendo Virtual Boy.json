@@ -1,0 +1,488 @@
+[
+  {
+    "DatabaseID": 422806,
+    "Name": "3-D BattleSnake",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 422807,
+    "Name": "3D Crosswords",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 14736,
+    "Name": "3D Tetris",
+    "AlternateName": [
+      "3-D Tetris"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445022,
+    "Name": "Advanced Pasta Cooking Simulator",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 445029,
+    "Name": "Bad Apple",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 445030,
+    "Name": "Ballface",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 147897,
+    "Name": "Blox",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 197376,
+    "Name": "Blox 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 20556,
+    "Name": "Bound High",
+    "AlternateName": [
+      "Bound High!"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 445031,
+    "Name": "Capitan Sevilla 2",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 445040,
+    "Name": "Capitan Sevilla 3D",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 445008,
+    "Name": "Castle of Doom",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471533,
+    "Name": "Castle of Doom Redux",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 471529,
+    "Name": "Chris's Casino",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 197387,
+    "Name": "Deathchase",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 457618,
+    "Name": "Dragon Hopper",
+    "AlternateName": [
+      "D-HOPPER",
+      "Jump Dragon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445034,
+    "Name": "Elevated Speed",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 148663,
+    "Name": "Etch-A-Sketch",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 26772,
+    "Name": "Faceball",
+    "AlternateName": [
+      "Niko-chan Battle"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 218100,
+    "Name": "Faceball Remastered",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 148442,
+    "Name": "Fishbone",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 445023,
+    "Name": "Flappy Cheep Cheep",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 445015,
+    "Name": "Formula V",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 14738,
+    "Name": "Galactic Pinball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445024,
+    "Name": "Game Hero",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 14739,
+    "Name": "Golf",
+    "AlternateName": [
+      "T&E Virtual Golf"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445025,
+    "Name": "GoSub",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 445042,
+    "Name": "HAMBURGERS EN ROUTE TO SWITZERLAND",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 167849,
+    "Name": "Hyper Fighting",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 19238,
+    "Name": "Innsmouse no Yakata",
+    "AlternateName": [
+      "Innsmōsu no Yakata",
+      "Innsmouse no Yakata",
+      "Innsmouth no Yakata",
+      "The Mansion of Innsmouth"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445016,
+    "Name": "INSECTICIDE",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 14740,
+    "Name": "Jack Bros.",
+    "AlternateName": [
+      "Hee-ho in the maze of Jack Brothers!",
+      "Jack Bros. no Meiro de Hiihoo!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14743,
+    "Name": "Mario Clash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445017,
+    "Name": "Mario Combat",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 163249,
+    "Name": "Mario Kart: Virtual Cup",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 446008,
+    "Name": "Mario Land VB",
+    "AlternateName": [
+      "Mario VB"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 14744,
+    "Name": "Mario's Tennis",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14745,
+    "Name": "Nester's Funky Bowling",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445018,
+    "Name": "Null Pointer Mockup",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 471505,
+    "Name": "Pac-Man",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 14737,
+    "Name": "Panic Bomber",
+    "AlternateName": [
+      "Tobidase! Panibon"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445009,
+    "Name": "Pineapple 64",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 14748,
+    "Name": "Red Alarm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445006,
+    "Name": "Red Square",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 19239,
+    "Name": "SD Gundam Dimension War",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445007,
+    "Name": "Snatcher",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 446000,
+    "Name": "Snowball Wars",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 445019,
+    "Name": "Soviet Union 2010",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 445020,
+    "Name": "Soviet Union 2011",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 19240,
+    "Name": "Space Invaders: Virtual Collection",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 132646,
+    "Name": "Space Pinball",
+    "AlternateName": [
+      "Cosmic Pinball",
+      "Galactic Pinball (Proto)",
+      "Pinball VB",
+      "Virtual Pinball"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 19179,
+    "Name": "Space Squash",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423557,
+    "Name": "SPONG",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 446001,
+    "Name": "StarFox",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 14749,
+    "Name": "Teleroboxer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 459778,
+    "Name": "Test Chamber",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 148669,
+    "Name": "Tic Tac Toe",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 148714,
+    "Name": "Tron",
+    "AlternateName": [
+      "Tron VB"
+    ],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 19241,
+    "Name": "V-Tetris",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 445026,
+    "Name": "VB Racing",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 14750,
+    "Name": "Vertical Force",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19242,
+    "Name": "Virtual Bowling",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14734,
+    "Name": "Virtual Boy Wario Land",
+    "AlternateName": [
+      "Virtual Boy Wario Land: Awazon no Hiho"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 471532,
+    "Name": "Virtual E.T.",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 19243,
+    "Name": "Virtual Fishing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 19244,
+    "Name": "Virtual Lab",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 14751,
+    "Name": "Virtual League Baseball",
+    "AlternateName": [
+      "Virtual Pro Yakyuu '95"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 464554,
+    "Name": "Virtual League Baseball 2",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 476810,
+    "Name": "Virtual Picross",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 148718,
+    "Name": "Virtual Pong",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 445028,
+    "Name": "Virtual WarZone",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 445027,
+    "Name": "VUE Snake",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 445021,
+    "Name": "VUEngine Platformer",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 14752,
+    "Name": "Waterworld",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 468096,
+    "Name": "ZERO RACERS",
+    "AlternateName": [
+      "G-Zero"
+    ],
+    "ReleaseType": "Released"
+  }
+]

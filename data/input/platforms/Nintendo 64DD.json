@@ -1,0 +1,116 @@
+[
+  {
+    "DatabaseID": 126649,
+    "Name": "Dezaemon DD",
+    "AlternateName": [
+      "デザエモンDD"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 107949,
+    "Name": "F-Zero X Expansion Kit",
+    "AlternateName": [
+      "F-Zero X: Expansion Kit",
+      "エフゼロ エックス エクスパンション キット"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 107950,
+    "Name": "Japan Pro Golf Tour 64",
+    "AlternateName": [
+      "Nihon Pro Golf Tour 64",
+      "日本プロゴルフツアー64"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107946,
+    "Name": "Kyojin no Doshin",
+    "AlternateName": [
+      "Doshin the Giant",
+      "Kyojin no Doshin",
+      "Kyojin no Doshin 1",
+      "巨人のドシン1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107951,
+    "Name": "Kyojin no Doshin: Kaihou Sensen Chibikko Chikko Daishuugou",
+    "AlternateName": [
+      "Doshin the Giant: Tinkling Toddler Liberation Front! Assemble!",
+      "Kyojin no Doshin: Kaihou Sensen Chibikko Chikko Daishuugou",
+      "巨人のドシン解放戦線 チビッコチッコ大集合"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107953,
+    "Name": "Mario Artist: Communication Kit",
+    "AlternateName": [
+      "マリオアーティスト コミュニケーションキット"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 107945,
+    "Name": "Mario Artist: Paint Studio",
+    "AlternateName": [
+      "マリオアーティスト ペイントスタジオ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107954,
+    "Name": "Mario Artist: Polygon Studio",
+    "AlternateName": [
+      "マリオアーティスト ポリゴンスタジオ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107947,
+    "Name": "Mario Artist: Talent Studio",
+    "AlternateName": [
+      "マリオアーティスト タレントスタジオ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 213932,
+    "Name": "Randnet Disk",
+    "AlternateName": [
+      "Randonetto Disuku",
+      "ランドネットディスク"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 107948,
+    "Name": "SimCity 64",
+    "AlternateName": [
+      "Sim City 64",
+      "シムシティー64"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126650,
+    "Name": "Super Mario 64",
+    "AlternateName": [
+      "Super Mario 64 Disk Version",
+      "スーパーマリオ64 ディスク版"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 202536,
+    "Name": "Zelda 64: Dawn & Dusk",
+    "AlternateName": [
+      "The Legend of Zelda: Dawn and Dusk"
+    ],
+    "ReleaseType": "ROM Hack"
+  }
+]

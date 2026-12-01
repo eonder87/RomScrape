@@ -1,0 +1,66 @@
+[
+  {
+    "DatabaseID": 146065,
+    "Name": "11-Puzzle",
+    "AlternateName": [
+      "Pazurugēmu",
+      "Puzzle Game",
+      "パズルゲーム"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125635,
+    "Name": "Astro Bomber",
+    "AlternateName": [
+      "Asutorobonbā",
+      "アストロボンバー"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125636,
+    "Name": "Block Maze",
+    "AlternateName": [
+      "Burokkumeizu",
+      "ブロックメイズ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125691,
+    "Name": "Mahjongg",
+    "AlternateName": [
+      "Mājan",
+      "Pocket Computer Mahjong",
+      "Pokekonmājan",
+      "ポケコンマージャン,",
+      "マージャン"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125666,
+    "Name": "Reversi",
+    "AlternateName": [
+      "Pocket Computer Reversi",
+      "Pokekonribāshi",
+      "Ribāshi",
+      "ポケコンリバーシ",
+      "リバーシ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143970,
+    "Name": "Soko-Ban",
+    "AlternateName": [
+      "Sokoban",
+      "Sōko-ban",
+      "Soukoban",
+      "Warehouse Keeper",
+      "倉庫番"
+    ],
+    "ReleaseType": "Released"
+  }
+]

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RomScrape</title>
+<link rel="stylesheet" href="pages/settings/theme.css">
+<link rel="stylesheet" href="interface.css">
+<link rel="stylesheet" href="games.css">
+<link rel="stylesheet" href="gameroms.css">
+<link rel="stylesheet" href="stat.css">
+<link rel="stylesheet" href="romstat.css">
+<link rel="stylesheet" href="lock.css">
+<link rel="stylesheet" href="romlist.css">
+<link rel="stylesheet" href="romlines.css">
+<link rel="stylesheet" href="dragdrop.css">
+<script src="pages/settings/theme.js"></script>
+<script src="pages/settings/zoom.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <rect x="5" y="3" width="22" height="26" rx="3"/><path d="M10 9h12M10 14h12M11 29v-6h10v6"/>
+    </svg>
+    <span>RomScrape</span>
+  </div>
+  <div class="tools">
+    <select id="platform" aria-label="Platform">
+      <option value="" data-text="selectPlatform">Platform seç</option>
+    </select>
+    <select id="rom" aria-label="ROM">
+      <option value="" data-text="selectRom">ROM seç</option>
+    </select>
+    <button id="settings" type="button" data-label="settings" aria-label="Ayarlar" title="Ayarlar">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="3"/>
+        <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h.1a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v.1a1.7 1.7 0 0 0 1.5 1h.1a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>
+      </svg>
+    </button>
+  </div>
+</header>
+<main>
+  <section>
+  <input id="filter" type="search" data-label="filter" data-placeholder="filter" aria-label="Oyun ara" placeholder="Oyun ara">
+  <div id="games">
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th data-text="gameName">Oyun Adı</th>
+          <th data-text="status">Durumu</th>
+          <th data-text="roms">Romlar</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  </section>
+  <aside>
+    <input id="romfilter" type="search" data-label="romFilter" data-placeholder="romFilter" aria-label="ROM ara" placeholder="ROM ara">
+    <div id="romlist"></div>
+  </aside>
+</main>
+<script src="pages/settings/texts.js"></script>
+<script src="pages/settings/language.js"></script>
+<script src="filter.js"></script>
+<script src="dragdrop.js"></script>
+<script src="cpp.js"></script>
+<script src="romlines.js"></script>
+<script src="gameroms.js"></script>
+<script src="matches.js"></script>
+<script src="output.js"></script>
+<script src="stat.js"></script>
+<script src="romstat.js"></script>
+<script src="lock.js"></script>
+<script src="games.js"></script>
+<script src="romlist.js"></script>
+<script src="interface.js"></script>
+</body>
+</html>

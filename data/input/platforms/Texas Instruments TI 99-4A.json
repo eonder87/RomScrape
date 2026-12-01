@@ -1,0 +1,760 @@
+[
+  {
+    "DatabaseID": 204368,
+    "Name": "007: Aqua Base",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218499,
+    "Name": "4A Flyer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 206339,
+    "Name": "99'Vaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 206341,
+    "Name": "A-Maze-Ing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446625,
+    "Name": "Addition and Subtraction 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446627,
+    "Name": "Addition and Subtraction 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446712,
+    "Name": "Addition and Subtraction 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181982,
+    "Name": "Adventure Series",
+    "AlternateName": [
+      "Scott Adams' Adventure Series"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 203280,
+    "Name": "Adventureland",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 205075,
+    "Name": "Alien Addition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419546,
+    "Name": "Alligator Mix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181983,
+    "Name": "Alpiner",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 206355,
+    "Name": "Ambulance",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420772,
+    "Name": "Ant Colony",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 206368,
+    "Name": "Anteater",
+    "AlternateName": [
+      "Ant-Eater"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 172425,
+    "Name": "Astro Cube",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 206351,
+    "Name": "Astromania",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182066,
+    "Name": "Barrage",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419549,
+    "Name": "Beginning Grammar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219271,
+    "Name": "Bigfoot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181984,
+    "Name": "Blackjack & Poker",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181985,
+    "Name": "Blasto",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181986,
+    "Name": "Buck Rogers: Planet of Zoom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419552,
+    "Name": "Burger Builder",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181953,
+    "Name": "BurgerTime",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181987,
+    "Name": "Car Wars",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182055,
+    "Name": "Centipede",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419554,
+    "Name": "Championship Baseball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420765,
+    "Name": "Chicken Coop",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 148670,
+    "Name": "Chisholm Trail",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419561,
+    "Name": "Computer Math Games II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181991,
+    "Name": "Congo Bongo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419571,
+    "Name": "Connect Four",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181992,
+    "Name": "Defender",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181993,
+    "Name": "Demolition Division",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 457359,
+    "Name": "Diablo",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181994,
+    "Name": "Dig Dug",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446619,
+    "Name": "Division 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181995,
+    "Name": "Donkey Kong",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419560,
+    "Name": "Dragon Mix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419578,
+    "Name": "Driving Demon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 463631,
+    "Name": "E.T. the Extra-Terrestrial",
+    "AlternateName": [
+      "E.T."
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 446629,
+    "Name": "Early Learning Fun",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446631,
+    "Name": "Early Reading",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458056,
+    "Name": "Espial",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446939,
+    "Name": "Facemaker",
+    "AlternateName": [
+      "Face Maker"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419590,
+    "Name": "Fathom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 475427,
+    "Name": "Fly Snuffer",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 419595,
+    "Name": "Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181996,
+    "Name": "Frogger",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182100,
+    "Name": "Galaxy",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181997,
+    "Name": "Hangman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452079,
+    "Name": "Hen Pecked",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219264,
+    "Name": "Henhouse",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419586,
+    "Name": "Honey Hunt",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419420,
+    "Name": "Hopper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143816,
+    "Name": "Hunt the Wumpus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419591,
+    "Name": "Hustle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419580,
+    "Name": "I'm Hiding",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419581,
+    "Name": "Indoor Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446732,
+    "Name": "Integers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419582,
+    "Name": "Jawbreaker II",
+    "AlternateName": [
+      "Jawbreaker 2",
+      "Jaw Breaker II"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181998,
+    "Name": "Jungle Hunt",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 204469,
+    "Name": "Laser Shield",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 181999,
+    "Name": "M*A*S*H",
+    "AlternateName": [
+      "M.A.S.H."
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419583,
+    "Name": "Meteor Belt",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182000,
+    "Name": "Microsurgeon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 448488,
+    "Name": "Miner 2049er",
+    "AlternateName": [
+      "Miner 2049er Starring Bounty Bob"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143819,
+    "Name": "Moon Mine",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182001,
+    "Name": "Moon Patrol",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 171825,
+    "Name": "Moonsweeper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182008,
+    "Name": "Ms. Pac-Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 98526,
+    "Name": "Munchman",
+    "AlternateName": [
+      "Munch Man"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458085,
+    "Name": "Munchmobile",
+    "AlternateName": [
+      "Munch Mobile"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446620,
+    "Name": "Number Bowling",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182009,
+    "Name": "Number Magic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458101,
+    "Name": "Othello",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 219295,
+    "Name": "Pac-Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 98437,
+    "Name": "Parsec",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419584,
+    "Name": "Picnic Paranoia",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419610,
+    "Name": "Pole Position",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182010,
+    "Name": "Popeye",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452078,
+    "Name": "Princess and Frog",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419607,
+    "Name": "Protector II",
+    "AlternateName": [
+      "Protector",
+      "Protector 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182011,
+    "Name": "Pyramid of Doom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419604,
+    "Name": "Q*Bert",
+    "AlternateName": [
+      "Qbert",
+      "Q Bert",
+      "Q-Bert"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 420778,
+    "Name": "Rabbit Trail",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 90915,
+    "Name": "Return to Pirate's Isle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452085,
+    "Name": "Robotron: 2084",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452068,
+    "Name": "Rotor Raiders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458087,
+    "Name": "Schnoz-Ola",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458070,
+    "Name": "Sewermania",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182012,
+    "Name": "Shamus",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419606,
+    "Name": "Slymoids",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 218062,
+    "Name": "Sneggit",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 165676,
+    "Name": "Sorcerer of Claymorgue Castle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452707,
+    "Name": "Soundtrack Trolley",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143821,
+    "Name": "Space Bandits",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458082,
+    "Name": "St. Nick",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182013,
+    "Name": "Star Trek: Strategic Operations Simulator",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143822,
+    "Name": "Super Demon Attack",
+    "AlternateName": [
+      "Demon Attack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452089,
+    "Name": "Super Storm",
+    "AlternateName": [
+      "Slime"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419612,
+    "Name": "Superfly",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419619,
+    "Name": "Terry Turtle's Adventure",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 143807,
+    "Name": "The Attack",
+    "AlternateName": [
+      "Alien Attack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 206344,
+    "Name": "The Count",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446857,
+    "Name": "The Witness",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419424,
+    "Name": "TI Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182014,
+    "Name": "Tombstone City: 21st Century",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452067,
+    "Name": "Topper",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446640,
+    "Name": "Touch Typing Tutor",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458084,
+    "Name": "Treasure Island",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182015,
+    "Name": "Tunnels of Doom",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 452092,
+    "Name": "Typo II",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419605,
+    "Name": "Video Chess",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419603,
+    "Name": "Video Games 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458086,
+    "Name": "Video Vegas",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 447013,
+    "Name": "Word Invasion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 446787,
+    "Name": "Word Radar",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419608,
+    "Name": "Yahtzee",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 419609,
+    "Name": "Zero Zap",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

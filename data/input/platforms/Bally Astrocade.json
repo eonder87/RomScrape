@@ -1,0 +1,341 @@
+[
+  {
+    "DatabaseID": 126484,
+    "Name": "280 Zzzap / Dodgem",
+    "AlternateName": [
+      "280 Zzzap+Dodgem"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126485,
+    "Name": "Amazing Maze / Tic-Tac-Toe",
+    "AlternateName": [
+      "Amazing Maze & Tic Tac Toe"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 105588,
+    "Name": "Artillery Duel",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126324,
+    "Name": "Astro Battle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 210319,
+    "Name": "Bally BASIC",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126486,
+    "Name": "Bally Pin",
+    "AlternateName": [
+      "Astrocade Pinball",
+      "Bally Pinball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126487,
+    "Name": "Biorhythm",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126488,
+    "Name": "Blackjack / Poker / Acey-Deucey",
+    "AlternateName": [
+      "Blackjack & Poker & Acey-Deucey"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126489,
+    "Name": "Blast Droids",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126896,
+    "Name": "Bowling",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 126490,
+    "Name": "Brickyard / Clowns",
+    "AlternateName": [
+      "Brickyard & Clowns"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126897,
+    "Name": "Candy Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126898,
+    "Name": "Checkers / Backgammon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 423717,
+    "Name": "Chicken",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126899,
+    "Name": "Claim Jumpers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126900,
+    "Name": "Coloring Book",
+    "AlternateName": [
+      "Creative Crayon"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 126491,
+    "Name": "Conan the Barbarian",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 104370,
+    "Name": "Cosmic Raiders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 175124,
+    "Name": "Crazy Climber",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 126492,
+    "Name": "Dog Patch",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126494,
+    "Name": "Football",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 106867,
+    "Name": "Galactic Invasion",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126501,
+    "Name": "Galaxian",
+    "AlternateName": [
+      "Galactic Invasion"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126495,
+    "Name": "Grand Prix / Demolition Derby",
+    "AlternateName": [
+      "Grand Prix & Demolition Derby"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126901,
+    "Name": "Gunfight / Checkmate / Calculator / Scribbling",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126503,
+    "Name": "ICBM Attack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126528,
+    "Name": "Letter Match / Spell'n Score / Crosswords",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126504,
+    "Name": "Life",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 457795,
+    "Name": "Machine Language Manager",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126529,
+    "Name": "Mazeman",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 126530,
+    "Name": "Ms. Candyman",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126496,
+    "Name": "Muncher",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126507,
+    "Name": "Music Maker",
+    "AlternateName": [
+      "The Music Maker"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 126498,
+    "Name": "Pirate's Chase",
+    "AlternateName": [
+      "Pirates Chase"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126497,
+    "Name": "Red Baron / Panzer Attack",
+    "AlternateName": [
+      "Red Baron and Panzer Attack",
+      "Red Baron & Panzer Attack"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126903,
+    "Name": "Road Toad",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126499,
+    "Name": "Sea Devil",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126500,
+    "Name": "Seawolf / Missile",
+    "AlternateName": [
+      "Sea Wolf / Bombardier",
+      "Seawolf & Missile"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126904,
+    "Name": "Sloshed",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  },
+  {
+    "DatabaseID": 126505,
+    "Name": "Sneaky Snake",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126856,
+    "Name": "Soccer",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 105517,
+    "Name": "Solar Conqueror",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 104596,
+    "Name": "Space Fortress",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 163651,
+    "Name": "Space Invaders",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126493,
+    "Name": "Speed Math / Bingo Math",
+    "AlternateName": [
+      "Elementary Math & Bingo Math",
+      "Elementary Math / Bingo Math",
+      "Speed Math + Bingo Math"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 105518,
+    "Name": "Star Battle",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126905,
+    "Name": "Super Slope",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 103866,
+    "Name": "The Incredible Wizard",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126502,
+    "Name": "Tornado Baseball / Tennis / Hockey / Handball",
+    "AlternateName": [
+      "Tornado Baseball & Tennis & Hockey & Handball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 104376,
+    "Name": "Treasure Cove",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126320,
+    "Name": "WAR",
+    "AlternateName": [],
+    "ReleaseType": "Homebrew"
+  }
+]

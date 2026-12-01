@@ -1,0 +1,1525 @@
+[
+  {
+    "DatabaseID": 485574,
+    "Name": "3ji no Wide Shou",
+    "AlternateName": [
+      "3 O'Clock Wide Award",
+      "３時のＷＩＤＥ賞",
+      "Sanji no Wide Shou"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 126727,
+    "Name": "Actraiser",
+    "AlternateName": [
+      "Actraiser (BS)"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455610,
+    "Name": "Air Management II: Koukuu Ou wo Mezase",
+    "AlternateName": [
+      "Air Management II: Kōkū Ō wo Mezase"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126696,
+    "Name": "Albert Odyssey",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126697,
+    "Name": "Arkanoid: Doh It Again",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190689,
+    "Name": "Bakushow Mondai no Totsugeki! Star Pirates: Dai-1-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190690,
+    "Name": "Bakushow Mondai no Totsugeki! Star Pirates: Dai-2-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190691,
+    "Name": "Bakushow Mondai no Totsugeki! Star Pirates: Dai-3-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190692,
+    "Name": "Bakushow Mondai no Totsugeki! Star Pirates: Dai-4-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190645,
+    "Name": "Bokujou Monogatari",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126744,
+    "Name": "Bokujou Monogatari: Dai-1-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126707,
+    "Name": "Bokujou Monogatari: Dai-2-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190644,
+    "Name": "Bokujou Monogatari: Dai-3-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126728,
+    "Name": "Bokujou Monogatari: Dai-4-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 26379,
+    "Name": "BS Chrono Trigger Jet Bike Special",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 26380,
+    "Name": "BS Chrono Trigger Music Library",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191373,
+    "Name": "BS Dragon Quest I",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 191368,
+    "Name": "BS Dragon Quest I: Dai-1-Wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191369,
+    "Name": "BS Dragon Quest I: Dai-2-Wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191370,
+    "Name": "BS Dragon Quest I: Dai-3-Wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191371,
+    "Name": "BS Dragon Quest I: Dai-4-Wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190683,
+    "Name": "BS F-Zero 2 Practice",
+    "AlternateName": [
+      "BS F-Zero Grand Prix 2: Practice"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458505,
+    "Name": "BS F-Zero Deluxe",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 23449,
+    "Name": "BS F-Zero Grand Prix 2: Dai-1-Shuu",
+    "AlternateName": [
+      "F-Zero Grand Prix 2: 1st Week"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190682,
+    "Name": "BS F-Zero Grand Prix 2: Dai-2-Shuu",
+    "AlternateName": [
+      "F-Zero Grand Prix 2: 2nd Week"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127261,
+    "Name": "BS F-Zero Grand Prix: Dai-1-shuu: Knight League",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190615,
+    "Name": "BS F-Zero Grand Prix: Dai-2-shuu: Queen League",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190616,
+    "Name": "BS F-Zero Grand Prix: Dai-3-shuu: King League",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190617,
+    "Name": "BS F-Zero Grand Prix: Dai-4-shuu: Ace League",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126745,
+    "Name": "BS Fire Emblem: Akaneia Senki Hen: Dai-1-wa: Palace Kanraku",
+    "AlternateName": [
+      "BS Fire Emblem: Archanea Saga: Episode 1: Fall of Pales",
+      "Fire Emblem: Akaneia Saga: Episode 1: Fall of the Palace"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126835,
+    "Name": "BS Fire Emblem: Akaneia Senki Hen: Dai-2-wa: Akai Ryuu Kishi",
+    "AlternateName": [
+      "BS Fire Emblem: Archanea Saga: Episode 2: Red Dragon Knight",
+      "Fire Emblem: Akaneia Saga: Episode 2: Crimson Dragoon Knight"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126836,
+    "Name": "BS Fire Emblem: Akaneia Senki Hen: Dai-3-wa: Seigi no Touzokudan",
+    "AlternateName": [
+      "BS Fire Emblem: Archanea Saga: Episode 3: Thieves of Justice",
+      "Fire Emblem: Akaneia Saga: Episode 3: Thieves of Justice"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126837,
+    "Name": "BS Fire Emblem: Akaneia Senki Hen: Dai-4-wa: Hajimari no Toki",
+    "AlternateName": [
+      "BS Fire Emblem: Archanea Saga: Episode 4: The Beginning",
+      "Fire Emblem: Akaneia Saga: Episode 4: Time of Beginning"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191404,
+    "Name": "BS Fuurai no Shiren: Surara wo Sukue: Dai-1-Shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191406,
+    "Name": "BS Fuurai no Shiren: Surara wo Sukue: Dai-2-Shuu",
+    "AlternateName": [
+      "BS Fuurai no Shiren: Surara o Sukue: Dai-2-shuu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191407,
+    "Name": "BS Fuurai no Shiren: Surara wo Sukue: Dai-3-Shuu",
+    "AlternateName": [
+      "BS Fuurai no Shiren: Surara o Sukue: Dai-3-shuu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191408,
+    "Name": "BS Fuurai no Shiren: Surara wo Sukue: Dai-4-Shuu",
+    "AlternateName": [
+      "BS Fuurai no Shiren: Surara o Sukue: Dai-4-shuu"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191411,
+    "Name": "BS Ihatov Monogatari: Dai-1-Ya",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191413,
+    "Name": "BS Ihatov Monogatari: Dai-3-Ya",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191414,
+    "Name": "BS Ihatov Monogatari: Dai-4-Ya",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 191412,
+    "Name": "BS Ihatovo Monogatari: Dai-2-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455611,
+    "Name": "BS KureKure Mou Race: 2 Tsuki-Gou",
+    "AlternateName": [],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 126722,
+    "Name": "BS Marvelous: Camp Arnold Course: Dai-1-shuu",
+    "AlternateName": [
+      "BS Marvelous: Camp Arnold Course: Week 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126723,
+    "Name": "BS Marvelous: Camp Arnold Course: Dai-2-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126724,
+    "Name": "BS Marvelous: Camp Arnold Course: Dai-3-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126711,
+    "Name": "BS Marvelous: Camp Arnold Course: Dai-4-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126731,
+    "Name": "BS Marvelous: Time Athletic Course: Dai-1-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126756,
+    "Name": "BS Marvelous: Time Athletic Course: Dai-2-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126732,
+    "Name": "BS Marvelous: Time Athletic Course: Dai-3-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126733,
+    "Name": "BS Marvelous: Time Athletic Course: Dai-4-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126704,
+    "Name": "BS Nichibutsu Mahjong: Mahjong Taikai",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126712,
+    "Name": "BS Nichibutsu Mahjong: Renshuu Mahjong: Ichimantou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126734,
+    "Name": "BS Nichibutsu Mahjong: Renshuu Mahjong: Nimantou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190681,
+    "Name": "BS Parlor! Parlor!: Dai-1-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126713,
+    "Name": "BS Parlor! Parlor!: Dai-2-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190618,
+    "Name": "BS Shin Onigashima: Dai-1-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190619,
+    "Name": "BS Shin Onigashima: Dai-2-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190620,
+    "Name": "BS Shin Onigashima: Dai-3-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190621,
+    "Name": "BS Shin Onigashima: Dai-4-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190686,
+    "Name": "BS SimCity Machizukuri Taikai: Scenario 1",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190687,
+    "Name": "BS SimCity Machizukuri Taikai: Scenario 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 174605,
+    "Name": "BS SimCity Machizukuri Taikai: Scenario 3",
+    "AlternateName": [
+      "BS SimCity ",
+      "BS Sim City: Scenario 3"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190688,
+    "Name": "BS SimCity Machizukuri Taikai: Scenario 4",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190670,
+    "Name": "BS Super Mario Collection: Dai-1-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190671,
+    "Name": "BS Super Mario Collection: Dai-2-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126714,
+    "Name": "BS Super Mario Collection: Dai-3-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190672,
+    "Name": "BS Super Mario Collection: Dai-4-shuu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 455623,
+    "Name": "BS Super Mario USA: Power Challenge",
+    "AlternateName": [
+      "Satellaview Super Mario Bros. 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127129,
+    "Name": "BS Super Mario USA: Power Challenge: Dai-1-kai",
+    "AlternateName": [
+      "BS Super Mario USA: Power Challenge: Episode 1",
+      "BS Super Mario USA Power Challenge Episode 1: We, The Super-Birdos!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 127130,
+    "Name": "BS Super Mario USA: Power Challenge: Dai-2-kai",
+    "AlternateName": [
+      "BS Super Mario USA: Power Challenge: Episode 2",
+      "BS Super Mario USA Power Challenge Episode 2: Tryclyde also surprises, Secrets of the Quicksand"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126851,
+    "Name": "BS Super Mario USA: Power Challenge: Dai-3-kai",
+    "AlternateName": [
+      "BS Super Mario USA: Power Challenge: Episode 3",
+      "BS Super Mario USA Power Challenge Episode 3: Fry Guy at the Sea of Ice"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126852,
+    "Name": "BS Super Mario USA: Power Challenge: Dai-4-kai",
+    "AlternateName": [
+      "BS Super Mario USA: Power Challenge: Episode 4",
+      "BS Super Mario USA Power Challenge Episode 4: Wart's Trap. Watch Out, Super Mario Bros."
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 204220,
+    "Name": "BS Super Mario World",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 190628,
+    "Name": "BS Tantei Club: Yuki ni Kieta Kako: Chuuhen",
+    "AlternateName": [
+      "BS Tantei Club: Yuki ni Kieta Kako: Middle Part"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190631,
+    "Name": "BS Tantei Club: Yuki ni Kieta Kako: Kouhen",
+    "AlternateName": [
+      "BS Tantei Club: Yuki ni Kieta Kako: Last Part"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 166042,
+    "Name": "BS Tantei Club: Yuki ni Kieta Kako: Zenpen",
+    "AlternateName": [
+      "BS Tantei Club: Yuki ni Kieta Kako: First Part",
+      "Famicom Tantei Club Part III",
+      "Tantei Club: Yuki ni Kieta Kako "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 379755,
+    "Name": "BS The Legend of Zelda: Fourth Quest",
+    "AlternateName": [
+      "The Legend of Zelda: Fourth Quest"
+    ],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 209704,
+    "Name": "BS The Legend of Zelda: Third Quest",
+    "AlternateName": [
+      "Broadcast Satteleview The Legend of Zelda: Third Quest",
+      "BS The Legend of Zelda: The Classic Edition",
+      "The Legend of Zelda: Third Quest"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 191409,
+    "Name": "BS Torneko no Daibouken",
+    "AlternateName": [],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 164771,
+    "Name": "BS Zelda no Densetsu",
+    "AlternateName": [
+      "BS The Legend Of Zelda ",
+      "BS The Legend of Zelda: MAP1",
+      "BS The Legend of Zelda: MAP2",
+      "BS Zelda No Densetsu ",
+      "BS Zelda no Densetsu: MAP1",
+      "BS Zelda no Densetsu: MAP2",
+      "The Legend of Zelda: Fourth Quest",
+      "The Legend Of Zelda: Fourth Quest",
+      "The Legend Of Zelda: Third Quest"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190678,
+    "Name": "BS Zelda no Densetsu Map 2: Dai-1-wa",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190680,
+    "Name": "BS Zelda no Densetsu Map 2: Dai-2-wa",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 190673,
+    "Name": "BS Zelda no Densetsu: Dai-1-wa",
+    "AlternateName": [
+      "BS The Legend of Zelda: Chapter 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190674,
+    "Name": "BS Zelda no Densetsu: Dai-2-wa",
+    "AlternateName": [
+      "BS The Legend of Zelda: Chapter 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190675,
+    "Name": "BS Zelda no Densetsu: Dai-3-wa",
+    "AlternateName": [
+      "BS The Legend of Zelda: Chapter 3"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 190677,
+    "Name": "BS Zelda no Densetsu: Dai-4-wa",
+    "AlternateName": [
+      "BS The Legend of Zelda: Chapter 4"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 425335,
+    "Name": "BS Zelda no Densetsu: Inishie no Sekiban: Dai-1-wa",
+    "AlternateName": [
+      "BS The Legend of Zelda: Ancient Stone Tablets: Chapter 1",
+      "BS The Legend of Zelda: Ancient Stone Tablets: Master Quest 1",
+      "BS The Legend of Zelda: Ancient Stone Tablets: Week 1",
+      "The BS Legend of Zelda: Ancient Stone Tablets: Master Quest: Chapter 1"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126710,
+    "Name": "BS Zelda no Densetsu: Inishie no Sekiban: Dai-2-wa",
+    "AlternateName": [
+      "BS The Legend of Zelda: Ancient Stone Tablets: Chapter 2",
+      "BS The Legend of Zelda: Ancient Stone Tablets: Master Quest 2",
+      "BS The Legend of Zelda: Ancient Stone Tablets: Week 2",
+      "The BS Legend of Zelda: Ancient Stone Tablets: Master Quest: Chapter 2"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126752,
+    "Name": "BS Zelda no Densetsu: Inishie no Sekiban: Dai-3-wa",
+    "AlternateName": [
+      "BS The Legend of Zelda: Ancient Stone Tablets: Chapter 3",
+      "BS The Legend of Zelda: Ancient Stone Tablets: Master Quest 3",
+      " BS The Legend of Zelda: Ancient Stone Tablets: Week 3",
+      "The BS Legend of Zelda: Ancient Stone Tablets: Master Quest: Chapter 3"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126753,
+    "Name": "BS Zelda no Densetsu: Inishie no Sekiban: Dai-4-wa",
+    "AlternateName": [
+      "BS The Legend of Zelda: Ancient Stone Tablets: Chapter 4",
+      "BS The Legend of Zelda: Ancient Stone Tablets: Master Quest 4",
+      " BS The Legend of Zelda: Ancient Stone Tablets: Week 4",
+      "The BS Legend of Zelda: Ancient Stone Tablets: Master Quest: Chapter 4"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126850,
+    "Name": "BS Zelda no Densetsu: Kamigami no Triforce",
+    "AlternateName": [
+      "The Legend of Zelda: A Link to the Past"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 131520,
+    "Name": "BS Zelda Restoration Map 1",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 190636,
+    "Name": "BS Zelda Restoration Map 2",
+    "AlternateName": [],
+    "ReleaseType": "ROM Hack"
+  },
+  {
+    "DatabaseID": 127050,
+    "Name": "BS-X: Sore wa Namae o Nusumareta Machi no Monogatari",
+    "AlternateName": [
+      "BS-X: The Story of The Town Whose Name Was Stolen",
+      "BS-X: The Town Whose Name Was Stolen"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177127,
+    "Name": "Chou Aniki: Bakuretsu Rantou Hen",
+    "AlternateName": [
+      "Chō Aniki: Bakuretsu Rantōden "
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 476078,
+    "Name": "Chrono Ark Deluxe Edition",
+    "AlternateName": [
+      "クロノアーク デラックスエディション",
+      "超時空方舟 豪華版"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124245,
+    "Name": "Chrono Trigger: Character Library",
+    "AlternateName": [
+      "Chrono Trigger: Character Zukan"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 177128,
+    "Name": "Cock-A-Doodle-Doo",
+    "AlternateName": [
+      "Cock-A-Doodle-Do",
+      "Kukku-Du-Duru-Du"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 174439,
+    "Name": "Cooly Skunk",
+    "AlternateName": [
+      "Kuri Skunk"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 177319,
+    "Name": "Cu-On-Pa BS Ban",
+    "AlternateName": [
+      "Cu-On-Pa SFC"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126757,
+    "Name": "Daibakushou Jinsei Gekijou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126759,
+    "Name": "Darius Force",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126762,
+    "Name": "Dezaemon BSX Version: BS-X Shooting",
+    "AlternateName": [
+      "Dezaemon BS-ban BS-X Shūtingu",
+      "デザエモンBS版 BS-Xシューティング"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190638,
+    "Name": "Dezaemon BSX Version: Crystal Guardian: Sugoi STG-2",
+    "AlternateName": [
+      "Crystal Guardian",
+      "Dezaemon BS-ban Sugoi Shūtingu 2: Kurisutarugādian",
+      "Dezaemon BSX Version: Sugoi Shooting 2",
+      "Dezaemon BSX Version: Sugoi STG 2: Crystal Guardian",
+      "デザエモンBS版 凄いシューティング2 クリスタルガーディアン"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421818,
+    "Name": "Dezaemon BSX Version: Jintai: Sugoi STG!!",
+    "AlternateName": [
+      "Dezaemon BS-ban: Sugoi Shūtingu!! Jintai",
+      "Dezaemon BSX: Sugoi STG!! Jintai",
+      "Dezaemon BSX Version: Sugoi STG: Jintai",
+      "デザエモンBS版 凄いシューティング 人体"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126763,
+    "Name": "Dokapon Gaiden: Honoo no Audition",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 123735,
+    "Name": "Dr. Mario BS Ban",
+    "AlternateName": [
+      "BS Dr. Mario",
+      "Dr. Mario"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126764,
+    "Name": "Dragon Slayer: Eiyuu Densetsu",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 176920,
+    "Name": "Dynami Tracer",
+    "AlternateName": [
+      "DynamiTracer"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126922,
+    "Name": "Excitebike: Bunbun Mario Battle: Stadium 1",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126853,
+    "Name": "Excitebike: Bunbun Mario Battle: Stadium 2",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126854,
+    "Name": "Excitebike: Bunbun Mario Battle: Stadium 3",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126855,
+    "Name": "Excitebike: Bunbun Mario Battle: Stadium 4",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126769,
+    "Name": "Gambler Jiko Chuushinha 2: Dorapon Quest",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 189036,
+    "Name": "Golf Daisuki! O.B. Club",
+    "AlternateName": [
+      "BS Golf Daisuki! O.B. Club",
+      "I Love Golf!: O.B. Club",
+      "I Love Golf!: Out of Bounds Club"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126772,
+    "Name": "Heisei Gunjin Shougi",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 191415,
+    "Name": "Ihatovo Monogarati",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126773,
+    "Name": "Ikari no Yousai",
+    "AlternateName": [
+      "The Fortress of Wrath"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126785,
+    "Name": "Kaizou ChouJin Shubibinman Zero",
+    "AlternateName": [
+      "BS Kaizou Choujin Shubibinman Zero",
+      "BS Shockman Zero"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126786,
+    "Name": "Kessen! Dokapon Oukoku IV: Densetsu no Yuusha-tachi",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126789,
+    "Name": "Kid Klown no Crazy Chase",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126790,
+    "Name": "Kikikai-kai: Nazo no Kuro Manteau",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 151305,
+    "Name": "Kirby no Omochabako: Arrange Ball",
+    "AlternateName": [
+      "Kirby no Omocha Hako: Arrange Ball",
+      "Kirby's Toybox: Arranging Balls"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190640,
+    "Name": "Kirby no Omochabako: Ball Rally",
+    "AlternateName": [
+      "Kirby no Omocha Hako: Ball Rally",
+      "Kirby's Toy Box: Ball Rally"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142951,
+    "Name": "Kirby no Omochabako: Cannonball",
+    "AlternateName": [
+      "Kirby no Omochabako: Cannon Ball",
+      "Kirby no Omocha Hako: Cannonball",
+      "Kirby's Toy Box: Cannonball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126792,
+    "Name": "Kirby no Omochabako: Guruguru Ball",
+    "AlternateName": [
+      "Kirby no Omocha Hako: Guruguru Ball",
+      "Kirby's Toy Box: Round and Round Ball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190641,
+    "Name": "Kirby no Omochabako: Kachiwari Megaton Punch o Tameshi Ban",
+    "AlternateName": [
+      "Kirby no Omocha Hako: Kachiwari Megaton Punch o Tameshi Ban"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 151199,
+    "Name": "Kirby no Omochabako: Pachinko",
+    "AlternateName": [
+      "Kirby no Omocha Hako: Pachinko",
+      "Kirby's Toybox: Pachinko"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126794,
+    "Name": "Kirby no Omochabako: Pinball",
+    "AlternateName": [
+      "Kirby no Omocha Hako: Pinball",
+      "Kirby's Toybox: Pinball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190642,
+    "Name": "Kirby no Omochabako: Setsuna no Mikiri o Tameshi Ban",
+    "AlternateName": [
+      "Kirby no Omocha Hako: Setsuna no Mikiri o Tameshi Ban"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126796,
+    "Name": "Koi wa Balance: Tatoeba K-kun no Tabou na Ichinichi Hen",
+    "AlternateName": [
+      "BS Love is a Balance: So is K's busy day"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126797,
+    "Name": "Konae-chan no Dokidoki Penguin Kazoku",
+    "AlternateName": [
+      "BS Konae-Chan no DokiDoki Pengin Kazoku"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 215938,
+    "Name": "Kouryaku Casino Bar Kinyoubi: Slots",
+    "AlternateName": [
+      "カジノバー 金曜日"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 215936,
+    "Name": "Kouryaku Casino Bar Mokuyoubi: Poker",
+    "AlternateName": [
+      "カジノバー 木曜日"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 215937,
+    "Name": "Kouryaku Casino Bar Suiyoubi: Poker",
+    "AlternateName": [
+      "カジノバー 水曜日"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126791,
+    "Name": "Kābī no Omochabako: Bēsubōru",
+    "AlternateName": [
+      "Kābī no Omochabako: Bēsubōru",
+      "Kirby no Omochabako: Baseball",
+      "Kirby's Toy Box: Baseball"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126793,
+    "Name": "Kābī no Omochabako: Hoshi Kuzushi",
+    "AlternateName": [
+      "Kābī no Omochabako: Hoshi Kuzushi",
+      "Kirby no Omochabako: Hoshi Kuzushi",
+      "Kirby's Toy Box: Star Break"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126798,
+    "Name": "Lemmings",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 215941,
+    "Name": "Let's Pachinko Nante Gindama 1",
+    "AlternateName": [
+      "Ｌｅｔ’ｓパチンコなんて銀玉１"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 215942,
+    "Name": "Let's Pachinko Nante Gindama 2",
+    "AlternateName": [
+      "Ｌｅｔ’ｓパチンコなんて銀玉２"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 215945,
+    "Name": "Let's Pachinko Nante Gindama 3",
+    "AlternateName": [
+      "Ｌｅｔ’ｓパチンコなんて銀玉３"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 215946,
+    "Name": "Let's Pachinko Nante Gindama 4",
+    "AlternateName": [
+      "Ｌｅｔ’ｓパチンコなんて銀玉４"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 177545,
+    "Name": "Logos Panic Goaisatsu BS Ban",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126799,
+    "Name": "Lord Monarch",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126800,
+    "Name": "Mario Paint: BS Ban",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 190643,
+    "Name": "Mario Paint: Yuushou Naizou Ban",
+    "AlternateName": [
+      "Mario Paint BS Ban: Yuushou Sakuhin Naizou Version"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 190694,
+    "Name": "Monopoly 2 BS: Green Cup",
+    "AlternateName": [
+      "BS Monopoly Kouza Boardwalk heno Michi: Dai-4-Kai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190695,
+    "Name": "Monopoly 2 BS: Orange Cup",
+    "AlternateName": [
+      "BS Monopoly Kouza Boardwalk heno Michi: Dai-1-Kai"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126802,
+    "Name": "Monopoly 2 BS: Red Cup",
+    "AlternateName": [
+      "BS Monopoly Kouza Boardwalk heno Michi - Dai-2-Kai",
+      "BS Monopoly Kouza Boardwalk heno Michi: Dai-2-Kai",
+      "Monopoly Red Cup"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126803,
+    "Name": "Monopoly 2 BS: Yellow Cup",
+    "AlternateName": [
+      "BS Monopoly Kouza Boardwalk heno Michi: Dai-3-Kai",
+      "Monopoly Yellow Cup"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126804,
+    "Name": "New 3D Golf Simulation: Waialae no Kiseki",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126805,
+    "Name": "New Yatterman: Nandai Kandai Yajirobee",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126806,
+    "Name": "Nintama Rantarou 2",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126807,
+    "Name": "Panel de Pon: Event '98",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 216099,
+    "Name": "Panel de Pon: Event Version 2",
+    "AlternateName": [
+      "パネルでポン イベントバージョン２"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 458495,
+    "Name": "Pico Pico Pirates",
+    "AlternateName": [
+      "PICO PICO Pirates!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216100,
+    "Name": "Radical Dreamers: Nusume Nai Houseki",
+    "AlternateName": [
+      "Radical Dreamers: Nusume Nai Houseki",
+      "RADICAL DREAMERS -盗めない宝石-",
+      "Rajikaru Dorīmāzu -Nusumenai Hōseki",
+      "ラジカル・ドリーマーズ -盗めない宝石-"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126783,
+    "Name": "RPG Tsukuru 2",
+    "AlternateName": [
+      "Jewel of Live II"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 177540,
+    "Name": "Ryouba de Yuku!",
+    "AlternateName": [
+      "Ryōba de Yuku!",
+      "Ryouma de Yuku"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 458502,
+    "Name": "Same Game: Koma Editor 4",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126808,
+    "Name": "Satella Walker 2: Dai-1-wa: Mokumoku Kemuri Panic",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126810,
+    "Name": "Satella Walker: Sate Bou o Sukuidase!",
+    "AlternateName": [
+      "Satella Walker 2: Sate Bou o Sukuidase!"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126812,
+    "Name": "Shanghai: Banri no Choujou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126814,
+    "Name": "Sonic Blast Man",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 97161,
+    "Name": "Special Tee Shot",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126815,
+    "Name": "Spriggan Powered BS: Prelude",
+    "AlternateName": [
+      "BS: Spriggan Powered"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182707,
+    "Name": "Star Soldier: 2 Minute Mode",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126816,
+    "Name": "Super Aleste",
+    "AlternateName": [
+      "BS Super Aleste"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126817,
+    "Name": "Super Bomber Man",
+    "AlternateName": [
+      "BS Super Bomber Man"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126818,
+    "Name": "Super Bomberman 2",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126824,
+    "Name": "Super E.D.F.",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 219957,
+    "Name": "Super Famicom Wars BS version Hagoromojima",
+    "AlternateName": [
+      "Super Famicom Wars BS Ban: Hagoromo-jima",
+      "スーパーファミコンウォーズ BS 版 ハゴロモジマ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126825,
+    "Name": "Super Famicom Wars: BS Ban: Tsukinowa-jima",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126826,
+    "Name": "Super Fire Pro Wrestling",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126827,
+    "Name": "Super Formation Soccer",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 182711,
+    "Name": "Super Mahjong Taikai",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182751,
+    "Name": "Super Nazo Puyo Tsuu: Rulue no Tetsuwan Hanjouki",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126828,
+    "Name": "Super Nazo Puyo: Rulue no Roux",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126830,
+    "Name": "Super Ninja-kun",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126831,
+    "Name": "Super Puyo Puyo",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126861,
+    "Name": "Super Puyo Puyo Tsuu BS Ban",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126862,
+    "Name": "Super Puyo Puyo Tsuu Remix",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 216122,
+    "Name": "Super Soukoban",
+    "AlternateName": [
+      "スーパー倉庫番"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126832,
+    "Name": "Super Tsumeshougi 1000",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126833,
+    "Name": "Super Volley II",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126840,
+    "Name": "Sutte Hakkun: 98 Fuyu Event Version",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126863,
+    "Name": "Sutte Hakkun: BS Version 2",
+    "AlternateName": [
+      "BS Sutte Hakkun 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126842,
+    "Name": "Sutte Hakkun: Event Version",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126843,
+    "Name": "Table Game Daisyugo!! Shougi Mahjong Hanafuda",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 216166,
+    "Name": "Tactics Ogre: Let Us Cling Together",
+    "AlternateName": [
+      "タクティクスオウガ Let Us Cling Together"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 126844,
+    "Name": "Tamori no Picross",
+    "AlternateName": [
+      "Tamori no Picross + Bakushow Mondai no Houkago Ousama: Kayoubi"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216167,
+    "Name": "Tenchi Souzou",
+    "AlternateName": [
+      "天地創造"
+    ],
+    "ReleaseType": "Unreleased"
+  },
+  {
+    "DatabaseID": 126767,
+    "Name": "The Firemen",
+    "AlternateName": [],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 126845,
+    "Name": "Treasure Conflix",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 182754,
+    "Name": "Tsuri Tarou",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126846,
+    "Name": "Undake 30 Same Game Daisakusen: Mario Version",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421862,
+    "Name": "WaiWai Check! 11-15",
+    "AlternateName": [
+      "BS Super Digital Spot the Difference: WaiWai Check! 11-15",
+      "BS スーパーデジタルまちがいさがし わいわいチェック! 11-15",
+      "Wai Wai Check! 11-15",
+      "わいわいチェック 11-15",
+      "ワイワイチェック 11-15"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 421850,
+    "Name": "WaiWai Check! 3-21",
+    "AlternateName": [
+      "BS Super Digital Spot the Difference: WaiWai Check! 3-21",
+      "BS スーパーデジタルまちがいさがし わいわいチェック! 3-21",
+      "Wai Wai Check! 3-21",
+      "わいわいチェック 3-21",
+      "ワイワイチェック 3-21"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 142321,
+    "Name": "Wario no Mori: Bakushō Version",
+    "AlternateName": [
+      "Wario no Mori: Bakushou Version",
+      "Wario's Woods Burst Of Laughter Version"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 451251,
+    "Name": "Wario no Mori: Event Bajon 2",
+    "AlternateName": [
+      "Wario's Woods: Event Version 2"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 126849,
+    "Name": "Wario no Mori: Futatabi",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216181,
+    "Name": "Wild Guns",
+    "AlternateName": [
+      "ワイルドガンズ"
+    ],
+    "ReleaseType": null
+  },
+  {
+    "DatabaseID": 182757,
+    "Name": "Wizardry V: Saika no Chuushin",
+    "AlternateName": [
+      "BS Wizardry 5",
+      "BS Wizardry V"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 124584,
+    "Name": "Yoshi no Panepon BS Ban",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 216179,
+    "Name": "Yuki no Waiwai Kids",
+    "AlternateName": [
+      "Yuki's Wai Wai Kids!",
+      "Yuki’s WaiWai Kids",
+      "有紀のワイワイキッズ"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 136055,
+    "Name": "Zootto Mahjong!",
+    "AlternateName": [
+      "Zoot Mahjong"
+    ],
+    "ReleaseType": "DLC"
+  },
+  {
+    "DatabaseID": 179552,
+    "Name": "Zootto Mahjong!: Event Version",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 190646,
+    "Name": "Zootto Mahjong!: Preview Ban",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  }
+]

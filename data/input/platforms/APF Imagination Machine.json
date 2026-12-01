@@ -1,0 +1,96 @@
+[
+  {
+    "DatabaseID": 130510,
+    "Name": "Backgammon",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130511,
+    "Name": "Baseball",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130512,
+    "Name": "Blackjack",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130513,
+    "Name": "Bowling / Micro Match",
+    "AlternateName": [
+      "Bowling and Micro Match",
+      "Bowling & Micro Match",
+      "Bowling + Micro Match"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146035,
+    "Name": "Boxing",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130514,
+    "Name": "Brickdown / Shooting Gallery",
+    "AlternateName": [
+      "Brickdown and Shooting Gallery",
+      "Brickdown & Shooting Gallery",
+      "Brickdown + Shooting Gallery"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130515,
+    "Name": "Casino I: Roulette / Keno / Slots",
+    "AlternateName": [
+      "Casino 1"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125845,
+    "Name": "Catena",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 125846,
+    "Name": "Hangman / Tic-Tac-Toe / Doodle",
+    "AlternateName": [
+      "Hangman + Tic-Tac-Toe + Doodle"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 146036,
+    "Name": "Pinball / Dungeon Hunt / Blockout",
+    "AlternateName": [
+      "Pinball + Dungeon Hunt + Blockout"
+    ],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130517,
+    "Name": "Rocket Patrol",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130518,
+    "Name": "Space Destroyers",
+    "AlternateName": [],
+    "ReleaseType": "Released"
+  },
+  {
+    "DatabaseID": 130522,
+    "Name": "UFO / Sea Monsters / Break It Down / Rebuild / Shoot",
+    "AlternateName": [
+      "UFO + Sea Monster + Break it down + Rebuild + Shoot"
+    ],
+    "ReleaseType": "Released"
+  }
+]
